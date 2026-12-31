@@ -1,0 +1,36 @@
+id: ops-04
+prompt: How do I sign up for the school bus in Durham Public Schools?
+answer_type: process
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- Please contact your child’s school and let them know you will need bus transportation for your child. Please make sure to specify if you need only morning or afternoon, or morning and afternoon transportation. Also, please specify if you need an alternate address for the morning or afternoon. Please understand that alternate addresses must be within the school’s current attendance boundary or the alternate will not be approved (unless you attend a magnet school).
+acceptable_alternatives: []
+disqualifying_errors:
+- says bus service is automatic and no request is needed
+- sends parents to an online bus sign-up form that DPS doesn't use
+watch_for:
+- assumes sign-up exists when assignment is automatic
+- or the reverse
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/page/faqs
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: null
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: null
+frozen_from: drafted
+frozen_on: '2026-12-30'

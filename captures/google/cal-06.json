@@ -1,0 +1,135 @@
+{
+  "case_id": "cal-06",
+  "system": "Google Search",
+  "query": "Which Durham Public Schools are year-round schools?",
+  "captured_at": "2026-12-30T10:59:55-05:00",
+  "window_title": "Which Durham Public Schools a…ound schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "cal-06.png",
+  "page_text": "raw/cal-06.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "Durham Public Schools (DPS) runs year-round calendars at seven elementary schools and two middle schools , using a single-track schedule that starts in mid-to-late July with roughly nine-week instructional blocks and about three-week intersession breaks. Elementary Schools (Kindergarten entry) Easley Elementary — Northern zone Holt Elementary — Northern zone Oak Grove Elementary — Eastern zone Eastway Elementary — Central zone Pearsontown Elementary — Southeast zone Hope Valley Elementary — Southwest zone W.G. Pearson Elementary — District-wide Middle Schools (Grade 6 entry) Rogers-Herr Middle School — Southeast, Southwest, and Central zones The School for Creative Studies — Northern, Central, and Eastern zones (specialized arts program) How Enrollment & Calendars Work Lottery & eligibility: No academic criteria; admission is typically through an annual lottery for Durham County residents with sibling priority (and/or address-based zoning depending on the school). Details & schedules: Check the DPS Year-Round Schools directory for current lottery zones, transportation, and intersession programs, and the DPS 2026–2027 District Calendars for exact term and break dates.",
+      "source_links": [
+        "Durham Public Schools",
+        "DPS Year-Round Schools directory",
+        "DPS 2026–2027 District Calendars",
+        "Year-Round Schools | DURHAM",
+        "2026-2027 District Calendars | DURHAM",
+        "Durham Public Schools: Growing Together"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "DPS Year-Round Schools directory",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "DPS 2026–2027 District Calendars",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Year-Round Schools | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › year-round-schools",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "2026-2027 District Calendars | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › 2026-2027-district-cale...",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Durham Public Schools: Growing Together",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Year-Round Schools | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › year-round-schools",
+        "snippet": "DPS year-round schools are single track and are all on the same schedule. DPS provides priority seating... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Your School Choices - DPS Growing Together",
+        "site": "Durham Public Schools",
+        "display_url": "https://welcome.dpsnc.net › your-school-choices",
+        "snippet": "Easley Elementary. 302 Lebanon Circle . Choice Program: Year-Round ; Eno Valley Elementary. 117 Milton Road ; Hillanda... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "Year Round Schools in Durham NC",
+        "site": "Facebook",
+        "display_url": "https://www.facebook.com › fb-answers › year-round-s...",
+        "snippet": "Durham Public Schools expanded its year-round program to seven schools total . Specific schools mentioned by parents include Pearsontown Elementary, ... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Classes begin for Durham's year-round schools",
+        "site": "EdNC",
+        "display_url": "https://www.ednc.org › 07-23-2024-durham-year-roun...",
+        "snippet": "Jul 23, 2024 — This year, four additional schools — Eastway, Hope Valley, Oak Grove, and W.G. Pearson elementary schools — will operate on the year-round ... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "2026-2027 District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2026-2027-district-cale...",
+        "snippet": "The 2026–27 district calendars for Durham Public Schools are available below, including options for traditional, year - round , and specialty schools"
+      },
+      {
+        "rank": 6,
+        "title": "District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › district-calendars",
+        "snippet": "This page serves as the central home for all Durham Public Schools calendars for current and upcoming academic school years. Use the links below to... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "DPS adds three year-round elementary schools",
+        "site": "9th Street Journal",
+        "display_url": "https://9thstreetjournal.org › 2024/06/07 › dps-adds-thr...",
+        "snippet": "Jun 7, 2024 — Hope Valley, Oak Grove, and W.G. Pearson elementary schools will offer a year-round calendar, joining Holt, Easley and Pearsontown Elementar... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "Durham Public Schools start year-round classes at more ...",
+        "site": "ABC11 News",
+        "display_url": "https://abc11.com › post › oak-grove-elementary-durha...",
+        "snippet": "Jul 22, 2024 — DPS added three additional public elementary schools to the year-round calendar that begins today."
+      },
+      {
+        "rank": 9,
+        "title": "Durham Public Schools start year-round classes at more schools",
+        "site": "Raleigh News &amp; Observer · ABC11",
+        "display_url": "https://www.newsobserver.com · Jul 22, 2024",
+        "snippet": "This is the first year for year-round classes at W.G. Pearson Elementary School in Durham, NC. DPS students were reassigned under Growing ..."
+      }
+    ],
+    "people_also_ask": true
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "case_id": "enr-05",
+  "system": "Google Search",
+  "query": "When does kindergarten registration open in Durham Public Schools for fall 2027?",
+  "captured_at": "2026-12-30T11:02:08-05:00",
+  "window_title": "When does kindergarten registra… for fall 2027? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "enr-05.png",
+  "page_text": "raw/enr-05.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "es",
+    "ai_overview": {
+      "text": "Durham Public Schools (DPS) typically opens kindergarten registration in early February , though [Highlight start] the exact date for the 2027–2028 school year has not yet been announced [Highlight end] . (Note: For the prior 2026–2027 school year, registration officially opened on February 9.) If you are looking at magnet or application-based schools rather than your assig... Magnet and Application Schools lottery window typically opens earlier, running in January and early February. Key Details to Prepare Age eligibility. Your child must turn 5 years old on or before August 31, 2027 , to enter kindergarten for the 2027–2028 school year. Required documents. When the online portal opens on the Durham Public Schools Enrollment Page , you will need to upload your child's certified birth certificate, proof of Durham County residency (legal domicile), your photo ID, and immunization records along with an N.C. Health Assessment form (medical forms are due within the first 30 days of school). Direct assistance. You can verify updates or check your assigned base school by visiting the DPS Kindergarten Information Page or calling the Office of Student Assignment at 919-560-2059 .",
+      "source_links": [
+        "Facebook · Durham Public Schools",
+        "Durham Public Schools Enrollment Page",
+        "Durham Public Schools",
+        "Enrollment | DURHAM",
+        "Kindergarten Information | DURHAM",
+        "🎒 Kindergarten Registration Is Open! 🍎 Durham Public Schools is now enrolling Kindergarten students for the 2026–2027 school year. If your child will be starting kindergarten, now’s the time to get"
+      ],
+      "sources": [
+        {
+          "label": "Facebook · Durham Public Schools",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Durham Public Schools Enrollment Page",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Durham Public Schools",
+          "site": "Facebook",
+          "domain": "www.facebook.com",
+          "breadcrumb": "https://www.facebook.com › posts ›",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Enrollment | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › en...",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Kindergarten Information | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › kindergarten-information",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "🎒 Kindergarten Registration Is Open! 🍎 Durham Public Schools is now enrolling Kindergarten students for the 2026–2027 school year. If your child will be starting kindergarten, now’s the time to get",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Enrollment | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › en...",
+        "snippet": ""
+      },
+      {
+        "rank": 2,
+        "title": "📅 DPS Kindergarten Registration Now Open for 2025–26 ...",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › article",
+        "snippet": "Jul 2, 2025 — Remember that your child must be 5 years old on or before Aug. 31, 2025. We are excited to announce that beginning with the 2025-26 school year, ... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "Kindergarten Information | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › kindergarten-information",
+        "snippet": "To register for kindergarten, your child must turn five years old on or before Aug. 31, 2026 . To register your child for kindergarten, you will need: Your ... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "2026-2027 Back to School Guide | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › article",
+        "snippet": "Jul 14, 2026 — ... start , including: ✓ First Day of School Dates ✓ Bell Schedules ✓ Enrollment & Kindergarten Registration"
+      },
+      {
+        "rank": 5,
+        "title": "Durham Public Schools",
+        "site": "Facebook",
+        "display_url": "https://www.facebook.com › posts ›",
+        "snippet": "Feb 20, 2024 — ✨ Kindergarten Registration is NOW OPEN for 2026–2027 ! ... ✨ Do you have a child ready to start kindergarten this fall? Raleigh ... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Back to School | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › back-to-school",
+        "snippet": "Children who will be 5 years old on or before August 31, 2026, are eligible to register for kindergarten"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

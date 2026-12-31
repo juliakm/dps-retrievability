@@ -1,0 +1,136 @@
+{
+  "case_id": "gov-05",
+  "system": "Google Search",
+  "query": "How do I find out who my Durham Public Schools board member is?",
+  "captured_at": "2026-12-30T14:35:23-05:00",
+  "window_title": "How do I find out who my Durha…rd member is? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "gov-05.png",
+  "page_text": "raw/gov-05.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "To find your Durham Public Schools (DPS) Board of Education representative, [Highlight start] look up your home address to identify your district, then match it to the curren... [Highlight end] . Steps to Find Your Board Member Check your district map or voter record: Open the DPS School Board Districts page , or use the Durham County school board districts map / NC State Board of Elections voter lookup referenced by local civic guides to see which district covers your address. Match your district to the roster: Check the DPS Board Members roster for your geographic district, plus the at-large and consolidated seats that represent everyone in the county. Call for help if needed: If you aren't sure about boundaries or need direct routing, contact Nicole Smith (Executive Assistant to the Board) at 919-560-2502 . Current DPS Board Roster The seven-member nonpartisan board includes four geographic districts, two consolidated districts, and one at-large seat: At Large (Chair): Joy Harrell Goff — [phone number removed] (assumed office July 1, 2024) District 1: Natalie Bent Kitaif — [phone number removed] (assumed office July 6, 2026) District 2: Nadeen Bir — [phone number removed] (assumed office July 6, 2026) District 3: Gabrielle (Gabby) Rivero — [phone number removed] (assumed office July 6, 2026) District 4 (Vice Chair): Xavier Cason — [phone number removed] (assumed office July 6, 2026) Consolidated District A: Wendell Tabb — [phone number removed] (assumed office July 1, 2024) Consolidated District B: Millicent Rogers — [phone number removed] / [phone number removed] (assumed office July 1, 2022)",
+      "source_links": [
+        "Durham Public Schools",
+        "DPS School Board Districts page",
+        "DPS Board Members roster",
+        "Ballotpedia",
+        "DPS Board Members | DURHAM",
+        "Board of Education | DURHAM",
+        "School Board Districts | DURHAM"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "DPS School Board Districts page",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "DPS Board Members roster",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Ballotpedia",
+          "site": "Ballotpedia",
+          "domain": "ballotpedia.org",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "DPS Board Members | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › dps-board-members",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Board of Education | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › board-of-education",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "School Board Districts | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › school-board-districts",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "DPS Board Members | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › dps-board-members",
+        "snippet": "Board of Education. DPS Board Members · Board Meetings · Meetings, Agendas, Minutes & Videos (August 2024 - July 2025)... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Board of Education | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › board-of-education",
+        "snippet": "The Durham Public Schools Board of Education consists of seven non-partisan members . One member is elected at-large, four are elected from specific ... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "School Board Districts | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › school-board-districts",
+        "snippet": "Members of the Durham Public Schools Board of Education serve in either one of four county districts or a combination of th... The representative ... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Durham Public Schools - Board of Education - BoardDocs",
+        "site": "boarddocs.com",
+        "display_url": "https://go.boarddocs.com › dpsnc › Board.nsf › Public",
+        "snippet": "Durham Public School's Board of Education consists of seven non-partisan members . One member is elected at-large, four are elected from specific districts, ... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Durham Public Schools, North Carolina",
+        "site": "Ballotpedia",
+        "display_url": "https://ballotpedia.org › Durham_Public_Schools,_North...",
+        "snippet": "The Durham Public Schools Board of Education consists of seven members elected to four-year terms . One member is elected at large, four are elected from ... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Durham Public Schools - Home",
+        "site": "Compliance Wave Library",
+        "display_url": "https://dpsnc.community.diligentoneplatform.com › Portal",
+        "snippet": "Durham Public School's Board of Education consists of seven non-partisan members . One member is elected at-large, four are elected from specific districts, ... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "Advisory Board | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › advisory-board",
+        "snippet": "Representatives from more than 30 companies and organizations advise CTE, provid... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "Durham school board changes leaders, swears in new ...",
+        "site": "Raleigh News & Observer",
+        "display_url": "https://www.newsobserver.com › article316402233",
+        "snippet": "Jul 6, 2026 — Monday morning, Joy Harrell Goff, who was elected to the Board of Education in 2024 as an at-large member , was named chairwoman of the board"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

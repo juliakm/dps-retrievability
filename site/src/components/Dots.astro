@@ -1,0 +1,22 @@
+---
+// Answers as squares, one labeled group per tool: "ChatGPT ■■■  Claude ■■■  Google ■".
+// Hover or focus a square for the try number and result.
+import { answersOf, LABEL, sysName, SYSTEM_ORDER, tryName } from '../lib/data';
+const { q } = Astro.props as any;
+const rows = answersOf(q);
+const groups = SYSTEM_ORDER.filter((s) => q.answers[s]?.length).map((s) => ({ s, rows: rows.filter((a: any) => a.system === s) }));
+---
+<span class="dotgroups">
+  {groups.map(({ s, rows }) => (
+    <span class="dotgroup">
+      <span class="who">{sysName(s).replace(' AI Overview', '')}</span>
+      <span class="dots" role="img" aria-label={`${sysName(s)}: ${rows.map((a: any) => LABEL[a.correctness]).join(', ')}`}>
+        {rows.map((a: any) => (
+          <span class={`dot ${a.correctness.replace(' ', '-')}`} data-tip
+            data-value={LABEL[a.correctness]}
+            data-label={`${sysName(s)}${rows.length > 1 ? `, ${tryName(a.repeat)}` : ''}`}></span>
+        ))}
+      </span>
+    </span>
+  ))}
+</span>

@@ -1,0 +1,38 @@
+# AFDocs results on the answer-key source pages, with hand checks (PLAN.md section 6a).
+# afdocs 0.24.0, spec v0.6.0, curated --urls, 29 pages, 2026-12-30. Raw output: report.json.
+# AFDocs scores and weights are not used to rank DPS priorities.
+
+- check: rendering-strategy
+  afdocs: fail. 27 of 29 pages look like client-side app shells (id="__nuxt"); 1 sparse; 1 server-rendered.
+  hand_check: >-
+    Confirmed on 2026-2027 District Calendars (plain HTTP fetch, 200, no challenge). Outside
+    scripts the HTML holds 1,247 characters of navigation only. The calendar content, including
+    all 48 "Required Teacher Workday" entries, is inside a 500 KB JSON blob in a <script>
+    (window.clientWorkStateTemp) that the browser turns into the page.
+  meaning: >-
+    Browsers and search engines that run JavaScript see the page. Tools that fetch the HTML and
+    read it without running scripts see only the menu.
+  status: confirmed
+- check: page-size-transfer
+  afdocs: warn. 28 of 29 pages send 1 to 10 MB; up to 1.9 MB for about 35 KB of content (56:1).
+  status: confirmed (from AFDocs's measurements; no hand check needed)
+- check: page-size-html
+  afdocs: pass. All pages under 50K characters once converted (median 35K, 98% boilerplate).
+- check: content-start-position
+  afdocs: pass. Content starts in the first 10% on all pages.
+- check: http-status-codes
+  afdocs: pass. Bad URLs return proper errors (1 indeterminate).
+- check: redirect-behavior
+  afdocs: pass. No redirects.
+- check: auth-gate-detection
+  afdocs: pass. All 29 pages are public.
+- check: bot-protection-interference
+  afdocs: pass. 257 requests, no challenge pages or blocks from a developer machine.
+- check: tabbed-content-serialization / section-header-quality
+  afdocs: pass / not applicable (no tabbed content).
+- check: canonical links (not an AFDocs check; hand check for D06)
+  hand_check: >-
+    neal.dpsnc.net/o/dps/page/year-round-schools has <link rel="canonical"
+    href="https://www.dpsnc.net/page/year-round-schools/">; the calendar page's canonical is its
+    own www address. The duplicate addresses name one main address.
+  status: confirmed

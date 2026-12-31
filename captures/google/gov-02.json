@@ -1,0 +1,104 @@
+{
+  "case_id": "gov-02",
+  "system": "Google Search",
+  "query": "What is the phone number for Riverside High School in Durham?",
+  "captured_at": "2026-12-30T14:35:19-05:00",
+  "window_title": "What is the phone number for R…ool in Durham? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "gov-02.png",
+  "page_text": "raw/gov-02.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "The main phone number for Riverside High School in Durham is [Highlight start] (919) 560-3965 [Highlight end] . Fax: (919) 560-3798 Address: 3218 Rose of Sharon Rd, Durham, NC 27712 Hours: Monday–Friday, 9:15 AM–4:15 PM More info: Check the About Riverside page on Durham Public Schools for staff contacts and school details.",
+      "source_links": [
+        "Durham Public Schools",
+        "About Riverside page on Durham Public Schools",
+        "Riverside High School - Durham Public Schools"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "About Riverside page on Durham Public Schools",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Riverside High School - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Home | Riverside High School",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › riverside",
+        "snippet": "2026-27 Cell Phone Policy · Student Parking/Off-Campus Passes (Regulations and Contracts) · Clubs a... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "About Riverside | Riverside High School",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › riverside › page › about-riversi...",
+        "snippet": "Phone: ( 919) 560-3965 . Fax: (919) 560-3798. Please view our online School Profile. Our Mission: River... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "Riverside High School",
+        "site": "Hands On Triangle",
+        "display_url": "https://www.handsontriangle.org › agency › detail",
+        "snippet": "( 919) 560-3965 . [email address removed]. [name removed]. Inactive since 2016. 3218 Rose of Sharon Rd. Dur... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Riverside High (Durham): School Profile",
+        "site": "America EDU",
+        "display_url": "https://america.edu › Schools › North Carolina",
+        "snippet": "Phone, ( 919)560-3965 . Website, http://www.riverside.dpsnc.net/. Federal source ... Location is based... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Riverside High School - Durham",
+        "site": "MapQuest",
+        "display_url": "https://www.mapquest.com › ... › Durham › 27712",
+        "snippet": "Get more information for Riverside High School in Durham, NC . See reviews, map, get the address, and find directions."
+      },
+      {
+        "rank": 6,
+        "title": "Riverside High School",
+        "site": "Discover Durham",
+        "display_url": "https://www.discoverdurham.com › directory › riversid...",
+        "snippet": "3218 Rose of Sharon Rd Durham, NC 27712. Riverside High School3218 Rose of Sharo... 919) 560-3965 . Read more"
+      },
+      {
+        "rank": 7,
+        "title": "Riverside High | Durham, NC",
+        "site": "RealtyHop",
+        "display_url": "https://www.realtyhop.com › schools › riverside-high-2...",
+        "snippet": "Mailing Address: 3218 Rose Of Sharon Road, Durham, NC 27712 ; Phone Number: ( 919)560-3965 ; Website: http://www.riverside.dpsnc.net/ ... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "Riverside High School - DPS Growing Together",
+        "site": "Durham Public Schools",
+        "display_url": "https://welcome.dpsnc.net › school › riverside-high-school",
+        "snippet": "3218 Rose of Sharon Road. Durham, NC 27712. Phone: ( 919) 560-3965 . Website: · www.dpsnc.net/riverside · More about this school. Stay Informed. Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

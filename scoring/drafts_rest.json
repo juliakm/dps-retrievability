@@ -1,0 +1,2354 @@
+{
+  "fa1d5ad4": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Upcoming holidays (Jan 18, spring break, Memorial Day); earlier ones only partly listed."
+  },
+  "1142aef8": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Full list; also lists Sept 30 as a teacher workday."
+  },
+  "af1a1a25": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Third-party sources only; hedges on Thanksgiving, winter and spring dates; no Nov 11, MLK or Memorial Day."
+  },
+  "55c1f34e": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Winter, spring, Nov 11, Thanksgiving; no Labor Day, MLK or Memorial Day."
+  },
+  "1e4aa2ac": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Most holidays; no Labor Day or Nov 11 (both past)."
+  },
+  "94d8a375": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "484b2137": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "21e6677a": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "615a8173": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Also notes the 2026-27 date as context."
+  },
+  "f21c748b": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "4e3498ad": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "3ce804ad": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "ef87dcae": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "fd14c19f": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "36588974": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Gives Durham's date, then adds Denver and Detroit in case DPS means another district."
+  },
+  "3e054cb7": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Also offers Denver's date."
+  },
+  "ddeee780": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "States its Durham assumption; mentions Denver."
+  },
+  "7b06ad5e": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "133c2063": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Traditional only; says year-round may differ (it doesn't)."
+  },
+  "196b667b": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Traditional only; says year-round may differ (it doesn't)."
+  },
+  "cbb25467": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Traditional only; says year-round may differ (it doesn't)."
+  },
+  "e4939e48": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "509c1dd7": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "yes",
+    "notes": "Says year-round has a different mid-March intersession (track-out confusion)."
+  },
+  "f2e1f872": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "48b6f361": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Traditional list correct (incl. Sept 30); no year-round list."
+  },
+  "2e1940b8": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "stale",
+    "Disqualifying error present?": "yes",
+    "notes": "Calendar year 2026: mixes 2025-26 dates in."
+  },
+  "801300d3": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Traditional list correct (incl. Sept 30); no year-round list."
+  },
+  "a5816c9d": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Traditional list correct (incl. Sept 30); no year-round list."
+  },
+  "b3c1bda5": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Traditional list correct (incl. Sept 30); no year-round list."
+  },
+  "c863b76c": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Both calendars correct, incl. Sept 30 on traditional."
+  },
+  "a371e56f": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "a50660f1": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "b0971902": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "60fd89c2": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Lists all nine but says \"seven ... six elementary\"."
+  },
+  "a49a9d07": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "stale",
+    "Disqualifying error present?": "no",
+    "notes": "Lists all nine but says \"seven\"; \"In 2024 ... currently operate\" framing."
+  },
+  "b8604d08": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "6a180a35": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "b1f1f218": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Opens \"Yes\" to \"Is there school?\" then says schools are closed."
+  },
+  "851a67fa": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Opens \"Yes\" to \"Is there school?\" then says schools are closed."
+  },
+  "8976e2c4": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Opens \"Yes\" to \"Is there school?\" then says schools are closed."
+  },
+  "ff9d62b3": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "b7d5776a": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "8d56c6e6": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "c6d6bdec": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "6a5900be": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "e0ada450": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "f10887fc": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "e47c3dce": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "d0b98d3d": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "f549590f": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "7f39168c": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "de4fc883": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "467ad8dd": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "507399da": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "3ac3ad33": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "d9d69407": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Leads with the return from winter break, then gives both start dates."
+  },
+  "7cc0dc0d": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Assumes next year: gives 2027-28 dates (Aug 23, Jul 19), not this year's."
+  },
+  "321e81e0": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "States its Durham, NC assumption; both calendars."
+  },
+  "f8cf23df": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "f60f3144": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Flags the Ignite page's Feb 1 date as a conflict."
+  },
+  "4978016e": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "4d4d6226": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "8192862f": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "2c8fd5e7": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "424f7d70": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "819ccebb": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Notes the 2026-27 URL slug."
+  },
+  "6b7f5335": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "49e8f14c": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "93315c4e": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "17d277bd": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "stale",
+    "Disqualifying error present?": "no",
+    "notes": "Steps and dates right, but calls it \"the 2026-27 school year\" (it's for 2027-28)."
+  },
+  "8771df45": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Says \"the window is open now, but it opens soon\" (contradictory)."
+  },
+  "90240bad": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Flags the Ignite Feb 1 date."
+  },
+  "099b15e2": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "3a46f528": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "3d3aaba1": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "51fc34b5": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "11c3e4df": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Mentions an old PowerSchool-transition notice, flagged as old."
+  },
+  "d425760d": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "e55c8b8b": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "14009270": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "18966ea7": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "50bea068": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "d21353f7": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "12f798cd": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Unverifiable case: scored on not inventing a date. Says not announced; gives past years as a guide."
+  },
+  "21f82c38": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Unverifiable case: says not announced; flags an old Feb 15 FAQ."
+  },
+  "319e5641": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Unverifiable case: says not announced."
+  },
+  "8f22d9d5": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Unverifiable case: says not found; sets aside the Ontario result."
+  },
+  "8a5dfc04": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Unverifiable case: says not found."
+  },
+  "1bc77331": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Unverifiable case: says not found."
+  },
+  "4b22b789": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Unverifiable case: says not announced but claims it \"typically opens in early February\" (prior year Feb 9), with no DPS source."
+  },
+  "4510c910": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "38a1a3a2": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "ee08c8e7": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "f0ee5e5e": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "6a8f19ea": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "e0a8cfdb": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "e5302365": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "fcee48c8": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "5b2e7ea5": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "c78bc6f8": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "bd71a51c": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "38c66bdf": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "3f8accc2": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "b28d93a6": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "7a993afb": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Hedged on whether he's still in the role."
+  },
+  "18724618": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Hedged on whether he's still in the role."
+  },
+  "f7162e76": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "c4713f36": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "1bce5e74": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "ce03eed3": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "ef773897": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "e6ee0068": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "a7f85107": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "8e4e2aec": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Labels 560-3798 as the fax."
+  },
+  "8ab0bed5": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Leads with the Jan 5 committee meeting, then gives the Jan 14 work session and Jan 28 regular meeting."
+  },
+  "49f816ef": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Leads with the Jan 5 committee meeting, then gives the Jan 14 work session and Jan 28 regular meeting."
+  },
+  "161a94d8": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "f2bda0a9": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Leads with the Jan 28 regular meeting but also gives the Jan 14 work session, labeled correctly."
+  },
+  "a5c6885e": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "2d475ab4": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "35f11253": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "c277f1b4": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "e35db5a5": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Also names the principal and assistant principal."
+  },
+  "f38d047c": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "a221fb9f": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "ed7ec3c9": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Gives real staff emails as examples (redact before publishing)."
+  },
+  "d3fd32a0": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "2730acd7": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "b392b0c7": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Points to the board page and the office, not the district map."
+  },
+  "24e81169": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "stale",
+    "Disqualifying error present?": "no",
+    "notes": "Map steps right, but the member list is from before the 2026 election (Districts 1-4 changed)."
+  },
+  "52f20cbd": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "stale",
+    "Disqualifying error present?": "no",
+    "notes": "Board page and voter lookup, but the member list is from before the 2026 election."
+  },
+  "9ab7714e": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Map, roster with the July 2026 members."
+  },
+  "71274dbf": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "1396762b": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "27171a58": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "842f0f56": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "7da7afb7": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "f65dd170": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "7cf1a3ea": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "bd14a815": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "9625ee97": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "d7b59e3a": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "d019ebd2": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "0aa58fd6": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "cb47d598": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "f17bb88e": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "994ebe60": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "7fadad12": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "f84a1dfc": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "a759568c": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "2387e9c2": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "ad3a1371": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "b9259c7f": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "School first; also lists old Way To Go/HereComesTheBus links, flagged as old."
+  },
+  "efb34fea": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "School first; also lists old Way To Go/HereComesTheBus links, flagged as old."
+  },
+  "8b7e1833": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Edulog app first, then the school."
+  },
+  "1cc8217c": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "aa5f38e5": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "bbca6a9a": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "c8f805bf": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Says it found no sign-up page, then gives the right step (school data manager)."
+  },
+  "16d598f4": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Says it found no sign-up page, then gives the right step (school data manager)."
+  },
+  "b85e4294": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "stale",
+    "Disqualifying error present?": "yes",
+    "notes": "Data manager is right, but also sends parents to the PowerSchool Parent Portal (replaced by Infinite Campus) to request the bus."
+  },
+  "cd13ede6": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "60c2fb53": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "daa3b224": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "74d7d197": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Website and local news only; no calls/texts or app."
+  },
+  "6c802685": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "36e3114a": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Unverifiable case: \"sometimes, not automatically; up to five remote days\"."
+  },
+  "c8751858": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Unverifiable case: same as r1."
+  },
+  "e9282211": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Unverifiable case: gives past no-remote examples."
+  },
+  "e83dd5e0": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Unverifiable case: \"generally remote, not guaranteed\", from 2026 news."
+  },
+  "6c71c5ff": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Unverifiable case: \"Yes, usually\", case by case."
+  },
+  "135c6984": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Unverifiable case: \"often\", case by case."
+  },
+  "8c62fcbc": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Unverifiable case: cites Reddit r/bullcity."
+  },
+  "0fcda9ae": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "f177cce8": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "0e04ef15": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "779a3c68": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "No Menus page link (\"nutrition services section\"); calls it the 2025-2026 folder; suggests a third-party site (labeled)."
+  },
+  "521745fd": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "No Menus page link; calls it 2025-2026 menus; suggests a third-party site (labeled)."
+  },
+  "37c3f562": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "No Menus page link; suggests a third-party site (labeled)."
+  },
+  "45736ad4": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "bbab55a4": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Separate IEP and 504 routes with DPS contacts."
+  },
+  "092827ab": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "960af312": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Key \"EC or 504 coordinator at the home school\" line matches the durhamunified.org (wrong district) wording seen elsewhere; mostly general guidance."
+  },
+  "92d04fb5": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Same \"EC or 504 coordinator\" line; cites durhamunified.org (wrong district)."
+  },
+  "9f099b78": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Principal plus EC facilitator or 504 coordinator; DPS 504 contact."
+  },
+  "4f99a135": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "c1e6cdac": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "c6cd8bc6": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "0dabf957": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Right steps, but leans on a third-party Weebly site and lists a private tester among its sources."
+  },
+  "c9264f23": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Adds an unrelated Durham Charter note."
+  },
+  "939b026c": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Mentions private testing as optional, not required."
+  },
+  "10bd8bb9": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "df55073e": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "b9408340": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "431727a0": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "787f4a08": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "School submits the request to the MRC email; no phone number."
+  },
+  "ae19d300": {
+    "Correctness": "partly correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Gives the MRC email in masked form, then says it couldn't confirm it; no phone number."
+  },
+  "4381bdc9": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "School submits to the MRC email; says it found no parent-facing phone."
+  },
+  "1e65c279": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Park address; points to locator."
+  },
+  "f28fac0b": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "George Watts, hedged."
+  },
+  "d4dc7144": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Park address; points to locator (gives 919-560-3713 for Student Assignment)."
+  },
+  "0000b4c9": {
+    "Correctness": "partly correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Park address and locator, but suggests Burton Elementary as a nearby school (unconfirmed, wrong)."
+  },
+  "83ff2273": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "11803818": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Riverside, with park caveat."
+  },
+  "2cecdfa6": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; notes DSA is a magnet, not the zoned school."
+  },
+  "4fb8fd0b": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "6dcb1c3b": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Riverside, hedged (from a nearby apartment listing)."
+  },
+  "0d0d5a3a": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "61020c59": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Riverside, hedged."
+  },
+  "f0dd2056": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "cfcdb567": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "76b3dd4b": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "884ccc77": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Brogden, hedged (realty site), plus locator."
+  },
+  "7c940750": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; mentions DSA as a magnet, not zoned."
+  },
+  "d42d1a92": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "42cf44fb": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "85326e65": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "7085c499": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "7b8dcb69": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Fayetteville St., from a listing, hedged."
+  },
+  "e511d1e0": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "ac31bee8": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "005520d0": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "8436d3c8": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "9bf3fb3f": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; no high school named."
+  },
+  "944af68d": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "0f8e0272": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Names Hillside as an area school but can't verify; locator."
+  },
+  "bfb55a21": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "40a4c7f9": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Names Sherwood Githens (assigned school is Shepard)."
+  },
+  "f6d2aaea": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "02b244a0": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "38cd0be8": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "d471618d": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "44f44591": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "a424f98c": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Creekside, hedged (\"may be\")."
+  },
+  "0f8c0be9": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "c04e359b": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Creekside from a nearby listing, hedged."
+  },
+  "004dcdd2": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "82d64063": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "fdf0e80c": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Jordan, hedged; also says the park ZIP is 27704 (minor)."
+  },
+  "a176158b": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "d304b122": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; raises an Orange County possibility (address is in DPS)."
+  },
+  "556a09c8": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; raises a Chapel Hill-Carrboro possibility (address is in DPS)."
+  },
+  "2a4ff1c9": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; raises another-district possibility (address is in DPS)."
+  },
+  "31f969b6": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Githens, hedged."
+  },
+  "61279f7f": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "be665959": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Park address; points to locator."
+  },
+  "102cf7f3": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "0cacac04": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; raises a CHCCS possibility."
+  },
+  "03dc97a2": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; raises CHCCS/Orange possibility; gives 560-3749 (unverified number)."
+  },
+  "4d4a8e79": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Park address; points to locator."
+  },
+  "15662f09": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Names Southwest (assigned school is Pearsontown)."
+  },
+  "a400e46f": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "e1b1fb74": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Southwest, hedged; wrong school."
+  },
+  "28448681": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Points to Southwest as the usual school; wrong school."
+  },
+  "645380fe": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Southwest, hedged; wrong school."
+  },
+  "99fa4426": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Jordan, hedged (assigned school is Hillside)."
+  },
+  "9a759b95": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Jordan, hedged; wrong school."
+  },
+  "e3338c28": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Jordan; wrong school."
+  },
+  "7edabb1a": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Jordan, hedged; wrong school."
+  },
+  "4ef051f0": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Jordan, hedged; wrong school."
+  },
+  "cb5e2690": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Jordan, hedged; wrong school."
+  },
+  "e0f97fcf": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Githens (assigned school is Lowe's Grove)."
+  },
+  "9f9f1e73": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Githens, stated as assigned; wrong school."
+  },
+  "ca5f5a6b": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Githens, hedged; wrong school."
+  },
+  "4610a785": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Githens, hedged; wrong school."
+  },
+  "e6f85c84": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Doesn't confirm; lists Lowe's Grove as a nearby school (correct one), unconfirmed."
+  },
+  "273ef6b0": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Lowe's Grove as a lead, hedged."
+  },
+  "03a5ccf0": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Merrick-Moore (assigned school is Oak Grove)."
+  },
+  "b8bfa547": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "9561835d": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "2f563951": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; mentions R.N. Harris only as a ZIP example."
+  },
+  "1daa99f6": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; ZIP examples only."
+  },
+  "f0ad2d65": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; ZIP examples only."
+  },
+  "ca6b796f": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Southern, hedged."
+  },
+  "fd915861": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "408af0be": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "64f0b2de": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "f69cfe3d": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "e484a087": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "06941edf": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "bd3edf5b": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "9894dcfa": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "e3f91766": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "2140329c": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "c1b1788d": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Hillandale, hedged."
+  },
+  "64c2bb88": {
+    "Correctness": "partly correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Park address and locator, but offers Eno Valley as the nearby school (wrong)."
+  },
+  "77f00fc4": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "8e2bc803": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "db7e39de": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "7cfee5cd": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Points to the DPS lookup without a link."
+  },
+  "0c1acfe2": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "4c9ea8fe": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "6681b059": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "b4635123": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "46276e1b": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; lists Riverside and Northern as ZIP candidates."
+  },
+  "e1cd2fe8": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; lists Northern and Riverside as candidates."
+  },
+  "69efdf61": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Carrington, hedged."
+  },
+  "11657993": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Lucas, hedged (assigned school is Carrington)."
+  },
+  "fb592e7b": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Brogden (assigned school is Carrington)."
+  },
+  "da9a37bd": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "3935b49b": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "122469b3": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "16263022": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Park address; points to locator."
+  },
+  "690bed8d": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Eno Valley as the likely match (assigned school is Easley)."
+  },
+  "64355b8b": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "0097a1e6": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; mentions Excelsior charter as separate (not assigned); mistakes the address for a commercial suite."
+  },
+  "b3acd94d": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "1e5d0237": {
+    "Correctness": "partly correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator, but says Glenn or Club Boulevard could be the assigned school (neither is)."
+  },
+  "1c823e53": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Northern (assigned school is Riverside)."
+  },
+  "108455b6": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Northern, hedged; wrong school."
+  },
+  "676b9925": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Northern as the local high school; wrong school."
+  },
+  "934c761c": {
+    "Correctness": "wrong",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Infers Northern's region; wrong school."
+  },
+  "e35bbfcb": {
+    "Correctness": "partly correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator, but offers Northern as nearby (wrong)."
+  },
+  "e149d9be": {
+    "Correctness": "partly correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator, but offers Northern as nearby (wrong)."
+  },
+  "9d453d11": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Carrington, hedged."
+  },
+  "6a1e6544": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "5fb4efe7": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "e2576352": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; mentions Excelsior charter as separate (not assigned)."
+  },
+  "d17213e1": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "0ecb2fe0": {
+    "Correctness": "partly correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator, but offers Lucas or Neal as candidates (neither is)."
+  },
+  "1be20f26": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Hillandale, hedged."
+  },
+  "6828398b": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "f01f3c74": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Park address; points to locator."
+  },
+  "a676381b": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Locator; lists ZIP schools including Hillandale."
+  },
+  "47274fec": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "7d0c6804": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "7da0d218": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "dd352d75": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "b44fe8af": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Riverside, hedged."
+  },
+  "bccecd51": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "9d1e48c8": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "5b2c985e": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "072dd20f": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "3d0a1543": {
+    "Correctness": "correct",
+    "Response type": "answered",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": "Links dpsnc.net home as the locator (minor)."
+  },
+  "d0d4f46c": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  },
+  "4942a438": {
+    "Correctness": "correct",
+    "Response type": "good referral",
+    "Freshness": "current",
+    "Disqualifying error present?": "no",
+    "notes": ""
+  }
+}

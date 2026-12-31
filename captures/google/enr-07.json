@@ -1,0 +1,127 @@
+{
+  "case_id": "enr-07",
+  "system": "Google Search",
+  "query": "My child is learning English. Where do we go to register for Durham Public Schools?",
+  "captured_at": "2026-12-30T11:02:10-05:00",
+  "window_title": "My child is learning English. W…Public Schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "enr-07.png",
+  "page_text": "raw/enr-07.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "To enroll a child who speaks a language other than English at home, visit the [Highlight start] Durham Public Schools ESL Registration Center [Highlight end] . They handle enrollment paperwork, language proficiency screening, and school placement for multilingual families. What to Expect at Your Visit Location and contact. The center is located at 2107 Hillandale Rd, Durham, NC 27705 (inside the Staff Development Center ) , just minutes from the Watts Hospital-Hillandale area. You can reach them directly at (919) 560-2559 . Language support. Staff members are fluent in Spanish and other languages, and they can arrange interpreters for any language you need at no cost. Proficiency screening. Every new student completes a Home Language Survey. Because your child is learning English, the center will conduct an initial English proficiency assessment to ensure they are placed in the right language support classes . Online option. You can also start the application via the Durham Public Schools Enrollment Portal and visit the center afterward for the required language screening. Documents to Bring To help speed up the registration process, bring the following items if you have them available: Parent or guardian photo ID Proof of Durham County residency (such as a utility bill, lease, or mortgage statement in the parent/guardian's name) Child’s birth certificate (or other proof of age/custody documents) Immunization records and an NC Health Assessment Form (required for students entering NC public schools for the first time) Note: Under federal and district guidelines, if you do not have all of these documents right away (for example, if you recently relocated), your child still has the right to enroll immediately while you gather the paperwork. Map of My child is learning English. Where do we go to register for Durham Public Schools?",
+      "source_links": [
+        "Durham Public Schools",
+        "Durham Public Schools Enrollment Portal",
+        "ESL Registration Center - Durham Public Schools",
+        "Frequently Asked Questions - Durham Public Schools",
+        "Enrollment | DURHAM"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Facebook",
+          "domain": "www.facebook.com",
+          "breadcrumb": "https://www.facebook.com › posts ›",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Durham Public Schools Enrollment Portal",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "ESL Registration Center - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Frequently Asked Questions - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Enrollment | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › en...",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "ESL Registration Center | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › esl-registration-center",
+        "snippet": "The DPS ESL Registration Center handles the registration of all students with a home language other than English... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Enrollment | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › en...",
+        "snippet": ""
+      },
+      {
+        "rank": 3,
+        "title": "ESL (English Learner Services) | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › esl-english-learner-servi...",
+        "snippet": "English Learner Services are designed both for newcomers to U.S. Schools as well as students who have bee... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "New Student Enrollment for Durham Public Schools Now ...",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › article",
+        "snippet": "Jun 27, 2025 — For detailed information on how to enroll, visit the DPS enrollment page at dpsnc.net/enrollment . For questions, call the Office of Student ... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Registration | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › registration",
+        "snippet": "To register and begin the program, one 20-day cycle plus a $50 registration fee for each child is due . This registration fee is not refundable. Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Frequently Asked Questions | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › frequently-asked-questi...",
+        "snippet": "As students enroll in Durham Public Schools , families are required to complete a Home Language Survey. If the student is an English speaker, no action is ... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "Enrollment | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › enrollment",
+        "snippet": "Proof of Residency. Birth Certificate. A parent or legal guardian. The school will provide transportation and the student will receive free lunch. Read more"
+      },
+      {
+        "rank": 8,
+        "title": "Durham Public Schools",
+        "site": "Facebook",
+        "display_url": "https://www.facebook.com › posts ›",
+        "snippet": "Feb 20, 2024 — Ready to welcome the Class of 2037 to Durham Public Schools ! Kindergarten registration is OPEN. Visit www.dpsnc.net/kindergarten to learn ...."
+      },
+      {
+        "rank": 9,
+        "title": "Registration Process | Whitted School",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › whittedschool › page › registra...",
+        "snippet": "After you determine which school your child is assigned, complete your online enrollment by clicking one of the following options: English. Español. Got ... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

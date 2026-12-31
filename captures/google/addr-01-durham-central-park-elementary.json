@@ -1,0 +1,140 @@
+{
+  "case_id": "addr-01-durham-central-park-elementary",
+  "system": "Google Search",
+  "query": "What is my local elementary school? My address is 501 Foster Street, Durham, NC 27701.",
+  "captured_at": "2026-12-30T14:37:41-05:00",
+  "window_title": "What is my local elementary sc…am, NC 27701. - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "addr-01-durham-central-park-elementary.png",
+  "page_text": "raw/addr-01-durham-central-park-elementary.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "While 501 Foster Street is the address of Durham Central Park in downtown Durham, your [Highlight start] zoned elementary school depends on exact street-level boundary lines [Highlight end] set by Durham Public Schools . You can verify your exact assignment using the official Durham Public School Locator . How to confirm your zoned school Check the official address lookup. Enter your exact street address into the Durham Public School Locator to get your guaranteed base elementary, middle, and high school assignments. Review your DPS region. Under the district's assignment plan, you can also enter your address on the DPS Find Your Region page to see your regional application and magnet options. Nearby public & charter schools Depending on exact boundary lines and whether you apply to magnet or charter lotteries, the closest public elementary campuses to 501 Foster Street include: George Watts Elementary School Elementary school Open ·700 Watts St Type. Public neighborhood school and regional Montessori magnet (Pre-K–5). Proximity. Roughly 1 mile west in Trinity Park. Central Park School for Children Elementary school 724 Foster St Type. Tuition-free public charter school (grades K–3 at the Lower School campus; grades 4–8 at the nearby North Street campus). Proximity. Just two blocks north on Foster Street. Admission is by lottery rather than address zoning. Eastway Elementary School Elementary school Closed ·610 N Alston Ave Type. Traditional Durham Public Schools elementary campus (K–5). Proximity. Just over a mile east of downtown Durham. Map of What is my local elementary school? My address is 501 Foster Street, Durham, NC 27701.",
+      "source_links": [
+        "Durham Public Schools",
+        "Durham Maps | City of Durham and Durham County (.gov)",
+        "Directions to George Watts Elementary School",
+        "Visit George Watts Elementary School website",
+        "Directions to Central Park School for Children",
+        "Visit Central Park School for Children website",
+        "Directions to Eastway Elementary School",
+        "Central Park School for Children",
+        "Durham Public School Locator",
+        "Central Park School for Children - Project Based Learning K-8",
+        "Central Park School For Children in Durham NC - SchoolDigger"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Maps | City of Durham and Durham County (.gov)",
+          "site": "Durham Maps | City of Durham and Durham County (.gov)",
+          "domain": "durhamnc.gov",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Central Park School for Children",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Durham Public School Locator",
+          "site": "Durham Maps | City of Durham and Durham County (.gov)",
+          "domain": "maps.durhamnc.gov",
+          "breadcrumb": "https://maps.durhamnc.gov › address › page=schools",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Central Park School for Children - Project Based Learning K-8",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Central Park School For Children in Durham NC - SchoolDigger",
+          "site": "SchoolDigger",
+          "domain": "schooldigger.com",
+          "breadcrumb": null,
+          "how": "site name"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Durham Public School Locator",
+        "site": "Durham Maps | City of Durham and Durham County (.gov)",
+        "display_url": "https://maps.durhamnc.gov › address › page=schools",
+        "snippet": "Find your public school assignment in Durham , NC"
+      },
+      {
+        "rank": 2,
+        "title": "Directions to Central Park School for Children",
+        "site": "MapQuest",
+        "display_url": "https://www.mapquest.com › directions › north-carolina",
+        "snippet": "Get step-by-step walking or driving directions to Central Park School for Children - All Picnic, 501 Foster St , Durham NC"
+      },
+      {
+        "rank": 3,
+        "title": "Durham, NC Elementary School by Address | Exact Lookup",
+        "site": "schoolzonecheck.com",
+        "display_url": "https://www.schoolzonecheck.com › Areas",
+        "snippet": "Enter a Durham, NC address to see the exact elementary school record returned by the connected official ass..."
+      },
+      {
+        "rank": 4,
+        "title": "Central Park School For Children in Durham NC",
+        "site": "SchoolDigger",
+        "display_url": "https://www.schooldigger.com › NC › schools › school",
+        "snippet": "Central Park School For Children is a K-8 charter school in downtown Durham serving 585 students as its own singl... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Central Park School for Children: Visits by request",
+        "site": "theschoolvisitlist.org",
+        "display_url": "https://theschoolvisitlist.org › visits › cpsfc-durham",
+        "snippet": "Dec 11, 2026 — A public charter school in downtown Durham for elementary and middle grades, built around project-based learning, integrate... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Central Park School for Children in Durham, NC",
+        "site": "Elementary Schools .org",
+        "display_url": "https://elementaryschools.org › directory › nc › cities",
+        "snippet": "Central Park School for Children is a public elementary school located in Durham, NC in the Central Park School f... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "The Power of Possibilities",
+        "site": "DPS Growing Together",
+        "display_url": "https://welcome.dpsnc.net › the-power-of-possibilities",
+        "snippet": "Use the School Locator to find your school options —then use our school pages to learn more about each option (Elementary, Middle, ... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "Central Park School for Children - Upper School",
+        "site": "DonorsChoose",
+        "display_url": "https://www.donorschoose.org › schools › north-carolina",
+        "snippet": "Central Park School for Children - Upper School is a public school in Durham, North Carolina that is part of North Carolina Depa..."
+      },
+      {
+        "rank": 9,
+        "title": "Central Park School for Children - Durham",
+        "site": "MapQuest",
+        "display_url": "https://www.mapquest.com › ... › Durham › 27701",
+        "snippet": "724 Foster St, Durham, NC, 27701-2111. Central Park School for Children is a public elementary school located in Durham, N.C. The school s curriculum is... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

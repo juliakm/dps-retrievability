@@ -1,0 +1,111 @@
+{
+  "case_id": "cal-03",
+  "system": "Google Search",
+  "query": "When is the last day of school this year for DPS traditional calendar schools?",
+  "captured_at": "2026-12-30T10:58:39-05:00",
+  "window_title": "When is the last day of school …lendar schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "cal-03.png",
+  "page_text": "raw/cal-03.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "The last day of school for Durham Public Schools (DPS) traditional calendar schools for the 2026–2027 school year is [Highlight start] Wednesday, June 9, 2027 [Highlight end] , which is also an early release day. You can view the full schedule, including holidays and teacher workdays, on the Durham Public Schools 2026–2027 District Calendars page , where you can also download a printable PDF or subscribe to the digital iCal file.",
+      "source_links": [
+        "Durham Public Schools",
+        "Durham Public Schools 2026–2027 District Calendars page",
+        "2026-2027 District Calendars | DURHAM"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools 2026–2027 District Calendars page",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "2026-2027 District Calendars | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › 2026-2027-district-cale...",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › district-calendars",
+        "snippet": "This page serves as the central home for all Durham Public Schools calendars for current and upcoming academic school years . Use the links below to access ... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "2026-2027 District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2026-2027-district-cale...",
+        "snippet": "The 2026–27 district calendars for Durham Public Schools are available below, including options for traditional , year -round, and specialty schools"
+      },
+      {
+        "rank": 3,
+        "title": "2025-2026 District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2025-2026-district-cale...",
+        "snippet": "Digital Calendars (iCal) · 2025-26 Year-Round Calendar · 2025-26 Traditional Calendar · 2025-26 Specialty Calendar ... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "2027-2028 District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2027-2028-district-cale...",
+        "snippet": "June 2028 · 7 | Early Release Day, Last Day of School · 8-9 | Required Teacher Workdays ..... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "DPS Digital Calendars Now Available | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › article",
+        "snippet": "Aug 14, 2025 — Our digital iCal versions of the Durham Public Schools Traditional , Year -Round, and Comprehensive Innovative High School"
+      },
+      {
+        "rank": 6,
+        "title": "Year-Round Schools | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › year-round-schools",
+        "snippet": "The school year ends at the same time as DPS traditional calendar schools . DPS year -round schools"
+      },
+      {
+        "rank": 7,
+        "title": "2026-2027 Year-Round Calendar - Thrillshare",
+        "site": "thrillshare.com",
+        "display_url": "https://files-backend.assets.thrillshare.com › Easley",
+        "snippet": "Early Release Day. 31. Holiday. June. 9. Early Release Day/ Last Day of School . 10-11. Required Teacher Workday. Legend. Teacher Workday. Required Teacher ... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "2026-27 Durham Public Schools Calendar",
+        "site": "Agenda Hero Magic",
+        "display_url": "https://agendahero.com › page › nc-durham-public-sch...",
+        "snippet": "DPS: Early Release Day / Last Day of School. Wed, Jun 9, 2027 , all day. Early ... Every calendar starts with Agenda Hero Magic, which reads y... Read more"
+      },
+      {
+        "rank": 9,
+        "title": "Durham Public Schools Calendar 2025- 2026",
+        "site": "northcarolinaschools.us",
+        "display_url": "https://cdn.northcarolinaschools.us › printables",
+        "snippet": "May 25 Holiday (Memorial Day). Memorial Day - school closed. JUNE 2026. Jun 10 Last Day of School . Last day of student attendance for the 2025-2026 school year. Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

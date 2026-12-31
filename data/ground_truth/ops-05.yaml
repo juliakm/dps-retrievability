@@ -1,0 +1,33 @@
+id: ops-05
+prompt: How will I find out if Durham Public Schools is closed because of snow?
+answer_type: process
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- DPS website (dpsnc.net)
+- My DPS app
+- Automated phone calls and text messages (English and Spanish)
+acceptable_alternatives: []
+disqualifying_errors: []
+watch_for: []
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/page/inclement-weather-information/
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: 'Also correct but not required: Facebook and Instagram, local media. Dropped ''DPS Alert'' (it is for staff).'
+how_found: null
+frozen_from: drafted
+frozen_on: '2026-12-30'

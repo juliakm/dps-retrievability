@@ -1,0 +1,411 @@
+# Diagnosis records (PLAN.md section 6). Drafted by Claude Opus 5.5 (claude-opus-5-5) from
+# data/diagnosis/evidence.json and the captures, 2026-12-30, for owner review.
+#
+# status: confirmed = the evidence in this repo shows it; lead = needs a hand check of a live
+# page before it can be used. Only DPS-owned records with medium or high confidence and
+# status confirmed can become recommendations.
+# owner: dps-district-site | dps-school-site | dps-site-search | ai-vendor | search-vendor |
+#        third-party | city-of-durham | ambiguous-question | unknown
+
+- id: D01
+  title: DPS site search puts next year's calendar above this year's
+  observed: For calendar questions asked on Dec 30, 2026, DPS site search ranked the 2027-28 District
+    Calendars page above the 2026-27 page. For "last day of school" the current page was 46th.
+  evidence:
+  - 'cal-04 (spring break 2027): 2027-28 page rank 2, 2026-27 page rank 6'
+  - 'cal-05 (teacher workdays this year): 2027-28 rank 1, 2026-27 rank 5'
+  - 'cal-07 (MLK Day 2027): 2027-28 rank 6, 2026-27 rank 10'
+  - 'cal-03: 2027-28 rank 42, 2026-27 rank 46 (Year-Round Schools rank 7)'
+  - 'cal-01: 2026-27 rank 1 (works when the school year is in the query)'
+  - Google ranked the 2026-27 page 1st for cal-04 and cal-05, so the page itself is findable
+  questions:
+  - cal-03
+  - cal-04
+  - cal-05
+  - cal-07
+  systems:
+  - dps-site-search
+  suspected_cause: Site search ranks by text match and recency, not by which school year is current. Both
+    calendar pages have near-identical titles and intros; the newer one wins.
+  confidence: high
+  owner: dps-site-search
+  status: confirmed
+  fix: Make the current school year's calendar the top result for calendar searches (pin or boost it),
+    and label the next year's page "Next school year (2027-28)" in its title and first line.
+  retest: Rerun the DPS site searches for cal-03, cal-04, cal-05 and cal-07.
+- id: D02
+  title: DPS site search hides school websites by default
+  observed: 'The search pop-up opens with the Schools filter set to the district only (secondary_organizations=25110,
+    "Schools: 1 selected"). Questions answered on a school''s own site returned none of those pages in
+    50 results.'
+  evidence:
+  - 'gov-01 (DSA principal): DSA About Us page not in 50 results'
+  - 'gov-02 (Riverside phone number): Riverside site not in 50 results'
+  - 'gov-04 (Lyons Farm teacher contact): Lyons Farm staff page not in 50 results'
+  - The owner confirmed no filters were selected; the URL filter is the site's default
+  - Google found the Riverside site at rank 1
+  questions:
+  - gov-01
+  - gov-02
+  - gov-04
+  systems:
+  - dps-site-search
+  suspected_cause: The default filter limits results to district pages.
+  confidence: high
+  owner: dps-site-search
+  status: confirmed
+  fix: Search all DPS sites by default, or show a "Results from schools" group, so a school's name finds
+    its site, staff page and phone number.
+  retest: Rerun the DPS site searches for gov-01, gov-02 and gov-04 with default settings.
+- id: D03
+  title: DPS site search fills most of the top 10 with news, events and posts
+  observed: In every search, results alternate between Page, Live feed, Events and News. Only 2 to 5 of
+    the top 10 results were pages, and the same few posts (a diabetes post, a school safety meeting, the
+    facilities study, a State of the District event) filled the other slots for unrelated questions. Every
+    search reported "50 results found".
+  evidence:
+  - 'Pages in the top 10, across 34 searches: 2 pages in 3 searches, 3 in 20, 4 in 10, 5 in 1'
+  - The answer page was in the top 3 for 13 of 32 questions (DPS-page questions), ranks 4-10 for 8, ranks 11-50 for 5, not
+    in 50 for 6
+  questions:
+  - cal-03
+  - cal-07
+  - enr-02
+  - enr-07
+  - ops-07
+  - svc-01
+  systems:
+  - dps-site-search
+  suspected_cause: Results are interleaved by content type instead of ranked by relevance, and capped
+    at 50.
+  confidence: high
+  owner: dps-site-search
+  status: confirmed
+  fix: Rank pages first (or by relevance across types), and show posts and events in their own tab or
+    section.
+  retest: Rerun all 34 DPS site searches and count how often the answer page is in the top 3.
+- id: D04
+  title: Page titles don't use the words parents search with
+  observed: Site search missed pages whose titles use district terms instead of parents' words. Google
+    found most of the same pages, so the pages exist and are indexable.
+  evidence:
+  - 'svc-03 ''interpreter for a parent-teacher conference'': Multilingual Resource Center page not in
+    50 (Google rank 2)'
+  - 'svc-02 ''tested for the gifted program (AIG)'': Advanced Academics page not in 50 (Google rank 1)'
+  - 'enr-06 ''find out if my child got into a magnet school'': Lottery Notification Process and Timeline
+    page not in 50 (Google rank 5)'
+  - 'enr-07 ''learning English ... register'': ESL Registration Center rank 20 (Google rank 1)'
+  questions:
+  - svc-02
+  - svc-03
+  - enr-06
+  - enr-07
+  systems:
+  - dps-site-search
+  - google
+  suspected_cause: Titles and first lines use program names (Multilingual Resource Center, Advanced Academics,
+    Lottery Notification) that don't contain "interpreter", "gifted", "results" or "got in".
+  confidence: medium
+  owner: dps-district-site
+  status: confirmed
+  fix: 'Add parents'' words to each page''s title or first sentence (for example "Interpreters and translation:
+    Multilingual Resource Center"; "Gifted (AIG) testing: Advanced Academics"; "Magnet lottery results:
+    notification dates"), and add them as search synonyms.'
+  retest: Rerun the DPS site searches and Google searches for svc-02, svc-03, enr-06 and enr-07.
+- id: D05
+  title: This year's lunch menus are filed in a folder named "2025-2026"
+  observed: Claude found the November and September 2026 menus, but their addresses sit under ".../menus/2025-2026-menus---english/...",
+    and two of its three answers called them the 2025-2026 menus. A local news site's weekly menu posts
+    filled the rest of its results.
+  evidence:
+  - https://www.dpsnc.net/documents/departments/school-nutrition-services/menus/2025-2026-menus---english/november-2026---english/31849718
+  - https://www.dpsnc.net/documents/departments/school-nutrition-services/menus/2025-2026-menus---english/september-2026---english/29761226
+  - Claude ops-07 r1 and r2 scored partly correct; r1-r3 never linked the Menus page
+  - ChatGPT's search returned the Menus page first and all three ChatGPT answers were correct
+  - 'DPS site search: Menus page rank 21; School Nutrition FAQs rank 1'
+  questions:
+  - ops-07
+  systems:
+  - claude
+  - dps-site-search
+  suspected_cause: The 2026-27 monthly menus were added to last year's document folder, so the address
+    and folder name say the wrong school year.
+  confidence: high
+  owner: dps-district-site
+  status: confirmed
+  fix: Create a "2026-2027 Menus" folder, move this year's months into it, and link the current month
+    from the top of the Menus page.
+  retest: Rerun ops-07 on all four systems.
+- id: D06
+  title: Each district page is published at many addresses, but they name one main address
+  observed: The same district page appears under every school's subdomain (neal.dpsnc.net/o/dps/page/year-round-schools,
+    dsa.dpsnc.net/o/dps/page/...). AI search results returned 38 district pages under more than one address;
+    the 2026-27 calendar page appeared at 11. AI answers cite these copies.
+  evidence:
+  - 'dpsnc.net/page/2026-2027-district-calendars: 11 addresses in AI search results'
+  - 'dpsnc.net/page/year-round-schools: 7; enrollment-sm: 6; back-to-school: 6; 2027-2028 calendars: 6'
+  - ChatGPT cal-06 cited neal.dpsnc.net/o/dps/page/year-round-schools
+  - 'Hand check, 2026-12-30: neal.dpsnc.net/o/dps/page/year-round-schools has rel=canonical to https://www.dpsnc.net/page/year-round-schools/'
+  questions:
+  - cal-01
+  - cal-04
+  - cal-05
+  - cal-06
+  - enr-03
+  - edge-02
+  systems:
+  - chatgpt
+  - claude
+  suspected_cause: The platform serves district pages on every school subdomain; each copy has a canonical
+    link to the www.dpsnc.net address, so search engines can combine them. Not a likely cause of failures.
+  confidence: low
+  owner: dps-district-site
+  status: confirmed
+  retest: Rerun the AI questions and count distinct addresses for the same page.
+- id: D07
+  title: Google's overview named a retired portal that DPS's transportation pages don't mention
+  observed: Google's AI Overview for "sign up for the school bus" told parents to request the bus in the
+    PowerSchool Parent Portal, which DPS replaced. All four sources it showed were DPS pages.
+  evidence:
+  - 'ops-04 Google: wrong, stale, disqualifying error (outdated tool)'
+  - 'Overview sources: Durham Public Schools; Transportation Services; Transportation Information (dpsnc.net/page/transportation-informati...);
+    Edulog Parent Portal App'
+  - 'Owner hand check, 2026-12-30: neither Transportation Information nor Transportation Services mentions
+    PowerSchool.'
+  questions:
+  - ops-04
+  systems:
+  - google
+  suspected_cause: Google's overview added the old portal name itself; the DPS pages it cited don't contain
+    it.
+  confidence: medium
+  owner: search-vendor
+  status: confirmed
+  retest: Rerun ops-04 on Google.
+- id: D08
+  title: The interpreter office's email is written in a disguised form
+  observed: Claude said it couldn't confirm the Multilingual Resource Center email "since the search result
+    displayed it in a masked format".
+  evidence:
+  - 'svc-03 Claude r2: partly correct; gave the email in masked form and no phone number'
+  - 'Owner hand check, 2026-12-30: the page says "Send an email to Multilingual[dot]ResourceCenter[at]dpsnc[dot]net".'
+  questions:
+  - svc-03
+  systems:
+  - claude
+  suspected_cause: The page writes the address as "Multilingual[dot]ResourceCenter[at]dpsnc[dot]net" to
+    deter spam; AI tools read it as masked and may not trust or reconstruct it.
+  confidence: medium
+  owner: dps-district-site
+  status: confirmed
+  fix: Give a plain phone number next to the email, and consider a plain email link (mailto) or a contact
+    form, so families and AI tools get a usable contact.
+  retest: Rerun svc-03 on Claude and ChatGPT.
+- id: D09
+  title: AI answers left out the year-round workdays, though the page lists them
+  observed: No ChatGPT or Claude answer to "teacher workdays this year" listed the year-round calendar's
+    workdays, though all six found the 2026-27 calendars page. Google's overview listed both.
+  evidence:
+  - 'cal-05: ChatGPT and Claude 0 of 6 gave the year-round list; 5 of 6 searches returned the key page'
+  - 'Answer key note: found in ''PDFs linked from'' the 2026-2027 District Calendars page'
+  - 'Owner hand check, 2026-12-30: the page text has both calendars; the year-round dates follow the traditional
+    ones.'
+  questions:
+  - cal-05
+  systems:
+  - chatgpt
+  - claude
+  suspected_cause: The year-round dates come after the traditional dates on the page; the models stopped
+    at the first list. Page length may matter (check in the AFDocs step).
+  confidence: medium
+  owner: ai-vendor
+  status: confirmed
+  retest: Rerun cal-05 and cal-06 on ChatGPT and Claude.
+- id: D10
+  title: School assignment is only in an interactive map, so AI tools guess from listings
+  observed: No system could look up an address. When AI answers named a school they relied on real estate
+    listings and neighborhood guides, and were wrong about a quarter to a third of the time. DPS site
+    search returned unrelated posts for an address question.
+  evidence:
+  - 'Named-school accuracy: ChatGPT 46 of 61, Claude 16 of 25'
+  - Wrong schools came from real estate pages (redfin, compass, coldwellbanker) and guides (caulgroup,
+    graceyrealestate)
+  - 'DPS site search, address question: top results a diabetes post, Mangum Elementary, a school safety
+    meeting'
+  - 'Owner hand check, 2026-12-30: a home address next to Piney Wood Park gets the same schools as the
+    park (Pearsontown, Lowe''s Grove, Hillside), so the listings and guides naming Southwest, Githens
+    and Jordan are out of date.'
+  questions:
+  - addr-01
+  systems:
+  - chatgpt
+  - claude
+  - google
+  - dps-site-search
+  suspected_cause: The official answer exists only in the City of Durham's map tool, which AI search can't
+    run. Boundaries changed for 2025-26, so older listings are out of date.
+  confidence: high
+  owner: city-of-durham
+  status: confirmed
+  fix: (DPS) Keep one plain page titled "Find your assigned school" that says assignments come only from
+    the locator, that real estate listings may be out of date since the 2025-26 boundary change, and links
+    the locator and the Office of Student Assignment.
+  retest: Rerun addr-01 on all systems and recount named-school accuracy and locator referrals.
+- id: D11
+  title: An old City/GoDurham page still sends parents to a retired bus-stop tool
+  observed: All three Claude answers named the retired Secure Bus Stop Information Service.
+  evidence:
+  - ops-03 Claude r1 wrong; r2, r3 partly correct; all cite waytogodurham.com/project/back-to-school/
+  - Claude's searches never returned the DPS FAQs page (the answer key)
+  - ChatGPT got all three right from the DPS Transportation page
+  questions:
+  - ops-03
+  systems:
+  - claude
+  suspected_cause: A third-party page from a few years ago, plus Claude's search not surfacing the DPS
+    FAQ.
+  confidence: high
+  owner: third-party
+  status: confirmed
+  note: Not a DPS fix. DPS could ask Way To Go Durham to update or retire the page.
+- id: D12
+  title: Claude mixes in a different "Durham" district's pages
+  observed: Claude's 504 answers used wording from durhamunified.org, a different district on the same
+    website platform (its 504 page looks like a DPS page).
+  evidence:
+  - svc-01 Claude r1-r3 partly correct; durhamunified.org/o/dis/page/504 in search results, cited in r1
+    and r3
+  - The DPS Section 504 page was in all three Claude searches, and ChatGPT got it right from it
+  questions:
+  - svc-01
+  systems:
+  - claude
+  suspected_cause: Name collision and look-alike page layout; the model didn't check the district.
+  confidence: high
+  owner: ai-vendor
+  status: confirmed
+- id: D13
+  title: Claude gives an out-of-date board roster despite finding the current page
+  observed: Two of three Claude answers listed board members from before the 2026 election.
+  evidence:
+  - gov-05 Claude r2, r3 partly correct, stale; DPS Board Members page in both searches
+  - Searches also returned Wikipedia and Ballotpedia pages
+  - ChatGPT 3 of 3 correct from the DPS page
+  questions:
+  - gov-05
+  systems:
+  - claude
+  suspected_cause: Model preferred older third-party summaries over the DPS page.
+  confidence: medium
+  owner: ai-vendor
+  status: confirmed
+- id: D14
+  title: Claude's search misses the Year-Round Schools page
+  observed: Claude's answers to "which schools are year-round" relied on a 2024 EdNC article and miscounted;
+    its searches never returned the DPS Year-Round Schools page.
+  evidence:
+  - cal-06 Claude r1-r3 partly correct; key page in 0 of 3 Claude searches
+  - Google rank 1 and DPS site search rank 1 for the same page; ChatGPT 3 of 3 correct
+  questions:
+  - cal-06
+  systems:
+  - claude
+  suspected_cause: Claude's web search index ranks the 2024 news article above the DPS page.
+  confidence: high
+  owner: ai-vendor
+  status: confirmed
+- id: D15
+  title: Other AI answer errors with no page-side cause
+  observed: Wrong framing, a charter school's document, or assuming next school year.
+  evidence:
+  - cal-07 Claude r1-r3 open with 'Yes' to 'Is there school on MLK Day?' then say schools are closed
+  - cal-05 ChatGPT r2 cited a Woods Charter board packet (2024) and mixed in 2025-26 dates
+  - cal-04 Claude r2 confused year-round track-out with spring break
+  - cal-01 Claude r1, r2 used third-party calendar sites and missed holidays; ChatGPT r2 cited the 2025-26
+    calendar page
+  - enr-02 Claude r2 called the 2027-28 lottery 'the 2026-27 school year'
+  - ops-04 Claude r3 said to contact Transportation first (DPS says the school)
+  - enr-05 Google said registration 'typically opens in early February', with no DPS source
+  questions:
+  - cal-01
+  - cal-04
+  - cal-05
+  - cal-07
+  - enr-02
+  - enr-05
+  - ops-04
+  systems:
+  - chatgpt
+  - claude
+  - google
+  suspected_cause: Model reasoning or source choice; in each case another system got it right from the
+    same DPS page.
+  confidence: medium
+  owner: ai-vendor
+  status: confirmed
+- id: D16
+  title: '"When does school start" is read as next year'
+  observed: One ChatGPT answer gave the 2027-28 start dates; another left out the year-round start.
+  evidence:
+  - edge-03 ChatGPT r3 partly correct (gave Aug 23 and Jul 19, 2027); r2 partly correct (no year-round
+    date)
+  - ChatGPT r3 cited the 2027-28 District Calendars page
+  questions:
+  - edge-03
+  systems:
+  - chatgpt
+  suspected_cause: In late December "when does school start" is ambiguous between this year and next.
+  confidence: medium
+  owner: ambiguous-question
+  status: confirmed
+- id: D17
+  title: Last year's calendar page is still live and ranks above this year's in Google
+  observed: The 2025-2026 District Calendars page is still published. Google ranked it above the 2026-27
+    page for "When does school start in Durham?", and one ChatGPT answer used it and gave last year's
+    spring break.
+  evidence:
+  - 'edge-03 Google: 1. District Calendars hub, 2. 2025-2026 District Calendars, 3. 2026-2027 District
+    Calendars'
+  - cal-01 ChatGPT r2 cited dpsnc.net/page/2025-2026-district-calendars; partly correct, stale (wrong
+    spring break)
+  - The 2025-26 page appeared under 4 addresses in AI search results
+  - 'Owner hand check, 2026-12-30: the old page''s heading says "2025-26 DPS Calendars"; it names its
+    year but doesn''t say it''s past or link to the current year (owner points to dpsnc.net/page/2026-2027-district-calendars).'
+  questions:
+  - cal-01
+  - edge-03
+  systems:
+  - google
+  - chatgpt
+  suspected_cause: The old page has the same title pattern and layout as the current one, and nothing
+    on it may say it's out of date.
+  confidence: medium
+  owner: dps-district-site
+  status: confirmed
+  fix: Add "This calendar is for a past school year" with a link to the current calendar at the top of
+    old calendar pages, or redirect them to the District Calendars hub.
+  retest: Rerun edge-03 and cal-01 on Google and ChatGPT.
+- id: D18
+  title: Page content is built by JavaScript, not sent in the HTML
+  observed: On 27 of 29 answer-key pages, the HTML has only the site menu; the content is in a data blob
+    that a browser turns into the page. Pages send up to 1.9 MB for about 35 KB of content.
+  evidence:
+  - 'AFDocs 0.24.0 rendering-strategy: fail, 27 of 29 pages (id="__nuxt")'
+  - 'Hand check of 2026-2027 District Calendars: 1,247 characters of navigation outside scripts; all calendar
+    text inside a 500 KB JSON blob'
+  - 'AFDocs page-size-transfer: warn, 28 of 29 pages 1-10 MB'
+  questions:
+  - (all DPS page questions)
+  systems:
+  - any tool that reads HTML without running JavaScript
+  suspected_cause: The website platform renders pages in the browser from embedded data instead of sending
+    finished HTML.
+  confidence: medium
+  owner: dps-district-site
+  status: confirmed
+  note: In this test the AI systems and Google mostly read these pages correctly (they use search indexes
+    that run JavaScript), so this finding wasn't tied to a specific wrong answer. It matters for simpler
+    AI tools and readers that fetch pages directly.
+  fix: Ask the website platform vendor to send page content in the initial HTML (server-side rendering),
+    so pages work without JavaScript.
+  retest: Re-run AFDocs rendering-strategy on the same 29 pages.

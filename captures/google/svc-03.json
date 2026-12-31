@@ -1,0 +1,127 @@
+{
+  "case_id": "svc-03",
+  "system": "Google Search",
+  "query": "How do I get an interpreter for a parent-teacher conference at Durham Public Schools?",
+  "captured_at": "2026-12-30T14:28:33-05:00",
+  "window_title": "How do I get an interpreter for …Public Schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "svc-03.png",
+  "page_text": "raw/svc-03.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "[Highlight start] Ask your child's teacher or school front office first [Highlight end] —schools routinely schedule conference interpreters on your behalf—and if you need direct help, contact the Durham Public Schools (DPS) Multilingual Resource Center. How to request one Start with the school: Tell the teacher or main office which language you need when you book the conference so they can build interpreter availability into the time slot. Contact the Multilingual Resource Center: If your conference is coming up fast or the school hasn't confirmed coverage, reach out directly: Phone: (919) 560-2510 (or (919) 560-2000 for staff extensions) Email: Multilingual.ResourceCenter@dpsnc.net Location: 2107 Hillandale Road, Durham, NC 27705 Check program-specific channels: For Exceptional Children (EC) meetings or languages other than Spanish, staff and coordinators also use dedicated district request workflows (including early education/pre-K channels). You can review general contacts on the DPS Multilingual Resource Center page . Helpful details to share up front Your child's full name, school, and grade The conference date, time window, and format (in-person, phone, or video) The exact spoken or signed language (and dialect, if relevant) Whether you also need written materials translated (note that written translation is a separate process from live interpretation)",
+      "source_links": [
+        "Durham Public Schools",
+        "DPS Multilingual Resource Center page",
+        "Translation Practices (Prácticas de traducción) | DURHAM",
+        "Multilingual Resource Center",
+        "Languages other than Spanish"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "DPS Multilingual Resource Center page",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Translation Practices (Prácticas de traducción) | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › translation-practices-prc...",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Multilingual Resource Center",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Languages other than Spanish",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Translation Practices (Prácticas de traducción) | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › translation-practices-prc...",
+        "snippet": "The request must be sent to MRC[underscore] Translation [at]dpsnc[dot]net. Translations will be handled in the order they are received. ... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Multilingual Resource Center | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › multilingual-resource-c...",
+        "snippet": "Oct 31, 2024 — Need to reach us? Send an email to Multilingual[dot]ResourceCenter[at]dpsnc[dot]... 919) 560-2510 . If ... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "School & District Interpreting in Durham, NC - NowLanguage",
+        "site": "nowlanguage.com",
+        "display_url": "https://www.nowlanguage.com › interpreters › school-int...",
+        "snippet": "IEP meetings , evaluations, parent conferences , and enrollment season — interpreters who know special-ed vocabulary and speak the languages your families ... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Languages other than Spanish | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › languages-other-than-sp...",
+        "snippet": "The Languages other than Spanish interpreter request form is available by clicking here. (If the request involves a pre-Kinde... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "EC (Niños y niñas excepcionales) | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › ec-ninos-y-ninas-excepcionales",
+        "snippet": "Nov 25, 2026 — The Languages other than Spanish interpreter request form is available by clicking here. The translation request form is available by clicking ... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Directory (Directorio) | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › directory-directorio",
+        "snippet": "Nov 16, 2026 — Any school -based employee who provides interpretation services must be evaluated by the Mu... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "DPS Central - Exceptional Children - Durham Public Schools",
+        "site": "DPS Central",
+        "display_url": "https://central.dpsnc.net › exceptional-children",
+        "snippet": "If requesting a foreign language other than Spanish, or an interpreter for an MD... email the request to Multilingual.ResourceCenter@dpsnc.net ... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "Language Access | Durham, NC",
+        "site": "City of Durham, NC (.gov)",
+        "display_url": "https://www.durhamnc.gov › Language-Access",
+        "snippet": "Request interpretation and translation services free of charge when engaging with City services, activities, or programs. docume... Read more"
+      },
+      {
+        "rank": 9,
+        "title": "Durham Interpreting Services | City",
+        "site": "Interpreter IO",
+        "display_url": "https://interpreter.io › City › durham-interpreting-services",
+        "snippet": "Services are delivered through on-site interpreting , over-the-phone (OPI), and video remote (VRI) to support healthcare providers, ... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

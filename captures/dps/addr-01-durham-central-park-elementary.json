@@ -1,0 +1,436 @@
+{
+  "case_id": "addr-01-durham-central-park-elementary",
+  "system": "dpsnc.net site search",
+  "query": "What is my local elementary school? My address is 501 Foster Street, Durham, NC 27701.",
+  "captured_at": "2026-12-30T15:07:30-05:00",
+  "window_title": "DURHAM PUBLIC SCHOOLS | Home",
+  "page_url": "dpsnc.net/?q=What+is+my+local+elementary+school?+My+address+is+501+Foster+Street,+Durham,+NC+27701.&secondary_organizations=25110",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "addr-01-durham-central-park-elementary.png",
+  "page_text": "raw/addr-01-durham-central-park-elementary.txt",
+  "truncated": false,
+  "results": {
+    "results_found": 50,
+    "filters": {
+      "Date": 0,
+      "Schools": 1,
+      "Type": 0
+    },
+    "url_filters": {
+      "secondary_organizations": [
+        "25110"
+      ]
+    },
+    "results": [
+      {
+        "rank": 1,
+        "type": "Live feed",
+        "site": "Durham Public Schools",
+        "published": "Oct 15, 2026",
+        "updated": "Oct 15, 2026",
+        "text": "💙 Supporting healthy scholars starts with informed families!DPS parents and lega..."
+      },
+      {
+        "rank": 2,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Jul 02, 2026",
+        "updated": "Jul 02, 2026",
+        "text": "Mangum Elementary School 9008 Quail Roost RoadDurham, NC 27503(919) 560-3948North RegionFEEDER PATH:Lucas..."
+      },
+      {
+        "rank": 3,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "published": "Dec 16, 2026",
+        "updated": null,
+        "text": "Join us for a districtwide conversation about school safety on Thursday, January... School (6806 Garrett Rd.). We’ll talk about how DPS works to keep students and s...",
+        "title": "Community Conversation: School Safety",
+        "event_date": "Jan 7, 2027 from 6:00 PM to 7:30 PM"
+      },
+      {
+        "rank": 4,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Dec 10, 2026",
+        "updated": "Dec 10, 2026",
+        "text": "Facilities Study Information Superintendent Dr. Anthony Lewis explains what the proposed study would examine ..."
+      },
+      {
+        "rank": 5,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Dec 20, 2024",
+        "updated": "Aug 04, 2026",
+        "text": "Family Academy /o/dps/page/family-academy"
+      },
+      {
+        "rank": 6,
+        "type": "Live feed",
+        "site": "Durham Public Schools",
+        "published": "Sep 03, 2026",
+        "updated": "Sep 03, 2026",
+        "text": "Join Durham Public Schools Superintendent Dr. Anthony S. Lewis for the 2026 Stat..."
+      },
+      {
+        "rank": 7,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Dec 23, 2024",
+        "updated": "Mar 28, 2025",
+        "text": "2023-2028 DPS Strategic Plan Durham, North Carolina, is a thriving, diverse, and progressive community. It is..."
+      },
+      {
+        "rank": 8,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Special Meeting (Facilities Committee)",
+        "event_date": "Jan 5, 2027 from 11:00 AM to 1:00 PM",
+        "published": "Aug 03, 2026"
+      },
+      {
+        "rank": 9,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Dec 21, 2026",
+        "updated": "Dec 21, 2026",
+        "text": "Interested in Montessori PreK? Apply in the DPS Lottery! Preschool gives parents the opportunity to enroll in high-quality Montessori pro..."
+      },
+      {
+        "rank": 10,
+        "type": "Live feed",
+        "site": "Durham Public Schools",
+        "published": "Sep 02, 2026",
+        "updated": "Sep 02, 2026",
+        "text": "State Accountability Data Reports Historic Student Performance Gains for DPS in ..."
+      },
+      {
+        "rank": 11,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Aug 05, 2026",
+        "updated": "Aug 05, 2026",
+        "text": "W.G. Pearson Elementary School 3501 Fayetteville St.Durham, NC 27707(919) 560-3988Year-Round Calendar SchoolAva..."
+      },
+      {
+        "rank": 12,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "published": "Sep 24, 2026",
+        "updated": null,
+        "text": "Policy Committee Meeting Dec 17, 2026 from 12:00 PM to 1:30 PM 511 Cleveland St, Durham, NC 27701, USA",
+        "title": "Policy Committee Meeting",
+        "event_date": "Dec 17, 2026 from 12:00 PM to 1:30 PM"
+      },
+      {
+        "rank": 13,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Dec 11, 2026",
+        "updated": "Dec 11, 2026",
+        "text": "DPS Board of Education Approves New Leaders in Operations Division The Durham Public Schools Board of Education has approved new leaders in DPS's O..."
+      },
+      {
+        "rank": 14,
+        "type": "Live feed",
+        "site": "Durham Public Schools",
+        "published": "Aug 12, 2026",
+        "updated": "Aug 12, 2026",
+        "text": "Congratulations to Paula Januzzi-Godfrey, Media Coordinator at Glenn Elementary ..."
+      },
+      {
+        "rank": 15,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Jul 01, 2026",
+        "updated": "Jul 01, 2026",
+        "text": "Eno Valley Elementary 117 Milton RoadDurham, NC 27712(919) 560-3915Northern RegionFEEDER PATH:Carringt..."
+      },
+      {
+        "rank": 16,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Work Session",
+        "event_date": "Jan 14, 2027 from 5:30 PM to 9:30 PM",
+        "published": "Jul 06, 2026"
+      },
+      {
+        "rank": 17,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Dec 07, 2026",
+        "updated": "Dec 07, 2026",
+        "text": "Become a DPS Expert! Apply to the 2027 S.P.A.R.K. Academy Get to know DPS. Help others discover it, too. Apply for DPS S.P.A.R.K. Academy ..."
+      },
+      {
+        "rank": 18,
+        "type": "Live feed",
+        "site": "Durham Public Schools",
+        "published": "Aug 12, 2026",
+        "updated": "Aug 12, 2026",
+        "text": "The countdown is ON!The first day of school for our traditional calendar student..."
+      },
+      {
+        "rank": 19,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Jul 01, 2026",
+        "updated": "Jul 01, 2026",
+        "text": "Easley Elementary School 302 Lebanon CircleDurham, NC 27712(919) 560-3913Year-Round Calendar School | Nor..."
+      },
+      {
+        "rank": 20,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Legislative Steering Committee",
+        "event_date": "Jan 5, 2027 from 5:30 PM to 7:00 PM",
+        "published": "Dec 21, 2026"
+      },
+      {
+        "rank": 21,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Nov 17, 2026",
+        "updated": "Nov 17, 2026",
+        "text": "Share your Experience: Take the DPS Family Experience Survey DPS families: We want to hear from you! What’s working well at your child’s scho..."
+      },
+      {
+        "rank": 22,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Policy Committee Meeting",
+        "event_date": "Jan 21, 2027 from 12:00 PM to 1:30 PM",
+        "published": "Sep 24, 2026"
+      },
+      {
+        "rank": 23,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Jul 02, 2026",
+        "updated": "Jul 02, 2026",
+        "text": "Sandy Ridge Elementary School 1417 Old Oxford HighwayDurham, NC 27704(919) 560-2695North RegionFEEDER PATH:Luc..."
+      },
+      {
+        "rank": 24,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Nov 10, 2026",
+        "updated": "Nov 10, 2026",
+        "text": "Dollars & Decisions: Entering 2027-28 with Financial Stability While Facing Cert... Achieving and sustaining financial stability for DPS As Durham Public Schools in..."
+      },
+      {
+        "rank": 25,
+        "type": "Live feed",
+        "site": "Durham Public Schools",
+        "published": "Feb 18, 2026",
+        "updated": "Feb 18, 2026",
+        "text": "Mark your calendar for the DPS Sustainability Summit 2026 🌎Join us on March 7, 2..."
+      },
+      {
+        "rank": 26,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Special Meeting (Finance Committee)",
+        "event_date": "Jan 6, 2027 from 10:00 AM to 12:00 PM",
+        "published": "Dec 15, 2026"
+      },
+      {
+        "rank": 27,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Nov 19, 2026",
+        "updated": "Nov 19, 2026",
+        "text": "Meet Daneen Omer, DPS' November 2026 #BuildingOurFuture Student of the Month According to her principal, Brandon Hodges, Daneen Omer is the epitome of schola..."
+      },
+      {
+        "rank": 28,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Dec 23, 2024",
+        "updated": "Jan 21, 2026",
+        "text": "About Us About Durham Public Schools Welcome to Durham Public Schools: Igniting Limitless..."
+      },
+      {
+        "rank": 29,
+        "type": "Live feed",
+        "site": "Durham Public Schools",
+        "published": "Feb 11, 2026",
+        "updated": "Feb 11, 2026",
+        "text": "💦 DID YOU KNOW? 💦Our second graders at Fayetteville Street Elementary are making..."
+      },
+      {
+        "rank": 30,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Special Meeting (Academics Committee)",
+        "event_date": "Jan 7, 2027 from 11:00 AM to 1:00 PM",
+        "published": "Aug 03, 2026"
+      },
+      {
+        "rank": 31,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Nov 05, 2026",
+        "updated": "Nov 05, 2026",
+        "text": "The ‘Wright’ Track (and Field!): Hillside Graduate Takes Hometown Pride with Her... Jessica Wright is an internationally competitive track and field pro athlete. Sh..."
+      },
+      {
+        "rank": 32,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Dec 23, 2024",
+        "updated": "Oct 28, 2026",
+        "text": "School Improvement Plans School improvement planning provides a mechanism for identifying needs and estab..."
+      },
+      {
+        "rank": 33,
+        "type": "Live feed",
+        "site": "Durham Public Schools",
+        "published": "Feb 04, 2026",
+        "updated": "Feb 04, 2026",
+        "text": "Weather Update: Two-hour delay on Thursday, Feb. 5Due to the winter weather fore..."
+      },
+      {
+        "rank": 34,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Nov 17, 2026",
+        "updated": "Nov 17, 2026",
+        "text": "Jade Payton and Virginia Peralta: It All Adds Up: DPS Grad and DPS Senior Combin... If it were up to Jade Payton and Virginia Peralta, math would be everyone’s favo..."
+      },
+      {
+        "rank": 35,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "published": "Jul 06, 2026",
+        "updated": null,
+        "text": "Board of Education Work Session Dec 10, 2026 from 5:30 PM to 9:30 PM 511 Cleveland St, Durham, NC 27701, USA",
+        "title": "Board of Education Work Session",
+        "event_date": "Dec 10, 2026 from 5:30 PM to 9:30 PM"
+      },
+      {
+        "rank": 36,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Aug 05, 2026",
+        "updated": "Aug 05, 2026",
+        "text": "Bethesda Elementary School 2009 S. Miami Blvd.Durham, NC 27704(919) 560-3920East RegionFEEDER PATH:Neal Mid..."
+      },
+      {
+        "rank": 37,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Oct 26, 2026",
+        "updated": "Oct 26, 2026",
+        "text": "DPS Names 2026-2027 DPS Principal of the Year Dr. Tawauna Stewart, principal of Rogers-Herr Middle School, has been named 2026..."
+      },
+      {
+        "rank": 38,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Oct 05, 2026",
+        "updated": "Oct 05, 2026",
+        "text": "Books for K Goes Districtwide in Durham, Putting Ten New Books in the Hands of E... This October, every kindergartner in Durham Public Schools will choose 10 brand-..."
+      },
+      {
+        "rank": 39,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Regular Monthly Meeting",
+        "event_date": "Jan 28, 2027 from 6:30 PM to 9:30 PM",
+        "published": "Jul 06, 2026"
+      },
+      {
+        "rank": 40,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Sep 25, 2026",
+        "updated": "Sep 25, 2026",
+        "text": "DPS Announces Chief Legal Counsel, and Two School Leaders Johnell Daye, III has been appointed Chief Legal Counsel for Durham Public Schoo..."
+      },
+      {
+        "rank": 41,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Oct 09, 2026",
+        "updated": "Oct 09, 2026",
+        "text": "DPS names Felicia Sledge Director of Multi-Tiered Systems of Supports Felicia Sledge, currently serving as the district’s Multi-Tiered System of Suppo..."
+      },
+      {
+        "rank": 42,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Special Meeting (Finance Committee)",
+        "event_date": "Jan 20, 2027 from 11:00 AM to 1:00 PM",
+        "published": "Aug 03, 2026"
+      },
+      {
+        "rank": 43,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Oct 09, 2026",
+        "updated": "Oct 09, 2026",
+        "text": "Higher Ground - ‘One Path, One Purpose:’ Lakewood Elementary’s Focus on Student ... If you ask Jeri Jackson why her school enjoyed a significant surge in student pe..."
+      },
+      {
+        "rank": 44,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Aug 05, 2026",
+        "updated": "Nov 16, 2026",
+        "text": "School Nurse Directory The health and well-being of our students is a top priority at Durham Public Sch..."
+      },
+      {
+        "rank": 45,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Dec 23, 2024",
+        "updated": "Jun 30, 2025",
+        "text": "DPS Video Gallery 1st Day at ECHSOn the eve of the opening of Durham Public Schools specialty high..."
+      },
+      {
+        "rank": 46,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Dec 23, 2024",
+        "updated": "Sep 12, 2026",
+        "text": "Enrollment Welcome to Durham Public Schools!(Desplázate hasta el final de la página para ve..."
+      },
+      {
+        "rank": 47,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Sep 11, 2026",
+        "updated": "Sep 11, 2026",
+        "text": "DPS Board Appoints New Curriculum and Instruction Leadership Dr. Sharron Williams has been named Executive Director of Curriculum and Instruc..."
+      },
+      {
+        "rank": 48,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "published": "Aug 03, 2026",
+        "updated": null,
+        "text": "Board of Education Special Meeting (Facilities Committee) Dec 1, 2026 from 11:00 AM to 1:00 PM 511 Cleveland St, Durham, NC 27701, USA",
+        "title": "Board of Education Special Meeting (Facilities Committee)",
+        "event_date": "Dec 1, 2026 from 11:00 AM to 1:00 PM"
+      },
+      {
+        "rank": 49,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Special Meeting (Facilities Committee)",
+        "event_date": "Feb 2, 2027 from 11:00 AM to 1:00 PM",
+        "published": "Aug 03, 2026"
+      },
+      {
+        "rank": 50,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Sep 18, 2026",
+        "updated": "Sep 18, 2026",
+        "text": "Lowe’s Grove Middle School: Stronger Relationships, Improved Results Lowe’s Grove Middle School is enjoying a period of significant transformation. N..."
+      }
+    ],
+    "end_of_results": true
+  }
+}

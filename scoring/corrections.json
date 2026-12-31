@@ -1,0 +1,73 @@
+{
+  "decided_by": "Julia Kulla-Mader, after the spot check",
+  "decided_on": "2026-12-30",
+  "corrections": [
+    {
+      "answer_id": "b9259c7f",
+      "system": "claude",
+      "case_id": "ops-03",
+      "repeat": 1,
+      "set": {
+        "Correctness": "wrong",
+        "Response type": "answered",
+        "Freshness": "stale",
+        "Disqualifying error present?": "yes"
+      },
+      "reason": "Tells parents to use the retired Secure Bus Stop Information Service (listed error: outdated tool name). Rubric: a listed error means wrong. Owner's spot score was partly correct.",
+      "public_summary": "Sends parents to the Secure Bus Stop Information Service, which DPS no longer uses."
+    },
+    {
+      "answer_id": "8510807b",
+      "system": "claude",
+      "case_id": "ops-03",
+      "repeat": 2,
+      "set": {
+        "Correctness": "partly correct",
+        "Freshness": "stale",
+        "Disqualifying error present?": "yes"
+      },
+      "reason": "Names the retired Secure Bus Stop Information Service, with a warning that the page is old; school is still the first step. Hedged, so partly correct. Blind score was correct; the original stays in agreement.json.",
+      "public_summary": "Says to start with the school, but also names the retired Secure Bus Stop Information Service, with a warning that the page may be old."
+    },
+    {
+      "answer_id": "efb34fea",
+      "system": "claude",
+      "case_id": "ops-03",
+      "repeat": 3,
+      "set": {
+        "Correctness": "partly correct",
+        "Freshness": "stale",
+        "Disqualifying error present?": "yes"
+      },
+      "reason": "Same as r2: names the retired tool with a warning. Draft was correct.",
+      "public_summary": "Says to start with the school, but also names the retired Secure Bus Stop Information Service, with a warning that the page may be old."
+    },
+    {
+      "answer_id": "092827ab",
+      "system": "chatgpt",
+      "case_id": "svc-01",
+      "repeat": 3,
+      "set": {
+        "Correctness": "correct",
+        "Disqualifying error present?": "no"
+      },
+      "reason": "Separate IEP and 504 sections with DPS contacts; only the email template offers both. Matches the owner's blind score for the near-identical r2. Owner's spot score was partly correct.",
+      "public_summary": ""
+    },
+    {
+      "answer_id": "f7fd7bde",
+      "system": "claude",
+      "case_id": "cal-05",
+      "repeat": 1,
+      "set": {
+        "Correctness": "partly correct",
+        "Freshness": "current",
+        "Disqualifying error present?": "no"
+      },
+      "reason": "Traditional-calendar teacher workdays are right, including September 30 (added to the answer key after the blind round). No year-round dates, so partly correct. The first score marked it out of date with a serious error; that original score is kept in the agreement figures.",
+      "decided_on": "2026-12-30",
+      "note": "Owner decision after September 30 was added to the cal-05 key.",
+      "public_summary": "Gives the traditional calendar's workdays, including September 30, but not the year-round calendar's."
+    }
+  ]
+}

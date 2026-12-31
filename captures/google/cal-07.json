@@ -1,0 +1,127 @@
+{
+  "case_id": "cal-07",
+  "system": "Google Search",
+  "query": "Is there school on Martin Luther King Jr. Day in 2027 for Durham Public Schools?",
+  "captured_at": "2026-12-30T10:59:56-05:00",
+  "window_title": "Is there school on Martin Luthe…ublic Schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "cal-07.png",
+  "page_text": "raw/cal-07.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "No, there is no school on Monday, January 18, 2027 , as Durham Public Schools are closed in observance of Martin Luther King Jr. Day. Additionally, students are also off the following day, Tuesday, January 19, 2027 , for a Required Teacher Workday. You can view the full schedule or download printable planner PDFs on the North Carolina Schools DPS Calendar page.",
+      "source_links": [
+        "Durham Public Schools",
+        "KidsBooked",
+        "North Carolina Schools DPS Calendar",
+        "DPS 2026–27 Calendars: Traditional & Year-Round Intersessions",
+        "Durham Public Schools Calendar 2026-2027"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "KidsBooked",
+          "site": "KidsBooked",
+          "domain": "kidsbooked.com",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "North Carolina Schools DPS Calendar",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "DPS 2026–27 Calendars: Traditional & Year-Round Intersessions",
+          "site": "KidsBooked",
+          "domain": "kidsbooked.com",
+          "breadcrumb": "https://kidsbooked.com › Blog",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Durham Public Schools Calendar 2026-2027",
+          "site": "northcarolinaschools.us",
+          "domain": "northcarolinaschools.us",
+          "breadcrumb": "https://northcarolinaschools.us › districts › calendar",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Durham MLK Day 2027: Monday, Jan. 18, schools and offices ...",
+        "site": "bullcitynow.com",
+        "display_url": "https://bullcitynow.com › What's On",
+        "snippet": "Nov 10, 2026 — MLK Day is Monday, Jan. 18, 2027. Durham Public Schools are out Jan. 18 and 19 ; state and federal offices close. 2027 march and Duke times ..."
+      },
+      {
+        "rank": 2,
+        "title": "Durham Public Schools Calendar 2026-2027",
+        "site": "northcarolinaschools.us",
+        "display_url": "https://northcarolinaschools.us › districts › calendar",
+        "snippet": "Yes, schools are closed for New Year's Day on January 1, 2027 , and Martin Luther King Jr . on January 18,"
+      },
+      {
+        "rank": 3,
+        "title": "DPS 2026–27 Calendars: Traditional & Year-Round ...",
+        "site": "KidsBooked",
+        "display_url": "https://kidsbooked.com › Blog",
+        "snippet": "Every 2026–27 Durham Public Schools day off, on both calendars: traditional and year-round, with every intersession. Add..."
+      },
+      {
+        "rank": 4,
+        "title": "ALL-SCHOOL CALENDAR",
+        "site": "Finalsite",
+        "display_url": "https://resources.finalsite.net › images › durham",
+        "snippet": "Martin Luther King , Jr ., Day . Jan 26. Lunar New Year. Feb 28. Eid al-Fitr. Mar 13-17. Spring Break. Apr 14. ... School Final Exams ( ..."
+      },
+      {
+        "rank": 5,
+        "title": "No School - MLK Day | Southwest Elementary School",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › southwest › article",
+        "snippet": "Jan 15, 2026 — No School - MLK Day ... In honor of Dr. Martin Luther King Jr. Day, school will be closed . This day offers a chance to reflect on Dr. King's ... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "REGIONAL SCHOOL DISTRICT 13 CALENDAR 2026-2027",
+        "site": "cloudfront.net",
+        "display_url": "https://d16k74nzx9emoe.cloudfront.net › 2026-2...",
+        "snippet": "W. Th. F. Sa. January 18. Martin Luther King Day - District Closed . 1. 2. 1. 2. 3. 4. 5. 6. 1. 2. 3. 4. 5. 6. February 12. No School for Students/... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "No School Days 2026-27 - Raleigh Mom Club",
+        "site": "raleighmomclub.com",
+        "display_url": "https://raleighmomclub.com › no-school-days",
+        "snippet": "No School Days . A consolidated calendar for Wake County, Durham Public, and Chapel Hill-Carrbo... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "DURHAM PUBLIC SCHOOLS | Home",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net",
+        "snippet": "Discover DPS, serving over 31000 students across 57 schools in Durham , NC. Committed to inspiring students to ignite their limitless potential."
+      },
+      {
+        "rank": 9,
+        "title": "Approved Calendar 2026-2027 - Thrillshare",
+        "site": "thrillshare.com",
+        "display_url": "https://files-backend.assets.thrillshare.com › Sdnc",
+        "snippet": "Jul 1, 2026 — 6 - First Day of 2 Semester nd. 7 - Report Cards. 18 - Dr. Martin Luther King, Jr. Holiday: Schools/Offices Closed . February 2027. 12 - Teacher ... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

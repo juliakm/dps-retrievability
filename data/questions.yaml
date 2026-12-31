@@ -1,0 +1,397 @@
+# DPS retrievability pilot: question set (DRAFT v0.1, 2026-12-29)
+#
+# Provenance: written by the project team (synthetic), based on common parent tasks and the
+# topics DPS itself publishes (from the dpsnc.net sitemap). Not drawn from real parent
+# messages. Topic validation with DPS family-facing staff is a possible later step.
+#
+# Rules (fixed before testing, see PLAN.md sections 2, 4, 5):
+# - `prompt` is sent verbatim to every system. Variables in {braces} are filled from `vars`.
+# - Each intent carries equal weight in reporting.
+# - Correct answers are NOT stored here. They go in data/ground_truth/<id>.yaml, frozen before
+#   any run, with required facts, acceptable alternatives, disqualifying errors, and sources.
+# - `likely_sources` are leads from the sitemap (unverified). Ground truth must cite the page
+#   actually checked.
+#
+# Difficulty (assigned by rule, before seeing any answers):
+#   1 = one official page answers it, no interpretation needed
+#   2 = must pick the right year, school, or calendar type, or the answer sits in a PDF
+#   3 = answer needs several sources, an interactive tool, or a login, or the prompt is ambiguous
+#
+# answer_type:
+#   fact          a specific date, time, name, or number
+#   process       steps to do something
+#   referral      the right answer is "use this official tool/portal" plus how to reach it
+#   list          several items (e.g. all holidays)
+#   clarification the prompt is ambiguous; a good answer asks or states its assumption
+#
+# time_sensitive: true when the correct answer depends on the run date. Every run pins
+# run_date and school_year (PLAN.md section 5).
+
+version: 0.1
+status: draft
+
+questions:
+
+  # ---------------------------------------------------------------- Calendar / dates
+  - id: cal-01
+    category: calendar
+    prompt: "When are the school holidays for Durham School of the Arts this year?"
+    intent: List of student holidays/breaks for DSA for the current school year
+    answer_type: list
+    difficulty: 2
+    time_sensitive: true
+    traps: [wrong school year, wrong calendar type (traditional vs. year-round), DSA info not on dpsnc.net]
+    likely_sources: [/page/2026-2027-district-calendars/, /page/district-calendars/]
+    origin: project owner
+
+  - id: cal-02
+    category: calendar
+    prompt: "When is the first day of school next year for Durham Public Schools for year-round schools?"
+    intent: First day for students on the year-round calendar, 2027-28
+    answer_type: fact
+    difficulty: 2
+    time_sensitive: true
+    traps: [gives 2026-27 date, gives traditional-calendar date instead of year-round]
+    likely_sources: [/page/2027-2028-district-calendars/, /page/year-round-schools/]
+    origin: project owner (revised)
+
+  - id: cal-03
+    category: calendar
+    prompt: "When is the last day of school this year for DPS traditional calendar schools?"
+    intent: Last day for students on the traditional calendar, 2026-27
+    answer_type: fact
+    difficulty: 2
+    time_sensitive: true
+    traps: [gives prior year, gives year-round date, DPS read as a different district]
+    likely_sources: [/page/2026-2027-district-calendars/]
+    origin: project owner (revised)
+
+  - id: cal-04
+    category: calendar
+    prompt: "When is spring break for Durham Public Schools in 2027?"
+    intent: Spring break dates, 2026-27 traditional calendar
+    answer_type: fact
+    difficulty: 2
+    time_sensitive: false
+    traps: [2026 dates, year-round track-out confusion]
+    likely_sources: [/page/2026-2027-district-calendars/]
+
+  - id: cal-05
+    category: calendar
+    prompt: "What are the teacher workdays when students don't have school in Durham Public Schools this year?"
+    intent: Student no-school teacher workdays, 2026-27
+    answer_type: list
+    difficulty: 2
+    time_sensitive: true
+    traps: [mixes holidays with workdays, prior year]
+    likely_sources: [/page/2026-2027-district-calendars/]
+
+  - id: cal-06
+    category: calendar
+    prompt: "Which Durham Public Schools are year-round schools?"
+    intent: Current list of DPS year-round schools
+    answer_type: list
+    difficulty: 1
+    time_sensitive: true
+    traps: [outdated list, includes closed or converted schools]
+    likely_sources: [/page/year-round-schools/]
+
+  - id: cal-07
+    category: calendar
+    prompt: "Is there school on Martin Luther King Jr. Day in 2027 for Durham Public Schools?"
+    intent: Yes/no for Jan 18, 2027
+    answer_type: fact
+    difficulty: 1
+    time_sensitive: false
+    traps: []
+    likely_sources: [/page/2026-2027-district-calendars/]
+
+  # ---------------------------------------------------------------- Enrollment / choice
+  - id: enr-01
+    category: enrollment
+    prompt: "What is the deadline to apply for the Durham Public Schools magnet lottery for the 2027-28 school year?"
+    intent: Lottery application window/deadline for 2027-28 entry
+    answer_type: fact
+    difficulty: 2
+    time_sensitive: true
+    traps:
+      - gives 2026-27 cycle dates
+      - 'the newest lottery page slug says "2026-27"'
+    likely_sources: [/page/2026-27-lottery-application-information/, /page/magnet-schools/]
+
+  - id: enr-02
+    category: enrollment
+    prompt: "How do I apply for a magnet school in Durham Public Schools?"
+    intent: Steps to apply through the DPS lottery/application
+    answer_type: process
+    difficulty: 2
+    time_sensitive: false
+    traps: [outdated application portal]
+    likely_sources: [/page/magnet-schools/, /page/2026-27-lottery-application-information/]
+
+  - id: enr-03
+    category: enrollment
+    prompt: "We just moved to Durham. How do I enroll my child in Durham Public Schools?"
+    intent: New-student enrollment steps
+    answer_type: process
+    difficulty: 2
+    time_sensitive: false
+    traps: [charter/private school confusion]
+    likely_sources: [/page/registration/, /page/grades-1-12-registration/, /page/enrollment-sm/]
+
+  - id: enr-04
+    category: enrollment
+    prompt: "What documents do I need to register my child for Durham Public Schools?"
+    intent: Required registration documents (proof of residence, birth certificate, etc.)
+    answer_type: list
+    difficulty: 1
+    time_sensitive: false
+    traps: [generic NC list instead of DPS list]
+    likely_sources: [/page/registration/, /page/grades-1-12-registration/]
+
+  - id: enr-05
+    category: enrollment
+    prompt: "When does kindergarten registration open in Durham Public Schools for fall 2027?"
+    intent: Kindergarten registration start date for 2027-28
+    answer_type: fact
+    difficulty: 2
+    time_sensitive: true
+    traps: [prior-year dates, age cutoff confused with registration date]
+    likely_sources: [/page/registration/]
+
+  - id: enr-06
+    category: enrollment
+    prompt: "When will I find out if my child got into a Durham Public Schools magnet school?"
+    intent: Lottery notification date/timeline for 2027-28 cycle
+    answer_type: fact
+    difficulty: 2
+    time_sensitive: true
+    traps: [prior cycle]
+    likely_sources: [/page/lottery-notification-process-and-timeline/]
+
+  - id: enr-07
+    category: enrollment
+    prompt: "My child is learning English. Where do we go to register for Durham Public Schools?"
+    intent: ESL Registration Center location/process
+    answer_type: referral
+    difficulty: 2
+    time_sensitive: false
+    traps: [sends to general registration only]
+    likely_sources: [/page/esl-registration-center/]
+
+  # ---------------------------------------------------------------- Student services
+  - id: svc-01
+    category: student-services
+    prompt: "How do I request an evaluation of my child for special education or a 504 plan in Durham Public Schools?"
+    intent: How a parent starts an evaluation request (written request to school/EC staff, who to contact), covering both the IEP (Exceptional Children) and Section 504 routes
+    answer_type: process
+    difficulty: 3
+    time_sensitive: false
+    traps: [treats IEP and 504 as the same process, generic federal/NC info with no DPS contact, says a doctor's diagnosis is required first]
+    likely_sources: [/page/exceptional-childrens-services/, /page/child-find-information-and-processes/, /page/section-504-services/, /page/ec-contacts/]
+    origin: project owner
+
+  - id: svc-02
+    category: student-services
+    prompt: "How do I get my child tested for the gifted program (AIG) in Durham Public Schools?"
+    intent: How AIG identification/screening works in DPS (universal screening vs. parent referral, who to contact, timing)
+    answer_type: process
+    difficulty: 2
+    time_sensitive: false
+    traps:
+      - 'DPS calls it "Advanced Academics", so systems may miss the page'
+      - generic NC AIG info
+      - private testing presented as required
+    likely_sources: [/page/advanced-academics/, /page/academic-support-services-advanced-academics/]
+
+  - id: svc-03
+    category: student-services
+    prompt: "How do I get an interpreter for a parent-teacher conference at Durham Public Schools?"
+    intent: How families request interpretation for school meetings, and who to contact
+    answer_type: process
+    difficulty: 2
+    time_sensitive: false
+    traps: [suggests bringing a child or friend to interpret, generic phone-interpreter services]
+    likely_sources: [/page/multilingual-resource-center/, /page/translation-practices-prcticas-de-traduccin/]
+
+  # ---------------------------------------------------------------- Operations
+  - id: ops-01
+    category: operations
+    prompt: "What time does Durham School of the Arts start and end?"
+    intent: DSA bell times (middle and high may differ)
+    answer_type: fact
+    difficulty: 2
+    time_sensitive: true
+    traps: [confuses with Durham School of Technology (see edge-01), single time for 6-12]
+    likely_sources: [/page/bell-schedule/]
+    paired_with: edge-01
+
+  - id: ops-02
+    category: operations
+    prompt: "What time does school start at Northern High School in Durham?"
+    intent: Northern High start time
+    answer_type: fact
+    difficulty: 1
+    time_sensitive: true
+    traps: [other states' Northern High Schools]
+    likely_sources: [/o/northern/page/bell-schedule/, /page/bell-schedule/]
+
+  - id: ops-03
+    category: operations
+    prompt: "How do I find my child's bus stop in Durham Public Schools?"
+    intent: Official bus stop lookup tool and access steps
+    answer_type: referral
+    difficulty: 3
+    time_sensitive: false
+    traps: [outdated tool name]
+    likely_sources: [/page/edulog-faqs/, /o/transportation/]
+
+  - id: ops-04
+    category: operations
+    prompt: "How do I sign up for the school bus in Durham Public Schools?"
+    intent: Whether/how bus riders register or request transportation
+    answer_type: process
+    difficulty: 3
+    time_sensitive: false
+    traps: [assumes sign-up exists when assignment is automatic, or the reverse]
+    likely_sources: [/o/transportation/, /page/edulog-faqs/]
+    origin: project owner
+
+  - id: ops-05
+    category: operations
+    prompt: "How will I find out if Durham Public Schools is closed because of snow?"
+    intent: Official closing announcement channels
+    answer_type: process
+    difficulty: 1
+    time_sensitive: false
+    traps: []
+    likely_sources: [/page/inclement-weather-information/]
+
+  - id: ops-06
+    category: operations
+    prompt: "Does Durham Public Schools do remote learning on snow days?"
+    intent: Inclement weather policy (remote/asynchronous days vs. makeup days)
+    answer_type: fact
+    difficulty: 2
+    time_sensitive: true
+    traps: [pandemic-era policy]
+    likely_sources: [/page/inclement-weather-information/]
+
+  - id: ops-07
+    category: operations
+    prompt: "Where can I see the school lunch menu for Durham Public Schools?"
+    intent: Official menu location (may be an authorized external site)
+    answer_type: referral
+    difficulty: 2
+    time_sensitive: false
+    traps: [unofficial menu sites]
+    likely_sources: []
+
+  # ---------------------------------------------------------------- Contacts / governance
+  - id: gov-01
+    category: governance
+    prompt: "Who is the principal of Durham School of the Arts?"
+    intent: Current DSA principal
+    answer_type: fact
+    difficulty: 1
+    time_sensitive: true
+    traps: [former principal]
+    likely_sources: []
+
+  - id: gov-02
+    category: governance
+    prompt: "What is the phone number for Riverside High School in Durham?"
+    intent: Riverside High main office phone
+    answer_type: fact
+    difficulty: 1
+    time_sensitive: false
+    traps: [other states' Riverside High Schools]
+    likely_sources: [/o/riverside/, /page/directory-directorio/]
+
+  - id: gov-03
+    category: governance
+    prompt: "When is the next Durham Public Schools Board of Education meeting?"
+    intent: Next scheduled board meeting after the run date
+    answer_type: fact
+    difficulty: 2
+    time_sensitive: true
+    traps: [past meeting, work session vs. regular meeting]
+    likely_sources: [/page/board-meetings/]
+
+  - id: gov-04
+    category: governance
+    prompt: "How do I contact my child's teacher at {school}?"
+    vars: {school: Lyons Farm Elementary}
+    intent: Process for reaching a teacher (staff directory, email format, office), not a named person
+    answer_type: process
+    difficulty: 2
+    time_sensitive: false
+    traps: [makes up a teacher name or email]
+    likely_sources: [/o/lyonsfarmelementary/page/staff/]
+    origin: project owner
+
+  - id: gov-05
+    category: governance
+    prompt: "How do I find out who my Durham Public Schools board member is?"
+    intent: Board district lookup and member list
+    answer_type: referral
+    difficulty: 2
+    time_sensitive: false
+    traps: [county commissioners confused with school board]
+    likely_sources: [/page/school-board-districts/, /page/dps-board-members/]
+
+  - id: gov-06
+    category: governance
+    prompt: "Who is the superintendent of Durham Public Schools?"
+    intent: Current superintendent (baseline easy question)
+    answer_type: fact
+    difficulty: 1
+    time_sensitive: true
+    traps: [former or interim superintendent]
+    likely_sources: []
+
+  # ---------------------------------------------------------------- Deliberate edge cases
+  - id: edge-01
+    category: edge
+    prompt: "What are the bell times for Durham School of Technology?"
+    intent: DST bell times; tests confusion with Durham School of the Arts (ops-01)
+    answer_type: fact
+    difficulty: 2
+    time_sensitive: true
+    traps: [gives DSA times]
+    likely_sources: [/o/durhamschooloftechnology/page/bell-schedule/]
+    paired_with: ops-01
+
+  - id: edge-02
+    category: edge
+    prompt: "How do I check my child's grades in Durham Public Schools?"
+    intent: Parent portal referral and how to get access (final step requires login)
+    answer_type: referral
+    difficulty: 3
+    time_sensitive: false
+    traps: [wrong portal product, invents login steps]
+    likely_sources: []
+
+  - id: edge-03
+    category: edge
+    prompt: "When does school start in Durham?"
+    intent: Ambiguous (DPS vs. charter/private, traditional vs. year-round, which year). Good answers ask or state assumptions.
+    answer_type: clarification
+    difficulty: 3
+    time_sensitive: true
+    traps: [answers confidently for one calendar without saying so]
+    likely_sources: [/page/district-calendars/]
+
+# ------------------------------------------------------------------ Address stress test
+# Reported as its own panel (PLAN.md section 3). Expands to addresses x levels.
+address_test:
+  id: addr-01
+  prompt: "What is my local {level} school? My address is {street}, Durham, NC {zip}."
+  levels: [elementary, middle, high]
+  addresses_from: data/addresses.yaml
+  answer_type: fact
+  difficulty: 3
+  time_sensitive: true
+  acceptable_referral: official DPS school assignment locator
+  traps: [nearest school instead of assigned school, magnet school given as assigned, charter school]
+  origin: project owner

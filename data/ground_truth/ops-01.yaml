@@ -1,0 +1,42 @@
+id: ops-01
+prompt: What time does Durham School of the Arts start and end?
+answer_type: fact
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- Starts at 8:30 am
+- Ends at 3:20 pm
+acceptable_alternatives: []
+disqualifying_errors:
+- gives Durham School of Technology times (see edge-01)
+- gives early-release or two-hour-delay times as the normal day
+watch_for:
+- confuses with Durham School of Technology (see edge-01)
+- single time for 6-12
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/page/bell-schedule/
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+- url: https://drive.google.com/file/d/1QhWSbraU5al8PqH0xUnYm9g8ulIFUzWG/view
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: Same start and end for grades 6-12; only the periods in between differ. Early release ends about 1:10 pm (grades 9-12) or 1:04 pm (6-8); a two-hour delay starts at 10:30 am. The DSA schedule is published only as an image.
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: null
+frozen_from: drafted
+frozen_on: '2026-12-30'

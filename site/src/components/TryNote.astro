@@ -1,0 +1,8 @@
+---
+// The color guide, written into the "each square is one answer" note so it gets read, not skipped.
+const { right = 'right', wrong = 'wrong' } = Astro.props as { right?: string; wrong?: string };
+---
+<p class="trynote">Each square is one answer: <i class="dot correct" aria-hidden="true"></i>&nbsp;{right},{' '}
+<i class="dot" aria-hidden="true"></i>&nbsp;partly right,{' '}<i class="dot wrong" aria-hidden="true"></i>&nbsp;{wrong}.
+I asked ChatGPT and Claude every question three times, because they can answer differently each time. I searched
+Google once.</p>

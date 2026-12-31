@@ -1,0 +1,129 @@
+{
+  "case_id": "ops-06",
+  "system": "Google Search",
+  "query": "Does Durham Public Schools do remote learning on snow days?",
+  "captured_at": "2026-12-30T14:33:20-05:00",
+  "window_title": "Does Durham Public Schools do…n snow days? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "ops-06.png",
+  "page_text": "raw/ops-06.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "es",
+    "ai_overview": {
+      "text": "[Highlight start] Yes— Durham Public Schools (DPS) can use remote learning on snow days [Highlight end] , though it isn't automatic and they also call traditional closures (no remote learning) or delays depending on conditions. How It Works in Durham Mixed approach: DPS weighs road checks, bus routes, and forecasts before deciding between a delay, a full closure, or a remote learning day. For example, during winter 2026 weather, DPS used a mix of remote learning days, two-hour delays, and traditional snow days. State cap on remote days: Under North Carolina rules, districts can use up to 5 remote learning days per school year (with waiver exceptions in extreme cases like hurricanes) toward the 1,025-hour instructional requirement. Once those are used or if conditions don't fit remote work, banked days or calendar make-ups come into play. What a remote day looks like: When called, facilities close and students are typically expected to complete assignments (often asynchronous via platforms like Canvas or prepped packets). Where to check: Alerts go out the night before or early morning via district alerts, social media, local media, and the DPS weather decision guide . In Reddit's r/bullcity , multiple users noted that remote assignments are often framed around meeting North Carolina seat-time rules so the district doesn't have to tack on make-up days later. If you're planning around a specific student or upcoming forecast, let me know: Whether your student is in elementary, middle, high school, or a program like Ignite (assignment formats can differ) If you want district alert/notification setup details for Durham, NC",
+      "source_links": [
+        "Carolina Public Press",
+        "Durham Public Schools",
+        "DPS weather decision guide",
+        "Reddit's r/bullcity",
+        "How Durham Public Schools Decides on Weather-Related Closures and Delays | DURHAM",
+        "Snow days for NC schools becoming rare even when there's ...",
+        "DPS schools tomorrow, Friday, remote learning day, facilities ..."
+      ],
+      "sources": [
+        {
+          "label": "Carolina Public Press",
+          "site": "Carolina Public Press",
+          "domain": "carolinapublicpress.org",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "DPS weather decision guide",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Reddit's r/bullcity",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "How Durham Public Schools Decides on Weather-Related Closures and Delays | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › article",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Snow days for NC schools becoming rare even when there's ...",
+          "site": "Carolina Public Press",
+          "domain": "carolinapublicpress.org",
+          "breadcrumb": "https://carolinapublicpress.org › Recent News",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "DPS schools tomorrow, Friday, remote learning day, facilities ...",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "How Durham Public Schools Decides on Weather-Related ...",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › article",
+        "snippet": ""
+      },
+      {
+        "rank": 2,
+        "title": "Ignite Remote Learning Plan for Inclement Weather",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › igniteacademy › article",
+        "snippet": "Dec 10, 2025 — Please view the details for the Ignite Remote Learning Plan when the district calls for a \" Remote Learning Day \" due to inclement weather. Read more"
+      },
+      {
+        "rank": 3,
+        "title": "Durham School Snow Day Policy",
+        "site": "Facebook",
+        "display_url": "https://www.facebook.com › fb-answers › school-snow-...",
+        "snippet": "According to recent discussions, DPS typically announces closures or delays on t... remote learning may be implemented on snow days . For the most ... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Snow days for NC schools becoming rare even when ...",
+        "site": "Carolina Public Press",
+        "display_url": "https://carolinapublicpress.org › Recent News",
+        "snippet": "Feb 12, 2026 — Virtual school ing has largely taken place of traditional snow days in NC. It avoids makeup days, but educational results are mixed bag."
+      },
+      {
+        "rank": 5,
+        "title": "With remote learning, will kids ever have a snow day again?",
+        "site": "WRAL",
+        "display_url": "https://www.wral.com › Archive › 19494585",
+        "snippet": "Jan 27, 2021 — When snow is in the forecast, school systems used to close for the day . However, with remote"
+      },
+      {
+        "rank": 6,
+        "title": "Remote Learning Plan | The School for Creative Studies",
+        "site": "Durham Public Schools",
+        "display_url": "https://scs.dpsnc.net › page › remot...",
+        "snippet": ""
+      },
+      {
+        "rank": 7,
+        "title": "Wake, Durham schools going to remote learning ...",
+        "site": "Yahoo",
+        "display_url": "https://www.yahoo.com › news › articles › wake-durha...",
+        "snippet": "Jan 27, 2026 — Both districts opted for remote learning because of the threat of black ice. Parents who spoke to ABC11 said that, though... can be a headache, ... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

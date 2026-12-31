@@ -1,0 +1,136 @@
+{
+  "case_id": "cal-05",
+  "system": "Google Search",
+  "query": "What are the teacher workdays when students don't have school in Durham Public Schools this year?",
+  "captured_at": "2026-12-30T10:58:59-05:00",
+  "window_title": "What are the teacher workdays w…ols this year? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "cal-05.png",
+  "page_text": "raw/cal-05.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "For the 2026–2027 school year, Durham Public Schools has teacher workdays (with no school for students) spread across both its Traditional and Year-Round calendars . Since today is December 30, 2026, the remaining workdays for the rest of the school year (January–June 2027) are listed first, followed by the earlier dates from fall 2026. Remaining Traditional Calendar Workdays (Spring 2027) Students on the standard schedule have no classes on these dates: Tuesday, January 19, 2027: Required workday Wednesday, February 10, 2027: Required workday Monday, April 5, 2027: Required workday Wednesday, April 28, 2027: Required workday Thursday, June 10 – Friday, June 11, 2027: Post-year required workdays Remaining Year-Round Workdays (Spring 2027) For students attending year-round schools (such as Easley, Holt, Pearsontown, or Rogers-Herr), the remaining teacher workdays are: January 8, 2027 (required) February 10, 2027 (required) March 15, 2027 (optional) April 2 & April 28, 2027 (required) June 10–11, 2027 (post-year required) Earlier Fall 2026 Workdays (Already Passed) Traditional schedule: August 17–21 (pre-year), September 21, September 30, November 2–3, November 23, and December 21–22. Year-round schedule: July 13–17 (pre-year), August 19, September 21, October 9, November 3, November 23, and December 21–22. Note: Several workdays serve as inclement weather makeup reserves, and specialty campuses like early colleges follow slightly different schedules. You can download printable PDFs or sync iCal files directly from the DPS 2026-2027 Calendars page. To narrow down dates for your exact school, share a couple of details:",
+      "source_links": [
+        "Durham Public Schools",
+        "Agenda Hero Magic",
+        "KidsBooked",
+        "DPS Central",
+        "2026-2027 District Calendars - Durham Public Schools",
+        "DPS 2026–27 Calendars: Traditional & Year-Round ...",
+        "Early Release Days - DPS Central"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Agenda Hero Magic",
+          "site": "Agenda Hero Magic",
+          "domain": "agendahero.com",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "KidsBooked",
+          "site": "KidsBooked",
+          "domain": "kidsbooked.com",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "DPS Central",
+          "site": "DPS Central",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "2026-2027 District Calendars - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "DPS 2026–27 Calendars: Traditional & Year-Round ...",
+          "site": "KidsBooked",
+          "domain": "kidsbooked.com",
+          "breadcrumb": "https://kidsbooked.com › Blog",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Early Release Days - DPS Central",
+          "site": "DPS Central",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "2026-2027 District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2026-2027-district-cale...",
+        "snippet": "17-21 | Required Teacher Workdays . 24 | First Day of School. Calendar for September 2026, with special emphasis o... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Durham Public Schools Calendar 2025- 2026",
+        "site": "northcarolinaschools.us",
+        "display_url": "https://cdn.northcarolinaschools.us › printables",
+        "snippet": "Last day of student attendance for the 2025-2026 school year . Jun 11 – 12 Required Teacher Workday . Jun 15 – 17 (end-of-"
+      },
+      {
+        "rank": 3,
+        "title": "DPS 2026–27 Calendars: Traditional & Year-Round ...",
+        "site": "KidsBooked",
+        "display_url": "https://kidsbooked.com › Blog",
+        "snippet": "The year -round calendar has 4 intersessions this school year , counting the weekdays with no school : Sep 22–Oct 8 (13 weekdays), Jan 4–7 (4 weekdays), Mar 16–19 ... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › district-calendars",
+        "snippet": "This page serves as the central home for all Durham Public Schools calendars for current and upcoming academic school years . Use the links below to access ... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Durham Public Schools calendar 2026-27",
+        "site": "mavolife.com",
+        "display_url": "https://mavolife.com › School calendars",
+        "snippet": "Winter break: no school. Students do not attend December 21–22 for teacher workdays , December 23 for annual leave, December 24–25 and 28 for holidays, ... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "No School for Students on May 1: DPS Designates ...",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › article",
+        "snippet": "Apr 20, 2026 — No School for Students on May 1: DPS Designates Optional Teacher Workday ... During a special called Board meeting on Monday, April 20, the Durham ... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "2023-2024 Traditional Calendar - BoardDocs",
+        "site": "Diligent",
+        "display_url": "https://go.boarddocs.com › Board.nsf › files",
+        "snippet": "Teacher Workday (no school for students ). End of Quarter. Early Release. Required ). First & Last Day of School"
+      },
+      {
+        "rank": 8,
+        "title": "No School - Teacher Workday | Southwest Elementary ...",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › southwest › article",
+        "snippet": "Oct 27, 2025 — There will be no school on Tuesday, November 4th due to a scheduled Teacher Workday . Enjoy the day off - see you back in class soon, ... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

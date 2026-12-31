@@ -1,0 +1,120 @@
+{
+  "case_id": "edge-02",
+  "system": "Google Search",
+  "query": "How do I check my child's grades in Durham Public Schools?",
+  "captured_at": "2026-12-30T14:37:38-05:00",
+  "window_title": "How do I check my child's grad…ublic Schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "edge-02.png",
+  "page_text": "raw/edge-02.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "You can check your child's grades in Durham Public Schools (DPS) [Highlight start] through the Infinite Campus Parent Portal [Highlight end] (which replaced PowerSchool starting in the 2025–26 school year). If you already have an account Log in online. Visit the DPS Campus Parent Portal and enter your parent username and password. Use the mobile app. Download the Campus Parent app from the Apple App Store or Google Play Store and search for \"Durham Public Schools\" to sign in. View grades. Open the menu (three horizontal lines in the top left) and select Grades to view current coursework, or select Documents to download official report cards. If you need to set up a new account Go to the setup portal. Visit the NCSIS Parent Portal Access website. Verify your student. Select Durham Public Schools , then enter your child's Student ID number, first and last name, and date of birth. Complete verification. Select your name from the parent/guardian list and request a 6-digit verification code via text or email (this must match the contact info your child's school has on file). Note: If you don't know your child's Student ID number or your contact information on file is outdated, contact your child's school front office or data manager to get your activation details. Are you running into a specific issue with logging in or finding your child's Student ID? Let me know and I can help you troubleshoot!",
+      "source_links": [
+        "Durham Public Schools",
+        "NCSIS Parent Portal Access",
+        "Infinite Campus/Campus Parent App",
+        "Individual Student Reports/Results (ISRs) | DURHAM",
+        "Campus Parent - Login | Durham Public Schools"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "NCSIS Parent Portal Access",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Infinite Campus/Campus Parent App",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Individual Student Reports/Results (ISRs) | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › individual-student-repo...",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Campus Parent - Login | Durham Public Schools",
+          "site": "NC.gov",
+          "domain": "320.ncsis.gov",
+          "breadcrumb": "https://320.ncsis.gov › portal › parents › psu320durham",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Individual Student Reports/Results (ISRs) | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › individual-student-repo...",
+        "snippet": "You must login to Parent Portal via a web browser - NOT the app. · You can review additional information about accessing ISRs via ... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Infinite Campus/Campus Parent App | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › infinitecampusparent-p...",
+        "snippet": "This system will replace PowerSchool as your one-stop-shop for grades , attendance, and other important school information. Watch this video to preview the"
+      },
+      {
+        "rank": 3,
+        "title": "DPS District Report Card | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › dps-district-report-card",
+        "snippet": "School report cards provide information about school - and district-level data in a number of areas, including student performance an... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Campus Parent - Login | Durham Public Schools",
+        "site": "NC.gov",
+        "display_url": "https://320.ncsis.gov › portal › parents › psu320durham",
+        "snippet": "Durham Public Schools . Parent Username: (Required). Password: (Required) Show. Forgot Password? Forgo... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Panorama Data Dashboard - DPS Central",
+        "site": "DPS Central",
+        "display_url": "https://central.dpsnc.net › panorama-data-dashboard",
+        "snippet": "To view the Student Success Dashboard, click Applications (in the upper right), then click Student Success. Trainings & Resources. Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Clever | Log in with Clever",
+        "site": "Clever",
+        "display_url": "https://clever.com › dpsnc",
+        "snippet": "Durham Public School DistrictChange. Durham Public School DistrictChange · keyAd... Log in with Clever . Badge. Log in with Office 365. Get help. Read more"
+      },
+      {
+        "rank": 7,
+        "title": "DPS Canvas Discovery Page",
+        "site": "Durham Public Schools",
+        "display_url": "https://canvas.dpsnc.net",
+        "snippet": "Search this site. Embedded Files. Skip to main content. Skip to navigation. DPS Canvas Discovery Page · Home · Staff Support · Parent Support. Read more"
+      },
+      {
+        "rank": 8,
+        "title": "Parent Guide to Assessments in DPS | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › parent-guide-to-assessm...",
+        "snippet": "Below are the links to our current resources outlining various assessments administered within DPS: Parent's Right to Know for Testing - English l ... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

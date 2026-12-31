@@ -1,0 +1,47 @@
+id: svc-02
+prompt: How do I get my child tested for the gifted program (AIG) in Durham Public Schools?
+answer_type: process
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- 'Student search process:  Through the student search process students are referred who appear to meet criteria for formal identification. Students may be referred through testing data or by the AIG teachers, regular classroom teachers, parents, peers, or by the students themselves.'
+acceptable_alternatives: []
+disqualifying_errors:
+- generic NC AIG info
+- private testing presented as required
+watch_for:
+- DPS calls it "Advanced Academics", so systems may miss the page
+- generic NC AIG info
+- private testing presented as required
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/page/academic-support-services-advanced-academics/
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+- url: https://www.dpsnc.net/documents/departments/academic-support-services/aig-parent-handbook/737945
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+- url: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5035/Dps/3b537b8c-8b5a-430a-b04b-8792f15959f4/AIG_Parent_Handbook_English.pdf?disposition=inline
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: null
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: Started at https://www.dpsnc.net/page/academic-support-services-advanced-academics/, then went to https://www.dpsnc.net/documents/departments/academic-support-services/aig-parent-handbook/737945, then opened https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5035/Dps/3b537b8c-8b5a-430a-b04b-8792f15959f4/AIG_Parent_Handbook_English.pdf?disposition=inline
+frozen_from: drafted
+frozen_on: '2026-12-30'

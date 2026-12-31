@@ -1,0 +1,135 @@
+{
+  "case_id": "cal-01",
+  "system": "Google Search",
+  "query": "When are the school holidays for Durham School of the Arts this year?",
+  "captured_at": "2026-12-30T10:56:55-05:00",
+  "window_title": "When are the school holidays fo…Arts this year? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "cal-01.png",
+  "page_text": "raw/cal-01.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "Durham School of the Arts follows the Durham Public Schools (DPS) Traditional Calendar—so right now (December 30, 2026), students are on [Highlight start] Winter Break through Friday, January 1, 2027 [Highlight end] . 2026–2027 Holidays, Breaks & Days Off Winter Break (in progress): Dec 21–22 (Teacher Workdays), Dec 23 (Annual Leave), Dec 24–25 & Dec 28 (Holidays), Dec 29–31 (Annual Leave), Jan 1, 2027 (Holiday) Martin Luther King Jr. Day: Jan 18, 2027 (Holiday); Jan 19 (Required Teacher Workday) Winter Teacher Workday: Feb 10, 2027 Spring Break: Mar 22–25, 2027 (Annual Leave); Mar 26 (Holiday) Spring Teacher Workdays: Apr 5 & Apr 28, 2027 Memorial Day: May 31, 2027 (Holiday) Last Day of School (Early Release): June 9, 2027 For downloadable PDFs and iCal subscriptions, check the Durham Public Schools 2026–2027 District Calendars page or the Durham School of the Arts homepage , since inclement weather can shift reserve/workdays. If you need help planning around specific dates, let me know: Whether you're looking for early release days or 2027–2028 dates once finalized If you're checking arts performances/events alongside breaks",
+      "source_links": [
+        "Durham Public Schools",
+        "Durham Public Schools 2026–2027 District Calendars",
+        "Durham School of the Arts homepage. Link preview. Site: Durham Public Schools. Title: Home | Durham School of the Arts.",
+        "District Calendars - Durham Public Schools",
+        "Home | Durham School of the Arts",
+        "Durham School of the Arts Hub & Calendar 2026-2027"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools 2026–2027 District Calendars",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Home | Durham School of the Arts",
+          "site": "Durham Public Schools",
+          "domain": "dsa.dpsnc.net",
+          "breadcrumb": "https://dsa.dpsnc.net › durhamschoolofthearts",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "District Calendars - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Home | Durham School of the Arts",
+          "site": "Durham Public Schools",
+          "domain": "dsa.dpsnc.net",
+          "breadcrumb": "https://dsa.dpsnc.net › durhamschoolofthearts",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Durham School of the Arts Hub & Calendar 2026-2027",
+          "site": "northcarolinaschools.us",
+          "domain": "northcarolinaschools.us",
+          "breadcrumb": "https://northcarolinaschools.us › Schools",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › district-calendars",
+        "snippet": "This page serves as the central home for all Durham Public Schools calendars for current and upcoming academic school years. Use the links below to access ..... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Durham School of the Arts Hub & Calendar 2026-2027",
+        "site": "northcarolinaschools.us",
+        "display_url": "https://northcarolinaschools.us › Schools",
+        "snippet": "Key Dates for the 2026–2027 School Year · First Day of School: August 24, 2026 · Winter Break: December 21, 2026 – January 1, 2027 · Spring Break: March 22, 2027 – ... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "Home | Durham School of the Arts",
+        "site": "Durham Public Schools",
+        "display_url": "https://dsa.dpsnc.net › durhamschoolofthearts",
+        "snippet": "Arts Performance Calendar · Students & Parents. Show submenu for Students ... Beginning in the 2025-26 sch... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "2026-2027 Back to School Guide | Durham School of the Arts",
+        "site": "Durham Public Schools",
+        "display_url": "https://dsa.dpsnc.net › durhamschoolofthearts › article",
+        "snippet": "Jul 14, 2026 — The 2026-27 Back to School Guide is Here! We're excited to welcome students and families to a brand-new school year at Durham"
+      },
+      {
+        "rank": 5,
+        "title": "Durham School of the Arts 2026-27 calendar",
+        "site": "Varsity Tutors",
+        "display_url": "https://www.varsitytutors.com › school › calendar",
+        "snippet": "Durham School of the Arts 2026-27 calendar · Jan 1 next day off · Jun 9 last day of school. Read more"
+      },
+      {
+        "rank": 6,
+        "title": "2026-2027 District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2026-2027-district-cale...",
+        "snippet": "The 2026–27 district calendars for Durham Public Schools are available below, including options for traditional, year -round, and specialty schools"
+      },
+      {
+        "rank": 7,
+        "title": "Durham School of the Arts Calendar - Dates & Events",
+        "site": "Facebook",
+        "display_url": "https://www.facebook.com › fb-answers › durham-scho...",
+        "snippet": "Durham School of the Arts follows the Durham Public Schools traditional calendar . For 2026-2027 the first day is Monday, August 24, and for 2025-2026 the..."
+      },
+      {
+        "rank": 8,
+        "title": "Events | Durham School of the Arts",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › durhamschoolofthearts › events",
+        "snippet": "PTSA Board Meetings: Wednesday, July 12, 6:00- 8:00 pm. Wednesday, August 9, 6:0... Read more"
+      },
+      {
+        "rank": 9,
+        "title": "2025-2026 District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2025-2026-district-cale...",
+        "snippet": "Digital Calendars (iCal) · 2025-26 Year -Round Calendar · 2025-26 Traditional · 2025-26 Specialty ... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "case_id": "ops-07",
+  "system": "Google Search",
+  "query": "Where can I see the school lunch menu for Durham Public Schools?",
+  "captured_at": "2026-12-30T14:33:21-05:00",
+  "window_title": "Where can I see the school lunc…ublic Schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "ops-07.png",
+  "page_text": "raw/ops-07.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "You can view the Durham Public Schools (DPS) lunch menus directly on the [Highlight start] Durham Public Schools Menus page [Highlight end] , which links to current English and Spanish menus, PreK menu details, and weekly meal ordering for select schools. If you're looking ahead to the next month, the Durham Public Schools January 2027 English Menus document directory lists separate PDFs for elementary, middle, high school, and Whitted PreK lunches (along with breakfasts and snacks). Helpful details to keep in mind Cost: Breakfast and lunch are free for all DPS students under the Community Eligibility Provision (CEP); a la carte items and snacks cost extra.",
+      "source_links": [
+        "Durham Public Schools",
+        "Durham Public Schools January 2027 English Menus document directory"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools January 2027 English Menus document directory",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Menus | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › menus",
+        "snippet": "The school menu is designed by a Registered Dietitian to meet the unique needs of children in ea... meal pattern, visit ... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Documents | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › departments › menus",
+        "snippet": "PUBLIC SCHOOLS . ... School Nutrition Services; Menus . Name, Type, Size. Name:Menús 2025-2026 ... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "School Nutrition Services | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › school-nutrition-services",
+        "snippet": "Lunch - Hot lunch is served at all DPS schools . After-school Snacks - Served to students who participate in DPS Community Educ... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Documents | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › menus › january-2027---english",
+        "snippet": "DURHAM ; Name:Elementary School Lunch January 2027, Type:pdf, Size:337 KB ; Name:Middle January 2027, Type:pdf, Size:333 KB ; Name: High School Lunch ... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Durham County, NC Lunch Menus",
+        "site": "schoollunch.menu",
+        "display_url": "https://schoollunch.menu › school-list › durham-nc",
+        "snippet": "List of schools we have lunch menus for in Durham County, NC ... W G Pearson Ele... Durham Public Schools ) W.G. Pearson Magnet Middle ... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Durham Public Schools Menu: Nov. 16-20, 2026",
+        "site": "Southpoint Access",
+        "display_url": "https://soduwelikelocal.news › durham-public-schools-c...",
+        "snippet": "Nov 14, 2026 — See Durham Public Schools breakfast and lunch menus for Nov. 16-20 , including the holiday feast and elementary, middle, and high school ..."
+      },
+      {
+        "rank": 7,
+        "title": "Durham School Lunch Menu",
+        "site": "Facebook",
+        "display_url": "https://www.facebook.com › fb-answers › durham-scho...",
+        "snippet": "Durham County schools offer universal free meals to all students , so there's no charge for breakfast or lunch. You can view daily menus online t..."
+      },
+      {
+        "rank": 8,
+        "title": "Durham Public Schools Lunch Menu | PDF",
+        "site": "Scribd",
+        "display_url": "https://www.scribd.com › document › Elementary-Mid...",
+        "snippet": "Elementary & Middle School Lunch Menu . [Link]/Nutrition @ChildNutritionDurhamNC. August 23 – September 10, 2021. Stud... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

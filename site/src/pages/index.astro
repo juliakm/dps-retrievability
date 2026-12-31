@@ -1,0 +1,114 @@
+---
+import Base from '../layouts/Base.astro';
+import Dots from '../components/Dots.astro';
+import { data, url, mainQuestions, verdict, answersOf, tally, countLine, qById, longDate } from '../lib/data';
+import TryNote from '../components/TryNote.astro';
+
+const checked = mainQuestions.filter((q) => !q.unverifiable);
+const byLevel = (l: number) => checked.filter((q) => verdict(q).level === l);
+const wrongQs = byLevel(0), partlyQs = byLevel(1), rightQs = byLevel(2);
+
+const bus = qById('ops-03');
+const workdays = qById('cal-05');
+const piney = ['elementary', 'middle', 'high'].map((l) => ({ ...qById(`addr-01-piney-wood-park-${l}`), level: l[0].toUpperCase() + l.slice(1) }));
+
+const ad = data.address;
+const named = ad.chatgpt.named_school + ad.claude.named_school;
+const namedRight = ad.chatgpt.named_correct + ad.claude.named_correct;
+const referred = ad.chatgpt.referred + ad.claude.referred;
+const addrN = ad.chatgpt.n + ad.claude.n;
+
+const s = data.search;
+const fixes = data.recommendations.slice(0, 3);
+---
+<Base masthead>
+  <p>When parents have a school question, many ask ChatGPT, Claude, or Google before they open the district
+  website. I asked {mainQuestions.length} common questions about Durham Public Schools (DPS), plus a school-assignment
+  question for eight public parks. I checked every answer against DPS’s own pages.</p>
+  <p>Most answers were correct. The wrong and incomplete ones show where information on the DPS website is hard to reach, and what steps would help.</p>
+
+  <h2>Three examples</h2>
+  <TryNote />
+
+  <article class="card example">
+    <span class="label">Buses</span>
+    <h3><a href={url('questions/ops-03/')}>“{bus.prompt}”</a></h3>
+    <div class="example-dots"><Dots q={bus} /></div>
+    <p>DPS says bus stop information comes from your child’s school, and the current bus app is the Edulog Parent Portal. All three
+    ChatGPT answers and Google’s AI Overview got this right. All three Claude answers named the Secure Bus Stop
+    Information Service, a tool DPS no longer uses. An old City of Durham page for GoDurham still links to it.</p>
+    <p>On dpsnc.net, search listed the Transportation Services page first. The FAQ page with the answer was sixth.</p>
+    <p class="small">The right answer: <a href="https://www.dpsnc.net/page/faqs">FAQs page</a> on dpsnc.net ·{' '}
+    <a href={url('fixes/#D11')}>Why the old tool still comes up</a></p>
+  </article>
+
+  <article class="card example">
+    <span class="label">Calendar</span>
+    <h3><a href={url('questions/cal-05/')}>“{workdays.prompt}”</a></h3>
+    <div class="example-dots"><Dots q={workdays} /></div>
+    <p>DPS has two primary calendars, traditional and year-round, and its 2026-27 calendars page lists the teacher workdays for
+    both. All six ChatGPT and Claude answers found that page, and none of them gave the year-round workdays. Google’s AI
+    Overview listed both.</p>
+    <p>The page was Google’s first result, so finding it wasn’t the problem. A year-round family using these answers would
+    have planned around the wrong days.</p>
+    <p class="small">The right answer: <a href="https://www.dpsnc.net/page/2026-2027-district-calendars">2026-27 District
+    Calendars</a> on dpsnc.net · <a href={url('fixes/#D09')}>Why the answers missed</a></p>
+  </article>
+
+  <article class="card example">
+    <span class="label">School assignment</span>
+    <h3><a href={url('school-assignment/')}>“What is my local elementary school? My address is …”</a></h3>
+    <div class="example-dots">
+      {piney.map((q: any) => (
+        <div class="example-row"><span class="row-name">{q.level}</span><Dots q={q} /></div>
+      ))}
+    </div>
+    <p>The school locator map identifies which schools an address is assigned to and AI tools can’t use it. They guess
+    from real estate listings and neighborhood guides. For Piney Wood Park, the worst of the eight parks I used, the locator
+    gives Pearsontown Elementary, Lowe’s Grove Middle, and Hillside High. Most answers named other schools. An answer that
+    sent the parent to the locator counts as right.</p>
+    <p>Across all eight parks, when ChatGPT or Claude named a school, it was the wrong one {named - namedRight} times out of{' '}
+    {named}.</p>
+    <p class="small">The right answer: the school locator map · <a href={url('fixes/#D10')}>What would help</a></p>
+  </article>
+
+  <h2>Findings</h2>
+  <ul class="qlist">
+    <li>
+      <span class="q">Every answer was right for {rightQs.length} of the {checked.length} questions.</span>
+      <span class="line">Contacts, bell times, enrolling, the superintendent, and more.</span>
+    </li>
+    <li>
+      <span class="q">For {partlyQs.length} questions, some answers left something out.</span>
+      <span class="line">Incomplete answers were more common than wrong ones.</span>
+    </li>
+    <li>
+      <span class="q">{wrongQs.length} questions got at least one wrong answer:</span>
+      <ul class="sub">{wrongQs.map((q: any) => <li><a href={url(`questions/${q.id}/`)}>{q.prompt}</a></li>)}</ul>
+    </li>
+    <li>
+      <span class="q">When I searched each question on Google, the DPS page with the answer was one of the first three
+      results for {s.google.top3} of {s.google.n} questions. In the search box on dpsnc.net, it was one of the first three
+      for {s.dps.top3}.</span>
+      <span class="line">The answer pages are on the DPS website. Its search mixes them with news and events and leaves out
+      school websites.</span>
+    </li>
+  </ul>
+  <p><a href={url('questions/')}>Look up any of the {mainQuestions.length} questions</a></p>
+
+  <h2>What would help</h2>
+  <p>Most of these are a search setting, a page title, or one short new page.</p>
+  {fixes.map((f: any) => (
+    <article class="card">
+      <h3><a href={url(`fixes/#${f.record}`)}>{f.card.title ?? f.fix}</a></h3>
+      <p class="small">{f.card.diagnosis}</p>
+      <p class="small muted">{f.card.kind}</p>
+    </article>
+  ))}
+  <p><a href={url('fixes/')}>All {data.recommendations.length} changes that would help</a></p>
+
+  <h2>Method</h2>
+  <p>Each question was asked three times in ChatGPT and Claude and once in Google, on {longDate(data.as_of)}. Every
+  answer was compared with the official DPS page. I reviewed the scoring.{' '}
+  <a href={url('method/')}>How I checked, and what this doesn’t show</a>.</p>
+</Base>

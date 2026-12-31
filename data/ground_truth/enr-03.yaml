@@ -1,0 +1,37 @@
+id: enr-03
+prompt: We just moved to Durham. How do I enroll my child in Durham Public Schools?
+answer_type: process
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- Check that you are eligible (live in Durham County)
+- Use the school locator to find your zoned school
+- 'Gather documents: parent/guardian photo ID, proof of Durham County residency in the parent/guardian''s name, the student''s birth certificate and/or custody documents, immunization records and/or the NC Health Assessment Form'
+- Complete an enrollment form
+acceptable_alternatives: []
+disqualifying_errors:
+- charter/private school confusion
+watch_for:
+- charter/private school confusion
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/page/enrollment-sm/
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: null
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: null
+frozen_from: drafted
+frozen_on: '2026-12-30'

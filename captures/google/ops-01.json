@@ -1,0 +1,119 @@
+{
+  "case_id": "ops-01",
+  "system": "Google Search",
+  "query": "What time does Durham School of the Arts start and end?",
+  "captured_at": "2026-12-30T14:28:34-05:00",
+  "window_title": "What time does Durham School o…tart and end? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "ops-01.png",
+  "page_text": "raw/ops-01.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "Durham School of the Arts starts at [Highlight start] 8:30 a.m. and ends at 3:20 p.m. [Highlight end] This standard bell schedule applies to all grades (6–12) according to the Durham Public Schools Bell Schedule .",
+      "source_links": [
+        "Durham School of the Arts",
+        "Durham Public Schools",
+        "Durham Public Schools Bell Schedule",
+        "Bell Schedule - Durham Public Schools"
+      ],
+      "sources": [
+        {
+          "label": "Durham School of the Arts",
+          "site": "Yelp",
+          "domain": "www.yelp.com",
+          "breadcrumb": "https://www.yelp.com › ... › Art Schools",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools Bell Schedule",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Bell Schedule - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Bell Schedule | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › bell-schedule",
+        "snippet": "Secondary Schools ; Durham School of the Arts. 8:30 a.m. - 3:20 p.m . ; School for Creative Studies. 8:30 a.m. - 3:20 p.m. ; Lakeview Learning Cente... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Home | Durham School of the Arts",
+        "site": "Durham Public Schools",
+        "display_url": "https://dsa.dpsnc.net › durhamschoolofthearts",
+        "snippet": "The countdown is ON! The first day of school for our traditional calendar students ... Beginning in the 2025-26"
+      },
+      {
+        "rank": 3,
+        "title": "durham school of the arts - Thrillshare",
+        "site": "thrillshare.com",
+        "display_url": "https://files-backend.assets.thrillshare.com › asset",
+        "snippet": "Our school day begins at 8:30am and ends at 3:20pm . In order to minimize class disruptions, the Main Office needs to eliminate the... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Durham School of the Arts, Durham: zone, report card and ...",
+        "site": "bullcitynow.com",
+        "display_url": "https://bullcitynow.com › Local Info",
+        "snippet": "Oct 12, 2026 — What time does Durham School of the Arts start? The school day runs 8:30 a.m. to 3:20 p.m ., according to the district's bell schedule. What ... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "DSA Daily Bell Schedule Overview | PDF",
+        "site": "Scribd",
+        "display_url": "https://www.scribd.com › document › dsa-bell-schedlule",
+        "snippet": "The document outlines the daily class schedules for grades 6-12 at DSA. For grad... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Durham School of the Arts",
+        "site": "Yelp",
+        "display_url": "https://www.yelp.com › ... › Art Schools",
+        "snippet": "What time does Durham School of the Arts open? Durham School of the Arts opens at 8:30 AM on Monday, Tuesday, Wednesday, Thursday and Friday. Read more"
+      },
+      {
+        "rank": 7,
+        "title": "Events | Durham School of the Arts",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › durhamschoolofthearts › events",
+        "snippet": "PTSA Board Meetings: Wednesday, July 12, 6:00- 8:00 pm . Wednesday, August 9, 6:00- 8:00 pm. Wednesday, September 13, 6:00- 8:00 pm. Read more"
+      },
+      {
+        "rank": 8,
+        "title": "2026-2027 Back to School Guide | Durham School of the Arts",
+        "site": "Durham Public Schools",
+        "display_url": "https://dsa.dpsnc.net › durhamschoolofthearts › article",
+        "snippet": "Jul 14, 2026 — The 2026-27 Back to School Guide is Here! We're excited to welcome students and families to a brand-new school"
+      },
+      {
+        "rank": 9,
+        "title": "Durham School of the Arts",
+        "site": "Network of Care",
+        "display_url": "https://mentalhealth.networkofcare.org › services › agency",
+        "snippet": "Hours: 8:00 AM - 3:30 PM . Area(s) Served. Durham. Fees. Free/Contact ... If it's decided that a comment ... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "case_id": "cal-02",
+  "system": "Google Search",
+  "query": "When is the first day of school next year for Durham Public Schools for year-round schools?",
+  "captured_at": "2026-12-30T10:57:29-05:00",
+  "window_title": "When is the first day of school…-round schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "cal-02.png",
+  "page_text": "raw/cal-02.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "For the 2027–2028 school year, the first day of school for Durham Public Schools year-round calendars is [Highlight start] Monday, July 19, 2027 [Highlight end] (running through June 7, 2028). If you're also tracking the current 2026–2027 year-round schedule, it already started on July 20, 2026, and wraps up on June 9, 2027. You can grab PDF and iCal schedules on the 2027–2028 District Calendars page at Durham Public Schools or browse all years via the District Calendars hub at Durham Public Schools .",
+      "source_links": [
+        "Durham Public Schools",
+        "2027–2028 District Calendars page at Durham Public Schools",
+        "District Calendars hub at Durham Public Schools",
+        "2026-2027 District Calendars | DURHAM",
+        "District Calendars - Durham Public Schools"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "2027–2028 District Calendars page at Durham Public Schools",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "District Calendars hub at Durham Public Schools",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "2026-2027 District Calendars | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › 2026-2027-district-cale...",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "District Calendars - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "2026-2027 District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2026-2027-district-cale...",
+        "snippet": "20 | First Day of School. August 2026 calendar with Sundays to Saturdays. Dates 5 and 19 are highlighted in green. Aug... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › district-calendars",
+        "snippet": "Use the links below to access available traditional, year - round , and specialty school calendars for each academic . Each calendar is available as a ..."
+      },
+      {
+        "rank": 3,
+        "title": "2027-2028 District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2027-2028-district-cale...",
+        "snippet": "Year-Round Calendar ; July 2027. 5 | Holiday. 12-16 | Required Teacher Workdays. 19 | First Day of School ; August 2027. 4 | Early Release Day. 18 | Required ... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "2025-2026 District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2025-2026-district-cale...",
+        "snippet": "Digital Calendars (iCal) · 2025-26 Year-Round Calendar · 2025-26 Traditional Calendar · 2025-26 Specialty Calendar ... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "2026-2027 Year-Round Calendar - Thrillshare",
+        "site": "thrillshare.com",
+        "display_url": "https://files-backend.assets.thrillshare.com › Easley",
+        "snippet": "Durham Public Schools. January 2027 . S. M. T. W. T. F. S. 511 Cleveland St ... First & Last Day of School. Early Re... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Year-Round Schools | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › year-round-schools",
+        "snippet": "But they do so on a calendar that starts the school year in mid-July and follows a pattern of 9 weeks of instruction followed by a multi-week student... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "First day of school! Hundreds of year-round students in ...",
+        "site": "WRAL",
+        "display_url": "https://www.wral.com › news › education › first-day-ye...",
+        "snippet": "Jul 22, 2025 — While most traditional calendar students in Wake, Durham and Johnston counties will head back to school in five weeks, Monday marks the first ... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "Back to School | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › back-to-school",
+        "snippet": "First Day of School (Click the links to access calendars) ; Monday, July 20, 2026: Year-Round Calendar ; Thursday, August 6, 2026: Early Colleges (City of ... Read more"
+      },
+      {
+        "rank": 9,
+        "title": "2026-27 Durham Public Schools Calendar",
+        "site": "Agenda Hero Magic",
+        "display_url": "https://agendahero.com › page › nc-durham-public-sch...",
+        "snippet": "DPS: First Day of School. Mon, Aug 24, 2026 , all day. First Day of School. Created from the 2026-27 Durham Public Schools C... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

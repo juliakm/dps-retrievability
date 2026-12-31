@@ -1,0 +1,127 @@
+{
+  "case_id": "enr-03",
+  "system": "Google Search",
+  "query": "We just moved to Durham. How do I enroll my child in Durham Public Schools?",
+  "captured_at": "2026-12-30T11:02:05-05:00",
+  "window_title": "We just moved to Durham. How d…blic Schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "enr-03.png",
+  "page_text": "raw/enr-03.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "es",
+    "ai_overview": {
+      "text": "Welcome to Durham! You can enroll your child in Durham Public Schools (DPS) completely [Highlight start] online through their student enrollment portal [Highlight end] . Step 1: Find Your Assigned School Enter your new Durham address into the DPS School Locator tool on the Durham Public Schools Enrollment Page to see your child's assigned base school. If you are interested in magnet or specialty programs, you can also check whether your address falls into a magnet assignment zone or requires a separate lottery application. Step 2: Gather Your Documents Before starting the online application, have digital copies or clear photos of the following documents ready: Parent or guardian photo ID. A valid driver's license, passport, or government-issued ID. Proof of Durham County residency. A current lease, mortgage statement, property deed, or two current utility bills (gas, water, or electric) issued within the last 30 days in the parent or guardian's name. Child's birth certificate. Required for kindergarteners (must be a certified copy) and helpful for verifying age/identity for older grades, along with any relevant custody paperwork. Academic records (Grades 1–12). A recent report card, transcript, and an official withdrawal form from your child's previous school. Health and immunization records. You will need proof of required North Carolina immunizations and an NC Health Assessment Form . (Note: If you don't have these immediately upon moving, North Carolina gives families a 30-day grace period from the first day of attendance to submit them.) Step 3: Complete the Online Application Once your documents are ready, submit your registration through the online portal on the Enroll DPS Portal . Note that to enter kindergarten, a child must turn 5 on or before August 31 of that school year. Need Help? General Enrollment Questions: Call the DPS Office of Student Assignment at (919) 560-2059 . Multilingual Support: Contact the ESL Registration Center at (919) 560-2559 for assistance in languages other than English. Temporary Housing: If your family is currently in temporary housing or between permanent addresses, your child has the right to immediate enrollment without standard residency or medical paperwork under the McKinney-Vento program. To help narrow down any extra steps or deadlines for your family, let me know a bit more about your move: What grade level is your child entering? What grade level is your child entering? Pre-K Kindergarten Elementary (Grades 1–5) Middle School (Grades 6–8) High School (Grades 9–12)",
+      "source_links": [
+        "Durham Public Schools",
+        "Durham Public Schools Enrollment Page",
+        "Enrollment - Durham Public Schools",
+        "Grades 1 - 12 Information | DURHAM",
+        "New Student Enrollment for Durham Public Schools Now Open for 2025–2026 | DURHAM"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools Enrollment Page",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Enrollment - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Grades 1 - 12 Information | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › grades-1-12-registration",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "New Student Enrollment for Durham Public Schools Now Open for 2025–2026 | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › article",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Enrollment | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › en...",
+        "snippet": ""
+      },
+      {
+        "rank": 2,
+        "title": "New Student Enrollment for Durham Public Schools Now ...",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › article",
+        "snippet": "Jun 27, 2025 — For detailed information on how to enroll, visit the DPS enrollment page at dpsnc.net/enrollment . For questions, call the Office of Student ... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "Enrollment | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › enrollment",
+        "snippet": "Proof of Residency . Birth Certificate. A parent or legal guardian. The school will provide transpo... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Grades 1 - 12 Information | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › grades-1-12-registration",
+        "snippet": "Take this form, acceptable proof of domicile, and your parent/guardian picture I... to the new school for enrollment. ... school to verify they are domiciled in ... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Registration | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › registration",
+        "snippet": "Register on Monday before 5 p.m . and your child can start on Wednesday. If you register after 5 p.m., your chil... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Start Enrollment | Durham",
+        "site": "enrolldpsnc.net",
+        "display_url": "https://www.enrolldpsnc.net › enroll",
+        "snippet": "Start Enrollment · About Us · Why Choose Us · Contact. Menu. Close ... Smiling Durham Public Scho... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "Student Transfers | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › student-transfers",
+        "snippet": "Please complete the Transfer Application by selecting the appropriate school year below. Transfers are accepted each year... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "Enrollment Info for Parents",
+        "site": "NC DPI (.gov)",
+        "display_url": "https://www.dpi.nc.gov › parents-corner › enrollment-i...",
+        "snippet": "I am moving to the area. How do I enroll my child in school? Enrollment is handled at the local level . Please contact your school district for further details. Read more"
+      },
+      {
+        "rank": 9,
+        "title": "Durham Public Schools Enrollment Week!",
+        "site": "Durham's Partnership for Children",
+        "display_url": "https://dpfc.net › kindergarten-enrollment2021",
+        "snippet": "Child' s Birth Certificate · Proof of domicile · Immunization records and NC Health Assessment ... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

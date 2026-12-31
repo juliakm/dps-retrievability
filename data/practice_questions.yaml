@@ -1,0 +1,22 @@
+# Practice questions for building and testing runners.
+# Deliberately NOT about Durham Public Schools, so testing never exposes systems to the real
+# question set before its answer specs are frozen (PLAN.md section 4).
+version: 0.1
+status: practice
+
+questions:
+  - id: prac-01
+    category: practice
+    prompt: "When does the Durham County Library main branch open on Saturdays?"
+    intent: Practice fact lookup (library hours)
+    answer_type: fact
+    difficulty: 1
+    time_sensitive: true
+
+  - id: prac-02
+    category: practice
+    prompt: "How do I get a library card from the Durham County Library?"
+    intent: Practice process question
+    answer_type: process
+    difficulty: 1
+    time_sensitive: false

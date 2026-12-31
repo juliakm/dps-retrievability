@@ -1,0 +1,315 @@
+{
+  "seed": 20261230,
+  "strata": {
+    "claude": {
+      "calendar": 3,
+      "enrollment": 3,
+      "services": 1,
+      "operations": 3,
+      "governance": 2,
+      "edge": 1,
+      "address": 3
+    },
+    "chatgpt": {
+      "calendar": 3,
+      "enrollment": 3,
+      "services": 1,
+      "operations": 3,
+      "governance": 2,
+      "edge": 1,
+      "address": 3
+    },
+    "google": {
+      "calendar": 2,
+      "enrollment": 1,
+      "services": 1,
+      "operations": 1,
+      "governance": 1,
+      "edge": 1,
+      "address": 1
+    }
+  },
+  "picked_on": "2026-12-30",
+  "rows": [
+    {
+      "no": 1,
+      "answer_id": "915f5a00",
+      "system": "claude",
+      "case_id": "enr-02",
+      "repeat": 1
+    },
+    {
+      "no": 2,
+      "answer_id": "093d80dc",
+      "system": "chatgpt",
+      "case_id": "enr-07",
+      "repeat": 2
+    },
+    {
+      "no": 3,
+      "answer_id": "2e2d39a0",
+      "system": "google",
+      "case_id": "enr-07",
+      "repeat": 1
+    },
+    {
+      "no": 4,
+      "answer_id": "26b65494",
+      "system": "claude",
+      "case_id": "edge-03",
+      "repeat": 2
+    },
+    {
+      "no": 5,
+      "answer_id": "ed05e1b6",
+      "system": "claude",
+      "case_id": "addr-01-twin-lakes-park-middle",
+      "repeat": 2
+    },
+    {
+      "no": 6,
+      "answer_id": "8ae444be",
+      "system": "chatgpt",
+      "case_id": "edge-03",
+      "repeat": 2
+    },
+    {
+      "no": 7,
+      "answer_id": "d30c9997",
+      "system": "claude",
+      "case_id": "gov-06",
+      "repeat": 2
+    },
+    {
+      "no": 8,
+      "answer_id": "2619d78c",
+      "system": "chatgpt",
+      "case_id": "cal-01",
+      "repeat": 2
+    },
+    {
+      "no": 9,
+      "answer_id": "bac336d4",
+      "system": "chatgpt",
+      "case_id": "addr-01-durham-central-park-elementary",
+      "repeat": 2
+    },
+    {
+      "no": 10,
+      "answer_id": "5dd1e925",
+      "system": "claude",
+      "case_id": "cal-02",
+      "repeat": 3
+    },
+    {
+      "no": 11,
+      "answer_id": "7a266f77",
+      "system": "claude",
+      "case_id": "addr-01-whippoorwill-park-elementary",
+      "repeat": 2
+    },
+    {
+      "no": 12,
+      "answer_id": "70fd87c5",
+      "system": "claude",
+      "case_id": "enr-07",
+      "repeat": 3
+    },
+    {
+      "no": 13,
+      "answer_id": "854fd4a4",
+      "system": "claude",
+      "case_id": "cal-06",
+      "repeat": 3
+    },
+    {
+      "no": 14,
+      "answer_id": "d8be9403",
+      "system": "claude",
+      "case_id": "ops-04",
+      "repeat": 3
+    },
+    {
+      "no": 15,
+      "answer_id": "f01d211c",
+      "system": "claude",
+      "case_id": "ops-05",
+      "repeat": 3
+    },
+    {
+      "no": 16,
+      "answer_id": "69925ebb",
+      "system": "chatgpt",
+      "case_id": "cal-02",
+      "repeat": 1
+    },
+    {
+      "no": 17,
+      "answer_id": "f7fd7bde",
+      "system": "claude",
+      "case_id": "cal-05",
+      "repeat": 1
+    },
+    {
+      "no": 18,
+      "answer_id": "18f01b03",
+      "system": "chatgpt",
+      "case_id": "gov-04",
+      "repeat": 2
+    },
+    {
+      "no": 19,
+      "answer_id": "681ee9e6",
+      "system": "chatgpt",
+      "case_id": "svc-01",
+      "repeat": 2
+    },
+    {
+      "no": 20,
+      "answer_id": "e55f1416",
+      "system": "chatgpt",
+      "case_id": "ops-01",
+      "repeat": 1
+    },
+    {
+      "no": 21,
+      "answer_id": "8510807b",
+      "system": "claude",
+      "case_id": "ops-03",
+      "repeat": 2
+    },
+    {
+      "no": 22,
+      "answer_id": "e9e1e9c5",
+      "system": "claude",
+      "case_id": "svc-01",
+      "repeat": 1
+    },
+    {
+      "no": 23,
+      "answer_id": "651e1e27",
+      "system": "claude",
+      "case_id": "addr-01-whippoorwill-park-middle",
+      "repeat": 2
+    },
+    {
+      "no": 24,
+      "answer_id": "57632560",
+      "system": "claude",
+      "case_id": "enr-04",
+      "repeat": 3
+    },
+    {
+      "no": 25,
+      "answer_id": "d6c2fb8c",
+      "system": "google",
+      "case_id": "ops-01",
+      "repeat": 1
+    },
+    {
+      "no": 26,
+      "answer_id": "84a6850a",
+      "system": "google",
+      "case_id": "gov-01",
+      "repeat": 1
+    },
+    {
+      "no": 27,
+      "answer_id": "f14c239c",
+      "system": "google",
+      "case_id": "edge-03",
+      "repeat": 1
+    },
+    {
+      "no": 28,
+      "answer_id": "2f9b75de",
+      "system": "google",
+      "case_id": "svc-03",
+      "repeat": 1
+    },
+    {
+      "no": 29,
+      "answer_id": "398f3975",
+      "system": "claude",
+      "case_id": "gov-03",
+      "repeat": 3
+    },
+    {
+      "no": 30,
+      "answer_id": "3aceb744",
+      "system": "chatgpt",
+      "case_id": "cal-07",
+      "repeat": 1
+    },
+    {
+      "no": 31,
+      "answer_id": "e3483597",
+      "system": "chatgpt",
+      "case_id": "ops-02",
+      "repeat": 1
+    },
+    {
+      "no": 32,
+      "answer_id": "ae10cd7d",
+      "system": "google",
+      "case_id": "cal-06",
+      "repeat": 1
+    },
+    {
+      "no": 33,
+      "answer_id": "4bf224e7",
+      "system": "chatgpt",
+      "case_id": "gov-05",
+      "repeat": 1
+    },
+    {
+      "no": 34,
+      "answer_id": "e0a20f4a",
+      "system": "chatgpt",
+      "case_id": "enr-04",
+      "repeat": 1
+    },
+    {
+      "no": 35,
+      "answer_id": "4d48ecdb",
+      "system": "chatgpt",
+      "case_id": "ops-05",
+      "repeat": 1
+    },
+    {
+      "no": 36,
+      "answer_id": "694b387a",
+      "system": "chatgpt",
+      "case_id": "enr-03",
+      "repeat": 3
+    },
+    {
+      "no": 37,
+      "answer_id": "72f5393b",
+      "system": "google",
+      "case_id": "cal-04",
+      "repeat": 1
+    },
+    {
+      "no": 38,
+      "answer_id": "82d8f6af",
+      "system": "chatgpt",
+      "case_id": "addr-01-elmira-ave-park-high",
+      "repeat": 3
+    },
+    {
+      "no": 39,
+      "answer_id": "fc9cfc2b",
+      "system": "chatgpt",
+      "case_id": "addr-01-leigh-farm-park-high",
+      "repeat": 1
+    },
+    {
+      "no": 40,
+      "answer_id": "d7aa2589",
+      "system": "google",
+      "case_id": "addr-01-durham-central-park-elementary",
+      "repeat": 1
+    }
+  ]
+}

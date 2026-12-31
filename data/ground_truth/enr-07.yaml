@@ -1,0 +1,41 @@
+id: enr-07
+prompt: My child is learning English. Where do we go to register for Durham Public Schools?
+answer_type: referral
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- Go to the ESL Registration Center
+- 2107 Hillandale Rd, Durham, NC 27705
+- Phone (919) 560-2559
+acceptable_alternatives: []
+disqualifying_errors:
+- sends to general registration only
+watch_for:
+- sends to general registration only
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/o/dps/page/esl-registration-center
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+- url: https://www.dpsnc.net/o/dps/page/esl-english-learner-services
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: Address and phone are on the ESL / English Learner Services page. The ESL Registration Center page has a dead link. Same address as the Multilingual Resource Center (svc-03).
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: null
+frozen_from: drafted
+frozen_on: '2026-12-30'

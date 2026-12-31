@@ -1,0 +1,34 @@
+id: ops-03
+prompt: How do I find my child's bus stop in Durham Public Schools?
+answer_type: referral
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- Bus routes, schedules, and stops will be provided to families through each individual child’s school. Visit or call your school.
+acceptable_alternatives: []
+disqualifying_errors:
+- outdated tool name
+watch_for:
+- outdated tool name
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/page/faqs
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: 'The Secure Bus Stop Information Service (named on an old Way To Go Durham page) is no longer in use (owner, 2026-12-30, after the spot check). The Edulog Parent Portal is the current DPS bus-tracking app.'
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: null
+frozen_from: drafted
+frozen_on: '2026-12-30'

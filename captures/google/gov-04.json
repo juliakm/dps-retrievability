@@ -1,0 +1,114 @@
+{
+  "case_id": "gov-04",
+  "system": "Google Search",
+  "query": "How do I contact my child's teacher at Lyons Farm Elementary?",
+  "captured_at": "2026-12-30T14:35:22-05:00",
+  "window_title": "How do I contact my child's te…rm Elementary? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "gov-04.png",
+  "page_text": "raw/gov-04.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "You can reach your child's teacher at Lyons Farm Elementary by looking up their @dpsnc.net email in the Lyons Farm Elementary School Staff directory or by calling the main office at (919) 560-9449 . Ways to Get in Touch Email via the staff directory: Search by name or filter by department on the Lyons Farm Elementary School Staff directory to find direct Durham Public Schools addresses (for example, [email address removed] for outdoor education or [email address removed] for art). Call the front office: Reach out at (919) 560-9449 (906 Scott King Rd, Durham, NC 27713) to leave a message, confirm a teacher's preferred communication channel, or handle time-sensitive attendance/dismissal updates. Before/after-school program: If your question is about extended care rather than classroom instruction, the listed site manager is [name removed] ( [email address removed] , 919-560-9449 ext. 49130 ) via the Durham Public Schools Contact Us page . School leadership: For escalations or broader questions, the school's about page lists Principal James I. Hopkins and Interim Assistant Principal Joana Gonzalez. Quick Tips Keep routine questions (homework, schedule check-ins) to email or your class's messaging app if your teacher uses one, and call the office for same-day pickup or transport changes. Note that published hours vary slightly across listings (the directory/place listing shows Mon–Fri 7:45 AM–3:30 PM, while the about page lists 7:45 AM–2:15 PM), so calling ahead is smart if you plan to stop by.",
+      "source_links": [
+        "Lyons Farm Elementary School Staff directory",
+        "Durham Public Schools",
+        "Durham Public Schools Contact Us page",
+        "Lyons Farm Elementary School Staff - Durham Public Schools",
+        "About Us | Lyons Farm Elementary School",
+        "Contact Us - Durham Public Schools"
+      ],
+      "sources": [
+        {
+          "label": "Lyons Farm Elementary School Staff directory",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools Contact Us page",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Lyons Farm Elementary School Staff - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "About Us | Lyons Farm Elementary School",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › lyonsfarmelementary › page",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Contact Us - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Lyons Farm Elementary School Staff",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › lyonsfarmelementary › staff",
+        "snippet": "Lyons Farm Elementary School - ; [name removed]. Teacher · [email address removed] ; [name removed]. Instructional Assistant · [email address removed]. Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Lyons Farm Elementary School",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › lyonsfarmelementary",
+        "snippet": "A Fresh Look for Lyons Farm ! Register for A school Tour this Winter ... To reach the Suicide and Crisis Lifeline,"
+      },
+      {
+        "rank": 3,
+        "title": "About Us | Lyons Farm Elementary School",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › lyonsfarmelementary › page",
+        "snippet": "Address: 906 Scott King Rd, Durham, NC 27713 ; Phone: 919-560-9449 ; Hours of Operation: 7:45 am - 2:15 pm ; Enrollment: 2025... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Contact Us | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › contact-us",
+        "snippet": "Little River. [name removed]. [email address removed]. 919-560-3940 Ext 34234 ;... 919-560-9449 Ext 49130 . Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Lyons Farm Elementary - Durham, North Carolina - NC",
+        "site": "GreatSchools",
+        "display_url": "https://www.greatschools.org › north-carolina › 12449-...",
+        "snippet": "Mar 22, 2026 — Address: 906 Scott King Road, Durham, NC 27713 ; Phone: (919) 560-3749 ; Website: www.dpsnc.net/lyons-farm-elementary ; School ... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "A Community of Teachers in Durham | Duke Today",
+        "site": "Duke Today",
+        "display_url": "https://today.duke.edu › 2026/06 › community-teachers...",
+        "snippet": "Jun 22, 2026 — “I have held on to that ever since,” said On, now a fifth-grade teacher at Durham's Lyons Farm Elementary"
+      }
+    ],
+    "people_also_ask": false
+  }
+}

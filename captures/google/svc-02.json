@@ -1,0 +1,143 @@
+{
+  "case_id": "svc-02",
+  "system": "Google Search",
+  "query": "How do I get my child tested for the gifted program (AIG) in Durham Public Schools?",
+  "captured_at": "2026-12-30T14:28:31-05:00",
+  "window_title": "How do I get my child tested fo…ublic Schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "svc-02.png",
+  "page_text": "raw/svc-02.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "To get your child tested for Academically or Intellectually Gifted (AIG) services in Durham Public Schools (DPS) , [Highlight start] submit a Student Nomination Form (or written request) to your child's school-level Advanced Academics / AIG Specialist [Highlight end] so the AIG committee can review multiple sources of data and schedule any needed testing. Steps to Request Testing Contact your school’s AIG Specialist: Parents, teachers, students, and community members can all nominate a student. Check your school's staff directory or ask the front office who serves as the Advanced Academics/AIG Specialist. Submit a nomination: Fill out the DPS Student Nomination Form (available in English and Spanish) or send a letter requesting review on the Durham Public Schools AIG Identification page . Committee review & follow-up testing: Nomination triggers a review of multiple data points (such as work samples, observations, grades, or prior screenings) and additional assessments if warranted. How Screening & Identification Work Grade-level screenings: Enrichment and talent development start in K–2, with district-wide testing/screening checkpoints occurring in elementary and middle grades (often noted around 2nd/3rd and 6th grades depending on the school and testing calendar). Multiple-measure criteria: Under DPS’s Local AIG Plan, pathways can consider nationally normed aptitude tests (such as CogAT, OLSAT, or NNAT), achievement assessments (such as Iowa or Woodcock-Johnson within 12 months), and non-traditional/portfolio evidence. District contact: For program-wide questions, see the Durham Public Schools Advanced Academics page or reach Director Laura Parrott at (919) 560-2000 x21303 ( [email address removed] ). Share a bit more about your situation so I can narrow down what to focus on.",
+      "source_links": [
+        "Durham Public Schools",
+        "Durham Public Schools AIG Identification page",
+        "NC DPI (.gov)",
+        "Durham Public Schools Advanced Academics page",
+        "Advanced Academics | DURHAM",
+        "Durham Public Schools (320) Regular Local School District",
+        "Identification - Durham Public Schools"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools AIG Identification page",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "NC DPI (.gov)",
+          "site": "NC DPI (.gov)",
+          "domain": "nc.gov",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools Advanced Academics page",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Advanced Academics | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › academic-support-servi...",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Durham Public Schools (320) Regular Local School District",
+          "site": "NC DPI (.gov)",
+          "domain": "www.dpi.nc.gov",
+          "breadcrumb": "https://www.dpi.nc.gov › aig › durham › open",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Identification - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Advanced Academics | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › academic-support-servi...",
+        "snippet": "The support that Advanced Academics provides includes: Academically and/or Intel... Gifted ( AIG ) students and comprehensive programming in schools . K-2 ... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Durham Public Schools gifted testing: tests, dates and cutoffs",
+        "site": "giftedcub.com",
+        "display_url": "https://giftedcub.com › Districts",
+        "snippet": "Start with a free readiness check . Pick Durham Public Schools during setup and the report marks the published cut... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "Gifted & AIG Testing | Durham, NC",
+        "site": "Calhoun Psychology PLLC",
+        "display_url": "https://calhounpsychology.com › gifted-aig-testing",
+        "snippet": "Gifted and AIG testing for children and teens in Durham, NC . Cognitive and achievement testing for giftedness identification and program el..."
+      },
+      {
+        "rank": 4,
+        "title": "Identification | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › identification",
+        "snippet": "Flowchart for AIG Referral, Assessment, Identification, and Service Matching Process. Frequently A... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Policies Regarding Gifted Education in Durham County",
+        "site": "Weebly.com",
+        "display_url": "https://thegiftedminority.weebly.com › spotlight-policies-...",
+        "snippet": "Psycho-educational reports from Exceptional Children's testing will be provided by school psychologist as possible referral sources for AIG evaluation. 4. Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Durham Public Schools (320) Regular Local School District",
+        "site": "NC DPI (.gov)",
+        "display_url": "https://www.dpi.nc.gov › aig › durham › open",
+        "snippet": "Jul 16, 2025 — Pathway 3: Aptitude & Achievement - Academically and Intellectually Gifted ( AIG ). Students identified as Academically and Intellectually ..."
+      },
+      {
+        "rank": 7,
+        "title": "Advanced Academics - DPS Central - Durham Public Schools",
+        "site": "DPS Central",
+        "display_url": "https://central.dpsnc.net › ...",
+        "snippet": "The process used to identify students in need of gifted services must be ongoing, reliant on multiple measures, free of bias and non-exc... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "Advanced Academics/AIG | Durham School of the Arts",
+        "site": "Durham Public Schools",
+        "display_url": "https://dsa.dpsnc.net › durhamschoolofthearts › page › a...",
+        "snippet": "Anyone can refer a student to be formally assessed by the AIG committee for identification as an academically or intellectually gifted student. To make a ... Read more"
+      },
+      {
+        "rank": 9,
+        "title": "Durham Public Schools Gifted Testing & Prep - iPrepGenius",
+        "site": "iprepgenius.com",
+        "display_url": "https://iprepgenius.com › ... › North Carolina",
+        "snippet": "How to prepare ... Take a free diagnostic to see where your child stands on CogAT / NNAT / OLSAT-style reasoning. Practice... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

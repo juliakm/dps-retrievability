@@ -1,0 +1,184 @@
+# Plain-language text for the fix cards on the site (Diagnosis / Evidence / Action / Until then).
+# Keyed by record id (records.yaml). Written for readers who have never used dpsnc.net.
+# Drafted by Claude Opus 5.5, 2026-12-30. STATUS: needs owner review before launch.
+# Tone: start with what works; these are changes that would help, not failures.
+
+D02:
+  title: Let site search find school websites
+  works: Every school has its own website with the principal, phone number, and staff, and Google finds
+    them.
+  diagnosis: The search on dpsnc.net looks only at the district's own pages and leaves out the school
+    websites. A search for a school's principal or phone number doesn't find the school's page.
+  matters: Parents often need their own school's contacts, and those are the pages search leaves out.
+  action: Change one setting in the dpsnc.net site search, so the search panel starts with all school
+    websites included instead of the district site only. If DPS wants to keep district results first,
+    add a separate "Results from school websites" section below them.
+  families_now: Search Google with the school's name, or open the school's site from the DPS schools list.
+  evidence:
+  - I searched dpsnc.net for the principal of Durham School of the Arts, the phone number for Riverside
+    High School and how to contact a teacher at Lyons Farm Elementary. None of the schools' pages came
+    up in the 50 results.
+  - Google's first result for the Riverside question was the Riverside High School site.
+  - 'I didn''t choose any filters. The search panel opens with "Schools: 1 selected", which is the district
+    site only.'
+  check: Search dpsnc.net again for those three questions. The school's page should be one of the first
+    three results.
+  who: A DPS website administrator
+  kind: A site setting. Apptegy's help center describes a Default Search Scope setting (CMS > Settings
+    > Search) that can include all selected schools instead of only the current site.
+  kind_source: https://support.apptegy.com/en/articles/16183051-configuring-the-homepage-search
+D03:
+  title: Show how-to pages before news and events in site search
+  works: The how-to pages are there. Google puts the right DPS page in its top 3 for 26 of 32 questions.
+  diagnosis: 'The search on dpsnc.net mixes four kinds of results and takes turns between them: how-to
+    pages (like "Bus Transportation" or "District Calendars"), social media posts, events, and news stories.
+    So only 2 to 5 of the first 10 results are how-to pages, and the same few posts and events show up
+    for unrelated questions.'
+  matters: 'A search for teacher workdays listed next year''s calendar, a health post, a board meeting,
+    and a news story before this year''s calendar, at #5.'
+  action: Change how the dpsnc.net site search orders its results, so that matching how-to pages come
+    first and news, events, and social posts come after them. If the search can't be reordered, add tabs
+    above the results (All, Pages, News, Events) so parents can choose to see only pages.
+  families_now: Search Google with "Durham Public Schools" and your topic.
+  evidence:
+  - Across 34 searches on dpsnc.net, how-to pages filled only 2 to 5 of the first 10 results.
+  - The page with the answer was one of the first three results for 13 of 32 questions. It was result
+    4 to 10 for 8 questions, result 11 to 50 for 5, and not in the 50 results at all for 6.
+  check: Repeat the 32 searches and count how often the answer page is one of the first three results.
+    Today it's 13.
+  who: The DPS web team, possibly with the company that runs the website platform
+  kind: Apptegy's help center doesn't describe a way to change the order of search results or add tabs,
+    so this would likely be a request to Apptegy.
+D10:
+  title: Add one plain "Find your assigned school" page
+  works: The school locator map shows the assigned schools for any Durham address.
+  diagnosis: Which school a child is assigned to lives only inside an interactive map. AI tools can't
+    use the map, so they guess from real estate listings and neighborhood guides, many of them older than
+    the 2025-26 boundary changes.
+  matters: Assignment decides where a child goes to school. When AI answers named a school for one of
+    the test addresses, it was the wrong school 24 times out of 86.
+  action: Add one plain text page to dpsnc.net called "Find your assigned school." It would say that assignments
+    come only from the school locator, warn that real estate listings and neighborhood guides may be out
+    of date since the 2025-26 boundary changes, and link to the locator and the Office of Student Assignment.
+    Search engines and AI tools can read a text page, even though they can't use the map.
+  families_now: Use the school locator map or call the Office of Student Assignment. Don't rely on a listing.
+  evidence:
+  - ChatGPT named the right school 46 times out of 61, and Claude 16 out of 25.
+  - The wrong schools came from real estate listings (Redfin, Compass, Coldwell Banker) and neighborhood
+    guides.
+  - I looked up a home next to Piney Wood Park in the locator. It gets the same schools as the park (Pearsontown,
+    Lowe's Grove, and Hillside), so the listings that named other schools were wrong for nearby homes
+    too.
+  - On dpsnc.net, searching the address question returned a diabetes post, Mangum Elementary, and a school
+    safety meeting.
+  check: Ask the school-assignment questions again and count how often a named school is right and how
+    often the answer points to the locator.
+  who: The Office of Student Assignment, with the DPS web team. The locator itself is run by the City
+    of Durham.
+  kind: One new page.
+D01:
+  title: Show this year's calendar first in site search
+  works: The 2026-27 calendars page is complete and correct.
+  diagnosis: For calendar questions, site search ranks next year's calendar (2027-28) above this year's,
+    because it is newer.
+  matters: A parent planning around a holiday can open next year's dates without noticing.
+  action: In the dpsnc.net site search, set this year's calendar page as the top result for calendar searches
+    (most site search tools can pin a page to chosen words). Also add "Next school year" to the title
+    of the 2027-28 calendar page, so the two pages are easy to tell apart.
+  families_now: Check the school year in the page title before you use the dates.
+  evidence:
+  - '"When is spring break in 2027?" Next year''s calendar was result 2 on dpsnc.net. This year''s was
+    result 6.'
+  - '"What are the teacher workdays this year?" Next year''s calendar was result 1. This year''s was result
+    5.'
+  - '"Is there school on Martin Luther King Jr. Day in 2027?" Next year''s was result 6. This year''s
+    was result 10.'
+  - '"When is the last day of school this year?" Next year''s was result 42. This year''s was result 46.'
+  - Google had this year's calendar first for the spring break and teacher workday questions.
+  check: Repeat those four searches on dpsnc.net. This year's calendar should come before next year's.
+  who: The DPS web team
+  kind: A page title edit, which Apptegy's help center describes. Pinning a page to the top of search
+    results isn't described, so that part would likely be a request to Apptegy.
+  kind_source: https://support.apptegy.com/en/articles/11669342-how-to-use-the-pages-section
+D04:
+  title: Use the words parents search with in page titles
+  works: The pages have the right information once you find them.
+  diagnosis: Some pages use the office's name as the title. Parents search for "gifted testing", "magnet
+    results", or "interpreter", but the pages are called Advanced Academics, Lottery Notification, and
+    Multilingual Resource Center.
+  matters: Search tools match words. If the words differ, the page doesn't come up.
+  action: Edit the title and first sentence of four dpsnc.net pages to add the words parents use. For
+    example, "Advanced Academics" could become "Advanced Academics (gifted and AIG testing)", "Multilingual
+    Resource Center" could add "interpreters and translation", "Lottery Notification" could add "magnet
+    school lottery results", and "ESL Registration Center" could add "register a child who is learning
+    English".
+  families_now: Search for the office name, or ask your school's front office.
+  evidence:
+  - '"How do I get an interpreter for a parent-teacher conference?" The Multilingual Resource Center page
+    wasn''t in the 50 results on dpsnc.net. It was Google''s second result.'
+  - '"How do I get my child tested for the gifted program (AIG)?" The Advanced Academics page wasn''t
+    in the 50 results. It was Google''s first.'
+  - '"When will I find out if my child got into a magnet school?" The Lottery Notification Process and
+    Timeline page wasn''t in the 50 results. It was Google''s fifth.'
+  - '"My child is learning English. Where do we go to register?" The ESL Registration Center was result
+    20. It was Google''s first.'
+  check: Repeat those four searches on dpsnc.net. The page should be one of the first three results.
+  who: The offices that own each page, with the DPS web team
+  kind: Edits to four page titles and first sentences. Apptegy's help center describes renaming pages
+    and editing each page's search title and description.
+  kind_source: https://support.apptegy.com/en/articles/11690066-utilizing-the-page-details-screen
+D17:
+  title: Point last year's calendar page to this year's
+  works: The 2026-27 calendars page is correct and up to date.
+  diagnosis: Last year's calendar page (2025-26) is still live, and Google sometimes ranks it above this
+    year's.
+  matters: Last year's dates look just like this year's at a glance.
+  action: 'Add one line at the top of last year''s calendar page on dpsnc.net: "This is a past school
+    year. See the 2026-27 calendars," with a link. Or redirect the old page''s address to this year''s
+    page.'
+  families_now: Check the school year at the top of the page.
+  evidence:
+  - Searching Google for "When does school start in Durham?" listed the calendars overview page first,
+    last year's 2025-26 calendar second, and this year's third.
+  - One ChatGPT answer about Durham School of the Arts holidays cited last year's calendar page and gave
+    the wrong spring break.
+  - Last year's page showed up under 4 different addresses in the AI tools' search results.
+  - Its heading says "2025-26 DPS Calendars". It doesn't say it's a past year or link to this year's page.
+  check: Search Google again for when school starts in Durham. Last year's page shouldn't come before
+    this year's.
+  who: The DPS web team
+  kind: One line of text and a link on an existing page, or a redirect. Apptegy's help center describes
+    setting up redirects (CMS > Redirects).
+  kind_source: https://support.apptegy.com/en/articles/11689954-how-to-create-a-cms-redirect
+D05:
+  title: Rename the lunch menu folder
+  works: The menus themselves are this year's.
+  diagnosis: This year's lunch menus are filed in a folder named "2025-2026".
+  matters: The label makes current menus look out of date.
+  action: Rename the lunch menu folder on dpsnc.net from "2025-2026 menus" to "2026-2027 menus", or move
+    this year's menus into a new folder with the current year's name.
+  families_now: The menus in the "2025-2026" folder are this year's.
+  evidence:
+  - This year's monthly menus, such as September and November 2026, are filed under "2025-2026 menus".
+  - Two of Claude's three answers were partly right, and none of them linked to the Menus page. All three
+    ChatGPT answers were right.
+  - On dpsnc.net, the Menus page was result 21.
+  check: Ask the lunch menu question again and see whether the answers link to this year's menus.
+  who: School Nutrition Services
+  kind: Renaming a folder. Apptegy's help center describes renaming folders from View Details in Documents.
+  kind_source: https://support.apptegy.com/en/articles/11681225-documents
+D08:
+  title: Write the interpreter office's email as a normal address
+  works: The page lists both a phone number and an email for interpreter requests.
+  diagnosis: The email is written in a disguised form, "Multilingual[dot]ResourceCenter[at]dpsnc[dot]net",
+    to stop spam.
+  matters: Parents have to retype it, screen readers read it oddly, and AI tools may copy it wrong.
+  action: On the Multilingual Resource Center page, replace "Multilingual[dot]ResourceCenter[at]dpsnc[dot]net"
+    with a regular email link. If spam is the worry, a short contact form would also work.
+  families_now: The address is Multilingual.ResourceCenter@dpsnc.net.
+  evidence:
+  - The page says "Send an email to Multilingual[dot]ResourceCenter[at]dpsnc[dot]net".
+  - One Claude answer gave the email in that disguised form, with no phone number.
+  check: Ask the interpreter question again and see whether the answers give a usable email address.
+  who: The Multilingual Resource Center
+  kind: Changing one line on an existing page.

@@ -1,0 +1,112 @@
+{
+  "case_id": "ops-04",
+  "system": "Google Search",
+  "query": "How do I sign up for the school bus in Durham Public Schools?",
+  "captured_at": "2026-12-30T14:33:17-05:00",
+  "window_title": "How do I sign up for the school…ublic Schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "ops-04.png",
+  "page_text": "raw/ops-04.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "To sign up for the school bus in Durham Public Schools (DPS), [Highlight start] contact your child's school data manager [Highlight end] or update your student's transportation details through the PowerSchool Parent Portal . How to Request Bus Service Contact your school's data manager. Reach out directly to the front office or data manager at your child’s assigned school to request bus service for the school year or update your address. Indicate transportation during enrollment. When registering a new student or updating returning student info in the DPS PowerSchool Parent Portal , check \"Yes\" for morning and/or afternoon bus transportation on the student data sheet. Request alternate stops early. If your child needs pickup or drop-off at an alternate location (such as a daycare within your school's zone), notify the school at least three weeks in advance so a stop can be assigned . Important Things to Know Check Family Responsibility Zones. If you live within one mile of certain elementary schools, your address may fall under a DPS Family Responsibility Zone , meaning bus service is not provided for that area. Track your bus once assigned. After your school confirms your route and stop details, download the Edulog Parent Portal App to view pickup/drop-off times and track the bus in real time. Need extra help? You can call the DPS Transportation Services main line at 919-560-BUSS (2877) for questions about eligibility, routes, or bus stop locations.",
+      "source_links": [
+        "Durham Public Schools",
+        "Transportation Services - Durham Public Schools",
+        "Transportation Information | DURHAM",
+        "Edulog Parent Portal App (Bus Tracking) | DURHAM"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Transportation Services - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Transportation Information | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › transportation-informati...",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Edulog Parent Portal App (Bus Tracking) | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › edulog-parent-portal-app",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Transportation Services | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › transportation",
+        "snippet": "Edulog- School Bus Parent Portal Tracking Application · FAQs · Become a Bus ... Visit or call your school to get the most up-to-date information. How do I .... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "FAQs | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › faqs",
+        "snippet": "How do I sign up to get bus transportation for my child to and from school ? ... Who do I call if the school bus does not show up to take my child to schoo... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "Transportation Information | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › transportation-informati...",
+        "snippet": "Make sure you know what time the bus will pick up your child in the morning and drop them off in the afternoon. Try to arrive at t... stop at least five ... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Transportation Services | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://cma.dpsnc.net › dps › page › transportation",
+        "snippet": "Support for Families With School -Related Concerns · Resources. Resources ... Sign in · Return to Home. DURHAM . PUBLIC SCHOOLS"
+      },
+      {
+        "rank": 5,
+        "title": "Edulog Parent Portal App (Bus Tracking) | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › edulog-parent-portal-app",
+        "snippet": "Edulog's Parent Portal is a self-service app that allows you to track your child... transportation from his or her school . Know what routes and vehicles ... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Buses - Rogers-Herr Middle School - Durham Public Schools",
+        "site": "Durham Public Schools",
+        "display_url": "https://rogersherr.dpsnc.net › rogersherr › page › buses",
+        "snippet": "Bus routes are determined by the DPS Transportation Dept, which can be contacted... Sign up for the Edulog app to ... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "Back to School",
+        "site": "Way To Go Durham",
+        "display_url": "https://waytogodurham.com › Projects",
+        "snippet": "Aug 18, 2022 — Durham Public Schools Transportation Services has developed a series of website links to make it easier for parents or guardia... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "Edulog FAQs | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › edulog-faqs",
+        "snippet": "Transportation Forms · School Bus Safety · Edulog- Parent Portal Tracking Application · FAQs · Become a Bus Driver · Safe Routes to Schools Program ..."
+      }
+    ],
+    "people_also_ask": true
+  }
+}

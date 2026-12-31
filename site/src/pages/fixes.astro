@@ -1,0 +1,99 @@
+---
+import Base from '../layouts/Base.astro';
+import Dots from '../components/Dots.astro';
+import { data, url, qById, recordQuestions, rankText, answersOf, tally, countLine } from '../lib/data';
+const recs = data.recommendations;
+const inRecs = new Set(recs.map((f: any) => f.record));
+const OWNER: Record<string, string> = {
+  'city-of-durham': 'City of Durham', 'ai-vendor': 'AI tool makers', 'search-vendor': 'Google', dps: 'DPS',
+};
+const others = data.records.filter((r: any) => !inRecs.has(r.id) && r.outside);
+const rec = (id: string) => data.records.find((r: any) => r.id === id);
+---
+<Base title="What would help" description="Changes to dpsnc.net that would help parents and AI tools find the right answer.">
+  <h1>What would help</h1>
+  <p class="lede">Changes to the DPS website that would help parents, search engines, and AI tools reach the right
+  answer.</p>
+  <p>The information parents need is almost always on the DPS website, and it’s usually right. The trouble is reaching it.</p>
+  <p>Every change below is an update to the current dpsnc.net website: a search setting, a page title, a line of text, or
+  one new page. dpsnc.net appears to run on Apptegy’s school website platform (its files are served from Apptegy’s
+  servers), so each change notes what <a href="https://support.apptegy.com/">Apptegy’s help center</a> says about it. I
+  haven’t used the Apptegy platform myself, so I can’t say how much work each one is.</p>
+
+  <details class="card quiet">
+    <summary><strong>New to the DPS website? How it’s organized</strong></summary>
+    <ul class="small" style="margin-top:.75rem">
+      <li>District information is on <a href="https://www.dpsnc.net/">www.dpsnc.net</a>. Each school also has its own
+        site, with its principal, phone number, bell times, and staff.</li>
+      <li>The search button at the top of dpsnc.net opens a search panel with filters. Its results mix how-to pages with
+        news, events, and social posts.</li>
+      <li>Each school year gets a new calendar page and a new menu folder. Past years stay online.</li>
+      <li>Assigned schools come from the school locator, which is an interactive map.</li>
+    </ul>
+  </details>
+
+  {recs.map((f: any, i: number) => {
+    const r = rec(f.record);
+    const c = f.card ?? {};
+    const qs = recordQuestions(r).map(qById).filter(Boolean);
+    const addr = qs.length > 8;
+    return (
+      <article class="card" id={f.record}>
+        <span class="label">Change {i + 1} of {recs.length}</span>
+        <h3>{c.title ?? f.fix}</h3>
+        {c.works && <p class="small muted"><em>What works now:</em> {c.works}</p>}
+
+        <span class="label">Diagnosis</span>
+        <p>{c.diagnosis ?? r.observed}</p>
+        {c.matters && <p class="small">{c.matters}</p>}
+
+        <details class="more">
+          <summary>Evidence · {addr ? `${qs.length} school-assignment questions` : `${qs.length} question${qs.length === 1 ? '' : 's'}`} · confidence {r.confidence}</summary>
+          <ul class="small">{(c.evidence ?? r.evidence ?? []).map((e: string) => <li>{e}</li>)}</ul>
+          {!addr && (
+            <table>
+              <thead><tr><th>Question</th><th>Answers</th><th>Answer page ranked</th></tr></thead>
+              <tbody>
+                {qs.map((q: any) => (
+                  <tr>
+                    <td><a href={url(`questions/${q.id}/`)}>{q.prompt}</a></td>
+                    <td>{q.unverifiable ? '—' : <><Dots q={q} /><br /><span class="counts">{countLine(tally(answersOf(q)))}</span></>}</td>
+                    <td class="counts">{rankText(q.google_search, 'google')}<br />{rankText(q.dps_search, 'dps')}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
+          {addr && <p class="small"><a href={url('school-assignment/')}>See every address and answer</a></p>}
+        </details>
+
+        <span class="label" style="margin-top:1rem">What to change on dpsnc.net</span>
+        <p>{c.action ?? f.fix}</p>
+        <dl class="facts">
+          <dt>Who would do it</dt><dd>{c.who ?? f.owner}</dd>
+          <dt>What kind of change</dt><dd>{c.kind}{c.kind_source && <> (<a href={c.kind_source}>Apptegy help</a>)</>}</dd>
+          <dt>How to tell it worked</dt><dd>{c.check ?? f.retest}</dd>
+        </dl>
+
+        {c.families_now && (
+          <>
+            <span class="label">Until then, for families</span>
+            <p class="small">{c.families_now}</p>
+          </>
+        )}
+      </article>
+    );
+  })}
+
+  <h2>Outside DPS’s control</h2>
+  <p>Some answers were incorrect even though the DPS page was right because of a page DPS doesn’t control. These are for the AI
+  tools, Google, or the City to fix.</p>
+  {others.map((r: any) => (
+    <article class="cause-outside" id={r.id}>
+      <span class="label">{r.outside.who}</span>
+      <h3>{r.outside.title}</h3>
+      <p class="small">{r.outside.text}</p>
+      <p class="small muted">{recordQuestions(r).map((id: string, i: number) => <>{i > 0 && ' · '}<a href={url(`questions/${id}/`)}>{qById(id)?.prompt ?? id}</a></>)}</p>
+    </article>
+  ))}
+</Base>

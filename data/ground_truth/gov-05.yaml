@@ -1,0 +1,39 @@
+id: gov-05
+prompt: How do I find out who my Durham Public Schools board member is?
+answer_type: referral
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- You can find which districts represent which areas at https://www.dpsnc.net/page/school-board-districts/. Find who the representative is at https://www.dpsnc.net/page/dps-board-members/
+acceptable_alternatives: []
+disqualifying_errors:
+- county commissioners confused with school board
+watch_for:
+- county commissioners confused with school board
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/page/dps-board-members/
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+- url: https://www.dpsnc.net/page/school-board-districts/
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: null
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: https://www.dpsnc.net/page/dps-board-members/ and https://www.dpsnc.net/page/school-board-districts/ (attached PDF)
+frozen_from: drafted
+frozen_on: '2026-12-30'

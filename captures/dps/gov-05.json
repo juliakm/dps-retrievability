@@ -1,0 +1,438 @@
+{
+  "case_id": "gov-05",
+  "system": "dpsnc.net site search",
+  "query": "How do I find out who my Durham Public Schools board member is?",
+  "captured_at": "2026-12-30T15:04:58-05:00",
+  "window_title": "DURHAM PUBLIC SCHOOLS | Home",
+  "page_url": "dpsnc.net/?q=++++How+do+I+find+out+who+my+Durham+Public+Schools+board+member+is?&secondary_organizations=25110",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "gov-05.png",
+  "page_text": "raw/gov-05.txt",
+  "truncated": false,
+  "results": {
+    "results_found": 50,
+    "filters": {
+      "Date": 0,
+      "Schools": 1,
+      "Type": 0
+    },
+    "url_filters": {
+      "secondary_organizations": [
+        "25110"
+      ]
+    },
+    "results": [
+      {
+        "rank": 1,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Jan 09, 2025",
+        "updated": "Dec 07, 2026",
+        "text": "Board of Education The Durham Public Schools Board of Education consists of seven non-partisan memb..."
+      },
+      {
+        "rank": 2,
+        "type": "Live feed",
+        "site": "Durham Public Schools",
+        "published": "Oct 15, 2026",
+        "updated": "Oct 15, 2026",
+        "text": "💙 Supporting healthy scholars starts with informed families!DPS parents and lega..."
+      },
+      {
+        "rank": 3,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Dec 11, 2026",
+        "updated": "Dec 11, 2026",
+        "text": "DPS Board of Education Approves New Leaders in Operations Division The Durham Public Schools Board of Education has approved new leaders in DPS's O..."
+      },
+      {
+        "rank": 4,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Regular Monthly Meeting",
+        "event_date": "Jan 28, 2027 from 6:30 PM to 9:30 PM",
+        "published": "Jul 06, 2026"
+      },
+      {
+        "rank": 5,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Dec 18, 2024",
+        "updated": "Mar 17, 2025",
+        "text": "ELA English Language Arts /ˈiNG(ɡ)liSH ˈlaNGɡwij ärts/noun-the subjects (such as rea..."
+      },
+      {
+        "rank": 6,
+        "type": "Live feed",
+        "site": "Durham Public Schools",
+        "published": "Sep 03, 2026",
+        "updated": "Sep 03, 2026",
+        "text": "Join Durham Public Schools Superintendent Dr. Anthony S. Lewis for the 2026 Stat..."
+      },
+      {
+        "rank": 7,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Jan 03, 2025",
+        "updated": "Apr 08, 2025",
+        "text": "School Board Districts Click the map for a larger viewMembers of the Durham Public Schools Board of Edu..."
+      },
+      {
+        "rank": 8,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Special Meeting (Facilities Committee)",
+        "event_date": "Jan 5, 2027 from 11:00 AM to 1:00 PM",
+        "published": "Aug 03, 2026"
+      },
+      {
+        "rank": 9,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Dec 10, 2026",
+        "updated": "Dec 10, 2026",
+        "text": "Facilities Study Information Superintendent Dr. Anthony Lewis explains what the proposed study would examine ..."
+      },
+      {
+        "rank": 10,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Dec 23, 2024",
+        "updated": "Sep 12, 2026",
+        "text": "Enrollment Welcome to Durham Public Schools!(Desplázate hasta el final de la página para ve..."
+      },
+      {
+        "rank": 11,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Special Meeting (Academics Committee)",
+        "event_date": "Jan 7, 2027 from 11:00 AM to 1:00 PM",
+        "published": "Aug 03, 2026"
+      },
+      {
+        "rank": 12,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Nov 10, 2026",
+        "updated": "Nov 10, 2026",
+        "text": "Dollars & Decisions: Entering 2027-28 with Financial Stability While Facing Cert... Achieving and sustaining financial stability for DPS As Durham Public Schools in..."
+      },
+      {
+        "rank": 13,
+        "type": "Live feed",
+        "site": "Durham Public Schools",
+        "published": "Feb 18, 2026",
+        "updated": "Feb 18, 2026",
+        "text": "Mark your calendar for the DPS Sustainability Summit 2026 🌎Join us on March 7, 2..."
+      },
+      {
+        "rank": 14,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Special Meeting (Finance Committee)",
+        "event_date": "Jan 6, 2027 from 10:00 AM to 12:00 PM",
+        "published": "Dec 15, 2026"
+      },
+      {
+        "rank": 15,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Mar 13, 2025",
+        "updated": "Dec 21, 2026",
+        "text": "Board Meetings Board Meetings The Durham Public Schools Board of Education generally meets the ..."
+      },
+      {
+        "rank": 16,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Sep 25, 2026",
+        "updated": "Sep 25, 2026",
+        "text": "DPS Announces Chief Legal Counsel, and Two School Leaders Johnell Daye, III has been appointed Chief Legal Counsel for Durham Public Schoo..."
+      },
+      {
+        "rank": 17,
+        "type": "Live feed",
+        "site": "Durham Public Schools",
+        "published": "Feb 11, 2026",
+        "updated": "Feb 11, 2026",
+        "text": "💦 DID YOU KNOW? 💦Our second graders at Fayetteville Street Elementary are making..."
+      },
+      {
+        "rank": 18,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Work Session",
+        "event_date": "Jan 14, 2027 from 5:30 PM to 9:30 PM",
+        "published": "Jul 06, 2026"
+      },
+      {
+        "rank": 19,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Oct 09, 2026",
+        "updated": "Oct 09, 2026",
+        "text": "DPS names Felicia Sledge Director of Multi-Tiered Systems of Supports Felicia Sledge, currently serving as the district’s Multi-Tiered System of Suppo..."
+      },
+      {
+        "rank": 20,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Dec 23, 2024",
+        "updated": "Jun 30, 2025",
+        "text": "District Information for Residents Durham Public Schools is excited to share the following information about our di..."
+      },
+      {
+        "rank": 21,
+        "type": "Live feed",
+        "site": "Durham Public Schools",
+        "published": "Feb 04, 2026",
+        "updated": "Feb 04, 2026",
+        "text": "Weather Update: Two-hour delay on Thursday, Feb. 5Due to the winter weather fore..."
+      },
+      {
+        "rank": 22,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Sep 11, 2026",
+        "updated": "Sep 11, 2026",
+        "text": "DPS Board Appoints New Curriculum and Instruction Leadership Dr. Sharron Williams has been named Executive Director of Curriculum and Instruc..."
+      },
+      {
+        "rank": 23,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "published": "Jul 06, 2026",
+        "updated": "Jul 06, 2026",
+        "text": "Board of Education Regular Monthly Meeting Nov 19, 2026 from 6:30 PM to 9:30 PM 511 Cleveland St, Durham, NC 27701, USA",
+        "title": "Board of Education Regular Monthly Meeting",
+        "event_date": "Nov 19, 2026 from 6:30 PM to 9:30 PM"
+      },
+      {
+        "rank": 24,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Dec 20, 2024",
+        "updated": "Jun 11, 2026",
+        "text": "Preschool Services for Exceptional Children Durham Public Schools, (DPS) provides special education services to children who..."
+      },
+      {
+        "rank": 25,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Sep 18, 2026",
+        "updated": "Sep 18, 2026",
+        "text": "Lowe’s Grove Middle School: Stronger Relationships, Improved Results Lowe’s Grove Middle School is enjoying a period of significant transformation. N..."
+      },
+      {
+        "rank": 26,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "published": "Jul 06, 2026",
+        "updated": null,
+        "text": "Board of Education Work Session Dec 10, 2026 from 5:30 PM to 9:30 PM 511 Cleveland St, Durham, NC 27701, USA",
+        "title": "Board of Education Work Session",
+        "event_date": "Dec 10, 2026 from 5:30 PM to 9:30 PM"
+      },
+      {
+        "rank": 27,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Dec 23, 2024",
+        "updated": "Mar 21, 2025",
+        "text": "Public Information Requests *Please note that this page does not refer to student records requests, such as ..."
+      },
+      {
+        "rank": 28,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Aug 14, 2026",
+        "updated": "Aug 14, 2026",
+        "text": "Board of Education Appoints School, Central Services Leaders Danielle Howard, currently serving as the assistant principal at Hillandale Elem..."
+      },
+      {
+        "rank": 29,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Legislative Steering Committee",
+        "event_date": "Jan 5, 2027 from 5:30 PM to 7:00 PM",
+        "published": "Dec 21, 2026"
+      },
+      {
+        "rank": 30,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Dec 23, 2024",
+        "updated": "Feb 09, 2026",
+        "text": "Kindergarten Information Welcome to Kindergarten! (Spanish translation of video) The origin of the word \"..."
+      },
+      {
+        "rank": 31,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Special Meeting (Finance Committee)",
+        "event_date": "Jan 20, 2027 from 11:00 AM to 1:00 PM",
+        "published": "Aug 03, 2026"
+      },
+      {
+        "rank": 32,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Jul 22, 2026",
+        "updated": "Jul 22, 2026",
+        "text": "Board of Education Appoints New Leaders for This School Year The Durham Public Schools Board of Education has approved Central Services leade..."
+      },
+      {
+        "rank": 33,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Sep 18, 2025",
+        "updated": "Oct 06, 2025",
+        "text": "Public School Advocacy Strong public schools are the heart of a thriving community. When families, neig..."
+      },
+      {
+        "rank": 34,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Jul 14, 2026",
+        "updated": "Sep 02, 2026",
+        "text": "2026-2027 Back to School Guide The DPS Back-to-School Guide is NOW AVAILABLE! 📘 The 2026-27 Back to School Guid..."
+      },
+      {
+        "rank": 35,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "published": "Aug 03, 2026",
+        "updated": null,
+        "text": "Board of Education Special Meeting (Academics Committee) Dec 3, 2026 from 11:00 AM to 1:00 PM 511 Cleveland St, Durham, NC 27701, USA",
+        "title": "Board of Education Special Meeting (Academics Committee)",
+        "event_date": "Dec 3, 2026 from 11:00 AM to 1:00 PM"
+      },
+      {
+        "rank": 36,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Jun 26, 2026",
+        "updated": "Jun 26, 2026",
+        "text": "Durham Public Schools Board of Education Names New School and District Leaders The Board approved leadership appointments for schools and central services depa..."
+      },
+      {
+        "rank": 37,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "published": "Aug 03, 2026",
+        "updated": null,
+        "text": "Board of Education Special Meeting (Facilities Committee) Dec 1, 2026 from 11:00 AM to 1:00 PM 511 Cleveland St, Durham, NC 27701, USA",
+        "title": "Board of Education Special Meeting (Facilities Committee)",
+        "event_date": "Dec 1, 2026 from 11:00 AM to 1:00 PM"
+      },
+      {
+        "rank": 38,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "published": "Aug 03, 2026",
+        "updated": "Nov 30, 2026",
+        "text": "Board of Education Special Meeting (Finance Committee) Dec 2, 2026 from 11:00 AM to 1:00 PM 511 Cleveland St, Durham, NC 27701, USA",
+        "title": "Board of Education Special Meeting (Finance Committee)",
+        "event_date": "Dec 2, 2026 from 11:00 AM to 1:00 PM"
+      },
+      {
+        "rank": 39,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Jun 10, 2026",
+        "updated": "Jun 10, 2026",
+        "text": "The DPS Board of Education appoints Heidi Perez to new leadership post. Heidi Perez Director of Instructional Systems Heidi Davis Perez has been appoint..."
+      },
+      {
+        "rank": 40,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Dec 23, 2024",
+        "updated": "Jan 21, 2026",
+        "text": "Grades 1 - 12 Information Registering for School If your students are new or returning to Durham Public Sc..."
+      },
+      {
+        "rank": 41,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "May 29, 2026",
+        "updated": "May 29, 2026",
+        "text": "DPS Names New School and Central Services Leaders for 2026–2027 School Year Dr. Crystal Isom-Adu Principal, Little River Montessori Elementary School Dr. Cr..."
+      },
+      {
+        "rank": 42,
+        "type": "Live feed",
+        "site": "Durham Public Schools",
+        "published": "Dec 19, 2025",
+        "updated": "Dec 19, 2025",
+        "text": "🎉 Congratulations, Ms. Lisa Lewis! 🎉Durham Public Schools is proud to celebrate ..."
+      },
+      {
+        "rank": 43,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Special Meeting (Facilities Committee)",
+        "event_date": "Feb 2, 2027 from 11:00 AM to 1:00 PM",
+        "published": "Aug 03, 2026"
+      },
+      {
+        "rank": 44,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "May 15, 2026",
+        "updated": "Jun 05, 2026",
+        "text": "DPS Board of Education Names New Directors of Curriculum and Instruction Jakara Heyward has been named Director of Elementary Curriculum and Instruction,..."
+      },
+      {
+        "rank": 45,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Regular Monthly Meeting",
+        "event_date": "Feb 25, 2027 from 6:30 PM to 9:30 PM",
+        "published": "Jul 06, 2026"
+      },
+      {
+        "rank": 46,
+        "type": "Events",
+        "site": "Durham Public Schools",
+        "title": "Board of Education Special Meeting (Academics Committee)",
+        "event_date": "Feb 4, 2027 from 11:00 AM to 1:00 PM",
+        "published": "Aug 03, 2026"
+      },
+      {
+        "rank": 47,
+        "type": "Page",
+        "site": "Durham Public Schools",
+        "published": "Dec 23, 2024",
+        "updated": "Jan 21, 2026",
+        "text": "About Us About Durham Public Schools Welcome to Durham Public Schools: Igniting Limitless..."
+      },
+      {
+        "rank": 48,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "May 06, 2026",
+        "updated": "May 06, 2026",
+        "text": "Gupton Selected for Prestigious National Academy to Lead Systemwide Transformati... Durham Public Schools is pleased to announce that Steven Gupton, Program Supervi..."
+      },
+      {
+        "rank": 49,
+        "type": "News",
+        "site": "Durham Public Schools",
+        "published": "Apr 23, 2026",
+        "updated": "Apr 27, 2026",
+        "text": "DPS Notable (Insider Edition) Bryan Christopher: Stopping The Deportation Machin... Riverside High School’s Bryan Christopher was en route to participate in a commu..."
+      },
+      {
+        "rank": 50,
+        "type": "Live feed",
+        "site": "Durham Public Schools",
+        "published": "Dec 02, 2025",
+        "updated": "Dec 02, 2025",
+        "text": "Meet Joshua Suiter — a 2018 graduate of Hillside High School — now appearing on ..."
+      }
+    ],
+    "end_of_results": true
+  }
+}

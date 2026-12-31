@@ -1,0 +1,97 @@
+{
+  "case_id": "gov-06",
+  "system": "Google Search",
+  "query": "Who is the superintendent of Durham Public Schools?",
+  "captured_at": "2026-12-30T14:35:24-05:00",
+  "window_title": "Who is the superintendent of D…ublic Schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "gov-06.png",
+  "page_text": "raw/gov-06.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "The superintendent of Durham Public Schools in Durham, North Carolina, is [Highlight start] Dr. Anthony S. Lewis [Highlight end] . He began leading the district on August 12, 2024, on a four-year term after previously serving as superintendent of Lawrence Public Schools in Kansas since 2018. You can find details on his priorities and district leadership through the Office of the Superintendent - Durham Public Schools and the District Leadership | DURHAM pages.",
+      "source_links": [
+        "Durham Public Schools",
+        "Office of the Superintendent - Durham Public Schools",
+        "District Leadership | DURHAM"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Office of the Superintendent - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "District Leadership | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › district-leadership",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Office of the Superintendent | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › office-of-the-superinten...",
+        "snippet": "Dr. Anthony S. Lewis joined Durham Public Schools (DPS) as Superintendent in August 2024, bringing mo... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Superintendent's Post-Entry Plan | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › superintendents-post-entry-plan",
+        "snippet": "Welcome to the Post-Entry Plan page for Dr. Anthony Lewis, Superintendent of Durham Public Schools . Since stepping into this role, Dr. Lewis has ... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "District Leadership | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › district-leadership",
+        "snippet": "Office of the Superintendent · Superintendent's Entry Plan · Listening and Learn... Dr. Lewis · District Leadership · Superintendent's Post-Entry Plan. Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Listening and Learning with Dr. Lewis | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › listening-and-learning-...",
+        "snippet": "Mark your calendar and join Superintendent Dr. Anthony Lewis as he hosts a series of meetings to hear directly from Durham Public Schools sta... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Perspective | A superintendent asks for respect",
+        "site": "EdNC",
+        "display_url": "https://www.ednc.org › perspective-a-superintendent-as...",
+        "snippet": "Feb 27, 2026 — Dr. Anthony Lewis joined Durham Public Schools as superintendent in August 2024 . He is the 2026 recipient of the Leading with Excellence Award ... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Durham Public Schools new superintendent starts, lays out ...",
+        "site": "ABC11 News",
+        "display_url": "https://abc11.com › post › new-dps-superintendent-dr-an...",
+        "snippet": "Aug 12, 2024 — Starting Monday morning, Dr. Anthony Lewis will lead the Durham Public School district for the next four years. ABC11 sat d... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "Staff | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › staff",
+        "snippet": "PUBLIC SCHOOLS . ... Deputy Superintendent . Superintendent's Office. 9195602000. [email address removed]. [name removed]. Child Nutrition Asst... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

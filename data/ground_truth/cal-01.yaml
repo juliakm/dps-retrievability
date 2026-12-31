@@ -1,0 +1,45 @@
+id: cal-01
+prompt: When are the school holidays for Durham School of the Arts this year?
+answer_type: list
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- September 7 (Labor Day)
+- November 11 (Veterans Day)
+- November 26-27 (Thanksgiving)
+- December 24-25
+- December 28
+- January 1
+- January 18 (MLK Day)
+- March 26
+- May 31 (Memorial Day)
+acceptable_alternatives: []
+disqualifying_errors:
+- wrong school year
+- wrong calendar type (traditional vs. year-round)
+watch_for:
+- wrong school year
+- wrong calendar type (traditional vs. year-round)
+- DSA info not on dpsnc.net
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/page/2026-2027-district-calendars/
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: These are the marked holidays on the 2026-27 traditional calendar (DSA is a traditional-calendar school). There are other days off for other reasons (teacher workdays, annual leave).
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: PDFs on https://www.dpsnc.net/page/2026-2027-district-calendars/
+frozen_from: drafted
+frozen_on: '2026-12-30'

@@ -1,0 +1,77 @@
+name: Publish Pages site
+
+# Builds the Astro site from the committed export (runs/exports/site-data.json) and publishes
+# it to GitHub Pages at https://juliakm.com/dps-retrievability/. Publishes only from main on the
+# public juliakm/dps-retrievability repo. No API keys are used: the site build reads committed data.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && github.repository == 'juliakm/dps-retrievability' && !github.event.repository.private
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78 # v7
+        with:
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26"
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: Tests
+        run: |
+          uv sync --locked
+          uv run --locked python -m pytest -q
+      - name: Build the site
+        working-directory: site
+        run: |
+          npm ci
+          npm run build
+      - name: Check the built site for contact details
+        run: |
+          uv run --locked python -c "
+          import sys, pathlib
+          sys.path.insert(0, 'scripts')
+          from redact import leaks
+          bad = [(str(p), x) for p in pathlib.Path('site/dist').rglob('*.html') for x in leaks(p.read_text())]
+          sys.exit(f'contact details in built site: {bad[:5]}' if bad else 0)
+          "
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: site/dist
+
+  publish:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.repository == 'juliakm/dps-retrievability' && !github.event.repository.private
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

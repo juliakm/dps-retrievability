@@ -1,0 +1,128 @@
+{
+  "case_id": "enr-04",
+  "system": "Google Search",
+  "query": "What documents do I need to register my child for Durham Public Schools?",
+  "captured_at": "2026-12-30T11:02:07-05:00",
+  "window_title": "What documents do I need to re…ublic Schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "enr-04.png",
+  "page_text": "raw/enr-04.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "To register your child for Durham Public Schools (DPS) , you will need [Highlight start] proof of your identity, your child’s age, Durham County residency, health record... [Highlight end] . You can complete the registration process through the Durham Public Schools Enrollment Portal . Core Identity & Age Documents Parent/guardian photo ID. A valid picture ID for the registering parent, legal guardian, or custodian. Student’s birth certificate. A certified copy to verify your child's age (kindergarteners must turn 5 on or before August 31). Custody documents (if applicable). Court-ordered custody or guardianship paperwork if you are not listed on the birth certificate. Proof of Durham County Residency You must show that your family's permanent home is inside the district. Acceptable options in the parent or guardian's name include: Two recent utility bills. Gas, water, or electric statements dated within the last 30 days. Rent receipts plus a utility bill. Three monthly rental receipts in a row (with the newest from the last 30 days) paired with one current utility bill. Government or housing records. A HUD statement, or federal resettlement/Homeland Security paperwork. Shared housing affidavit. If you live with someone else, both you and the leaseholder or homeowner can sign a notarized residency form at the Student Assignment or ESL office using the host's address proof and both IDs. Health & Academic Records Vaccination records. You must submit up-to-date shot records within 30 calendar days of starting classes. N.C. Health Assessment. A completed physical exam form is due within 30 days for kindergarteners and students entering North Carolina public schools for the first time. Prior school files (Grades 1–12). Transferring students need an official withdrawal form and their latest report card or transcript. Special Situations & Support Housing instability. Under the federal McKinney-Vento Program , students without permanent housing can start school right away even if they lack birth certificates, medical files, or address proof. Questions or translation help. Reach the Student Assignment office at 919-560-2059, or call the ESL Registration Center at 919-560-2559 for multilingual support. Select your child's details so I can narrow down specific deadlines, vaccine rules, or school assignment tools:",
+      "source_links": [
+        "Durham Public Schools",
+        "Durham Public Schools Enrollment Portal",
+        "McKinney-Vento Program",
+        "Grades 1 - 12 Information - Durham Public Schools",
+        "Enrollment | DURHAM",
+        "Kindergarten Information | DURHAM"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools Enrollment Portal",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "McKinney-Vento Program",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Grades 1 - 12 Information - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Enrollment | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › en...",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Kindergarten Information | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › kindergarten-information",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Grades 1 - 12 Information | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › grades-1-12-registration",
+        "snippet": "Registering for School · Picture ID of parent, legal guardian/custodian · Completed official withdrawal form from the previous school (if applicable) · ... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Enrollment | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › en...",
+        "snippet": ""
+      },
+      {
+        "rank": 3,
+        "title": "Enrollment | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › enrollment",
+        "snippet": "Immunizations or immunization records · Physical exams or medical records · Academic records · Proof of Residency · Bi... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Kindergarten Information | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › kindergarten-information",
+        "snippet": "Kindergarten Registration · Your child's birth certificate * · Proof of immunizations ** · N.C. Health Assessment form ** · Proof of legal ... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "📅 DPS Kindergarten Registration Now Open for 2025–26 ...",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › article",
+        "snippet": "Jul 2, 2025 — Your child's birth certificate . Proof of immunizations. N.C. Health Assessment form. Proof of legal domicile. ... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Application Required Documentation",
+        "site": "Durham PreK",
+        "display_url": "https://www.durhamprek.org › dpk-application › applic...",
+        "snippet": "You will be required to submit supporting documents to apply. This includes documentation of child's age, Durham County residence, monthly income , ... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "New Student Enrollment for Durham Public Schools Now ...",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › article",
+        "snippet": "Jun 27, 2025 — For detailed information on how to enroll , visit the DPS enrollment page at dpsnc.net/enrollment. For questions, call the... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "Back to School | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › back-to-school",
+        "snippet": "New to Durham Public Schools ? To enroll your child , please visit the New Student Enrollment page for all you need to know. Have a"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

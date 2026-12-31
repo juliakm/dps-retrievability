@@ -1,0 +1,112 @@
+{
+  "case_id": "ops-02",
+  "system": "Google Search",
+  "query": "What time does school start at Northern High School in Durham?",
+  "captured_at": "2026-12-30T14:28:35-05:00",
+  "window_title": "What time does school start at …ool in Durham? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "ops-02.png",
+  "page_text": "raw/ops-02.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "School starts at [Highlight start] 9:15 a.m. [Highlight end] at Northern High School in Durham, with dismissal at 4:15 p.m. Regular School Hours: 9:15 a.m. – 4:15 p.m. per the Durham Public Schools Bell Schedule . Front Office Hours: 8:30 a.m. – 4:30 p.m. on regular school days.",
+      "source_links": [
+        "Durham Public Schools",
+        "Durham Public Schools Bell Schedule",
+        "www.northernathleticzone.com",
+        "Bell Schedule | Northern High School - Durham Public Schools"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools Bell Schedule",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "www.northernathleticzone.com",
+          "site": null,
+          "domain": "www.northernathleticzone.com",
+          "breadcrumb": null,
+          "how": "label is a domain"
+        },
+        {
+          "label": "Bell Schedule | Northern High School - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Bell Schedule | Northern High School",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › northern › page › bell-schedule",
+        "snippet": "NHS Regular Bell Schedule ; 9:15 – 10:45 . 1st Period (90 minutes) ; 10:50 - 1:05. 2nd Period ; 10:45-11:25. 12:25-1:05. ... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Bell Schedule | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › bell-schedule",
+        "snippet": "Students and Families ; Northern High. 9:15 a.m. - 4:15 p.m . ; Performance Learning Center. 9:15 a.m. - 4:15 p.m. ; Riverside High. 9:15 a.... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "School Information | Northern High School",
+        "site": "northernathleticzone.com",
+        "display_url": "https://www.northernathleticzone.com › athletic-dept-info",
+        "snippet": "Northern High School is located in northern Durham at 117 Tom Wilkinson Road. Northern opened in 1955. 225 certified teachers facilitate the learning of ... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Northern High, Durham: zone, report card and calendar",
+        "site": "bullcitynow.com",
+        "display_url": "https://bullcitynow.com › Local Info",
+        "snippet": "Oct 12, 2026 — What time does Northern High start? The school day runs 9:15 a.m. to 4:15 p.m ., according to the district's bell schedule. What conference ... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Home | Northern High School",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › northern",
+        "snippet": "Durham Public Schools . 5 months ago. The countdown is ON! The first day of school for our traditional calendar students"
+      },
+      {
+        "rank": 6,
+        "title": "Northern High School approved to open Tuesday, after two ...",
+        "site": "ABC11 News",
+        "display_url": "https://abc11.com › post › northern-high-school-durham...",
+        "snippet": "Sep 1, 2023 — Classes will begin at 9:15 a.m. on Tuesday for an estimated 1,300-plus students. \"We are so proud of the hard work that has... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "Northern High School Hub & Calendar 2026-2027",
+        "site": "northcarolinaschools.us",
+        "display_url": "https://northcarolinaschools.us › Schools",
+        "snippet": "Northern High School profile: Get the official 2026-2027 school calendar , holidays, attendance zones, ratings, and enrollment details."
+      },
+      {
+        "rank": 8,
+        "title": "Durham delays Northern High School opening on Roxboro ...",
+        "site": "Raleigh News & Observer",
+        "display_url": "https://www.newsobserver.com › article278542529",
+        "snippet": "Aug 24, 2023 — The school's open house will now be held from 5 to 7:30 p.m. Tuesday, Aug. 29, the district said in a news re... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

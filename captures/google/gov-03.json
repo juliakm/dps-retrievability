@@ -1,0 +1,129 @@
+{
+  "case_id": "gov-03",
+  "system": "Google Search",
+  "query": "When is the next Durham Public Schools Board of Education meeting?",
+  "captured_at": "2026-12-30T14:35:21-05:00",
+  "window_title": "When is the next Durham Public…ation meeting? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "gov-03.png",
+  "page_text": "raw/gov-03.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "The next full Durham Public Schools Board of Education meeting is a [Highlight start] Work Session on Thursday, January 14, 2027, at 5:30 p.m. [Highlight end] , followed by the next Regular Monthly Board Meeting on Thursday, January 28, 2027, at 6:30 p.m. . Before the full board convenes, two board committee meetings are scheduled for early January: Facilities Committee Meeting : Tuesday, January 5, 2027, at 11:00 a.m. in Room 310 of the Fuller Building. Academics Committee Meeting : Thursday, January 7, 2027, at 11:00 a.m. in Room 310 of the Fuller Building. Meeting Location & Viewing In Person: Unless noted otherwise, meetings take place at the DPS Central Services / Fuller Administration Building (511 Cleveland St., Durham, NC). Online & Agendas: You can check posted agendas, minutes, archives, and live stream links on the official Durham Public Schools Board Meetings page . Would you like to see: The full 2027 schedule of regular board meetings and work sessions Information on how to sign up for public comment Who the current Board of Education members are",
+      "source_links": [
+        "Durham Public Schools",
+        "Durham Public Schools Board Meetings page",
+        "The full 2027 schedule of regular board meetings and work sessions",
+        "Information on how to sign up for public comment",
+        "Who the current Board of Education members are",
+        "Board Meetings - Durham Public Schools",
+        "Durham Public Schools Board of Education work session Dec ..."
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools Board Meetings page",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "The full 2027 schedule of regular board meetings and work sessions",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Information on how to sign up for public comment",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Who the current Board of Education members are",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Board Meetings - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools Board of Education work session Dec ...",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Board Meetings | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › board-meetings",
+        "snippet": "The Durham Public Schools Board of Education generally meets the first and third Thursday of each month and the community is invited to observe in person or ... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Active Meetings - Durham Public Schools BoardDocs® Pro",
+        "site": "boarddocs.com",
+        "display_url": "https://go.boarddocs.com › dpsnc › Board.nsf › goto",
+        "snippet": "... Board Members. Search. Durham Public Schools - Welcome Image. Board of ... A... Aug 31, 2021 - Board of Education Special Meeting. Read more"
+      },
+      {
+        "rank": 3,
+        "title": "Meetings, Agendas, Minutes & Videos (August 2024",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › meetings-agendas-minu...",
+        "snippet": "July 11, 2024 Board of Education Special Meeting 8:00 a.m.. August 1, 2024 ... Please note that membership and participation in a... Durham Public Schools ... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Durham Public Schools - Meeting Information",
+        "site": "Compliance Wave Library",
+        "display_url": "https://dpsnc.community.diligentoneplatform.com › Portal",
+        "snippet": "Jul 06 2026Board of Education Organizational Meeting Jun 25 2026 ; May 28 2026Board of ... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Events | DURHAM PUBLIC SCHOOLS",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › events",
+        "snippet": "Events ; 1. 11:00 AM. 1:00 PM. Board of Education Special Meeting (Facilities Committee) ; 2. 11:00 AM. 1:00 PM. Board of Education Special Meetin... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Board of Education | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › board-of-education",
+        "snippet": "Board of Education Upcoming Meeting Public Notices · Contact the Board · DPS Board Members · Board Meetings Schedule... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "Durham Public Schools - Meeting Type List",
+        "site": "Compliance Wave Library",
+        "display_url": "https://dpsnc.community.diligentoneplatform.com › Portal",
+        "snippet": "Board of Education Organizational Meeting - Jul 06 2026 · Board of Education Special Meeting - Jun 25 2026 · Board of Education Monthly ... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

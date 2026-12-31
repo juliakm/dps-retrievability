@@ -1,0 +1,50 @@
+# Plain-language text for problems outside the DPS website (records.yaml), shown on question pages
+# and on "What would help". Drafted by Claude Opus 5.5, 2026-12-30. STATUS: needs owner review.
+D07:
+  who: Google
+  title: Google's overview named a portal DPS no longer uses
+  text: >-
+    For signing up for the school bus, Google's AI Overview told parents to use the PowerSchool Parent Portal,
+    which DPS has replaced. All four sources it showed were DPS pages, and they don't mention that portal.
+D09:
+  who: ChatGPT and Claude
+  title: The answers left out the year-round calendar
+  text: >-
+    All six ChatGPT and Claude answers found the DPS calendars page, which lists the workdays for both calendars,
+    but gave only the traditional calendar's days. Google's overview listed both.
+D11:
+  who: City of Durham (GoDurham)
+  title: An old City page points to a retired bus-stop tool
+  text: >-
+    All three Claude answers sent parents to the Secure Bus Stop Information Service, which DPS has retired. An old
+    City of Durham page for GoDurham still links to it.
+D12:
+  who: Claude
+  title: Claude mixed in another district's pages
+  text: >-
+    For the special education evaluation question, Claude used wording from durhamunified.org, a different
+    school district whose website is built on the same platform and looks like a DPS page.
+D13:
+  who: Claude
+  title: Claude gave an old school board list
+  text: >-
+    Two of three Claude answers listed board members from before the 2026 election, even though Claude found the
+    current page.
+D14:
+  who: Claude
+  title: Claude's search didn't find the year-round schools page
+  text: >-
+    Claude relied on a 2024 EdNC news article and miscounted the year-round schools. Its searches never turned up
+    the DPS Year-Round Schools page.
+D15:
+  who: ChatGPT and Claude
+  title: Other mistakes by the AI tools
+  text: >-
+    Some answers misread the question, used a charter school's document, or assumed the next school year. The DPS
+    pages weren't the cause.
+D16:
+  who: The question itself
+  title: The question can be read two ways
+  text: >-
+    "When does school start in Durham?" could mean this year or next. One ChatGPT answer gave next year's start
+    dates, and another left out the year-round schools.

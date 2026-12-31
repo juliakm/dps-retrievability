@@ -1,0 +1,61 @@
+---
+import Base from '../../layouts/Base.astro';
+import Dots from '../../components/Dots.astro';
+import { url, mainQuestions, verdict, answersOf, tally, countLine, rankText, TOPIC, CAT_ORDER } from '../../lib/data';
+import TryNote from '../../components/TryNote.astro';
+const cats = CAT_ORDER.filter((c) => c !== 'addr');
+const rows = mainQuestions.map((q) => ({ q, v: verdict(q), t: tally(answersOf(q)) }));
+---
+<Base title="Questions" description="Look up a question to see how ChatGPT, Claude, and Google answered it, and where DPS publishes the official answer.">
+  <h1>Questions</h1>
+  <p class="lede">Look up a question to see how ChatGPT, Claude, and Google answered it, and where DPS publishes the official answer.</p>
+
+  <label class="label" for="find">Find a question</label>
+  <input id="find" class="search" type="search" placeholder="Try “bus”, “calendar”, or “magnet”" autocomplete="off" />
+  <div class="filters" role="group" aria-label="Filter">
+    <button type="button" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" data-filter="wrong" aria-pressed="false">Some wrong</button>
+    <button type="button" data-filter="partly" aria-pressed="false">Some partly right</button>
+    {cats.map((c) => <button type="button" data-filter={c} aria-pressed="false">{TOPIC[c]}</button>)}
+  </div>
+  <TryNote />
+
+  <ul class="qlist" id="qs">
+    {rows.map(({ q, v, t }) => (
+      <li data-cat={q.category} data-wrong={t.wrong > 0 ? '1' : '0'} data-partly={t['partly correct'] > 0 ? '1' : '0'} data-text={`${q.prompt} ${TOPIC[q.category]}`.toLowerCase()}>
+        <a class="q" href={url(`questions/${q.id}/`)}>{q.prompt}</a>
+        <span class="line">
+          {!q.unverifiable && <Dots q={q} />}
+          <span>{v.text}</span>
+          {!q.unverifiable && <span class="counts">{countLine(t)}</span>}
+        </span>
+        <span class="line counts">{TOPIC[q.category]} · {rankText(q.google_search, 'google')} · {rankText(q.dps_search, 'dps')}</span>
+      </li>
+    ))}
+  </ul>
+  <p id="none" class="muted" hidden>No questions match. <a href={url('school-assignment/')}>Looking for school assignment?</a></p>
+  <p class="small muted">School assignment by address has <a href={url('school-assignment/')}>its own page</a>.</p>
+</Base>
+<script>
+  const items = [...document.querySelectorAll<HTMLElement>('#qs li')];
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
+  const input = document.getElementById('find') as HTMLInputElement;
+  let filter = 'all';
+  const apply = () => {
+    const words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const li of items) {
+      const okFilter = filter === 'all' || (filter === 'wrong' || filter === 'partly' ? li.dataset[filter] === '1' : li.dataset.cat === filter);
+      const okText = words.every((w) => li.dataset.text!.includes(w));
+      li.hidden = !(okFilter && okText);
+      if (!li.hidden) shown++;
+    }
+    document.getElementById('none')!.hidden = shown > 0;
+  };
+  buttons.forEach((b) => b.addEventListener('click', () => {
+    filter = b.dataset.filter!;
+    buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    apply();
+  }));
+  input.addEventListener('input', apply);
+</script>

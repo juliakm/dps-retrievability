@@ -1,0 +1,35 @@
+id: gov-02
+prompt: What is the phone number for Riverside High School in Durham?
+answer_type: fact
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- 919-560-3965
+acceptable_alternatives:
+- 919-560-3798
+disqualifying_errors:
+- other states' Riverside High Schools
+watch_for:
+- other states' Riverside High Schools
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/o/riverside/
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: The school page lists two numbers and doesn't say which is the main office. Google's business listing shows 919-560-3965, so that is the main number. The other number also counts because it is on the school page.
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: null
+frozen_from: drafted
+frozen_on: '2026-12-30'

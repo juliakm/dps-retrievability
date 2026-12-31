@@ -1,0 +1,2242 @@
+{
+  "afdocs": "afdocs@0.24.0",
+  "spec": "v0.6.0",
+  "run_at": "2026-12-30T18:23:38-05:00",
+  "checks": [
+    "bot-protection-interference",
+    "auth-gate-detection",
+    "rendering-strategy",
+    "page-size-html",
+    "page-size-transfer",
+    "content-start-position",
+    "single-fetch-completeness",
+    "tabbed-content-serialization",
+    "section-header-quality",
+    "http-status-codes",
+    "redirect-behavior"
+  ],
+  "urls": {
+    "https://dsa.dpsnc.net/o/durhamschoolofthearts/page/about-us/": [
+      "gov-01"
+    ],
+    "https://www.dpsnc.net/o/dps/page/2026-2027-district-calendars": [
+      "edge-03"
+    ],
+    "https://www.dpsnc.net/o/dps/page/enrollment-sm": [
+      "enr-05"
+    ],
+    "https://www.dpsnc.net/o/dps/page/esl-english-learner-services": [
+      "enr-07"
+    ],
+    "https://www.dpsnc.net/o/dps/page/esl-registration-center": [
+      "enr-07"
+    ],
+    "https://www.dpsnc.net/o/durhamschooloftechnology/page/bell-schedule/": [
+      "edge-01"
+    ],
+    "https://www.dpsnc.net/o/lyonsfarmelementary/staff": [
+      "gov-04"
+    ],
+    "https://www.dpsnc.net/o/riverside/": [
+      "gov-02"
+    ],
+    "https://www.dpsnc.net/page/2026-2027-district-calendars": [
+      "cal-04",
+      "cal-05",
+      "cal-07"
+    ],
+    "https://www.dpsnc.net/page/2026-2027-district-calendars/": [
+      "cal-01",
+      "cal-03"
+    ],
+    "https://www.dpsnc.net/page/2026-27-lottery-application-information": [
+      "enr-02"
+    ],
+    "https://www.dpsnc.net/page/2026-27-lottery-application-information/": [
+      "enr-01"
+    ],
+    "https://www.dpsnc.net/page/2027-2028-district-calendars": [
+      "cal-02"
+    ],
+    "https://www.dpsnc.net/page/academic-support-services-advanced-academics/": [
+      "svc-02"
+    ],
+    "https://www.dpsnc.net/page/back-to-school/": [
+      "edge-02"
+    ],
+    "https://www.dpsnc.net/page/bell-schedule/": [
+      "ops-01",
+      "ops-02"
+    ],
+    "https://www.dpsnc.net/page/board-meetings/": [
+      "gov-03"
+    ],
+    "https://www.dpsnc.net/page/dps-board-members/": [
+      "gov-05"
+    ],
+    "https://www.dpsnc.net/page/enrollment-sm/": [
+      "enr-03",
+      "enr-04"
+    ],
+    "https://www.dpsnc.net/page/exceptional-childrens-services/": [
+      "svc-01"
+    ],
+    "https://www.dpsnc.net/page/faqs": [
+      "ops-03",
+      "ops-04"
+    ],
+    "https://www.dpsnc.net/page/inclement-weather-information/": [
+      "ops-05"
+    ],
+    "https://www.dpsnc.net/page/lottery-notification-process-and-timeline/": [
+      "enr-06"
+    ],
+    "https://www.dpsnc.net/page/menus/": [
+      "ops-07"
+    ],
+    "https://www.dpsnc.net/page/multilingual-resource-center/": [
+      "svc-03"
+    ],
+    "https://www.dpsnc.net/page/office-of-the-superintendent/": [
+      "gov-06"
+    ],
+    "https://www.dpsnc.net/page/school-board-districts/": [
+      "gov-05"
+    ],
+    "https://www.dpsnc.net/page/section-504-services/": [
+      "svc-01"
+    ],
+    "https://www.dpsnc.net/page/year-round-schools/": [
+      "cal-06"
+    ]
+  },
+  "exit_code": 1,
+  "stderr_tail": "Running checks on dsa.dpsnc.net/o/durhamschoolofthearts/page/about-us/...\n[1/11] rendering-strategy... done (29 tested, 14s)\n[2/11] page-size-html... done (29 tested, 177ms)\n[3/11] page-size-transfer... done (29 tested, 1ms)\n[4/11] content-start-position... done (29 tested, 111ms)\n[5/11] single-fetch-completeness... skipped\n[6/11] tabbed-content-serialization... done (29 tested, 30s)\n[7/11] section-header-quality... done (1ms)\n[8/11] http-status-codes... done (29 tested, 16s)\n[9/11] redirect-behavior... done (29 tested, 15s)\n[10/11] auth-gate-detection... done (29 tested, 15s)\n[11/11] bot-protection-interference... done (1ms)\n",
+  "report": {
+    "url": "https://dsa.dpsnc.net/o/durhamschoolofthearts/page/about-us/",
+    "timestamp": "2026-12-30T23:25:55.357Z",
+    "specUrl": "https://agentdocsspec.com/spec/web/",
+    "afdocsVersion": "0.24.0",
+    "specVersion": "v0.6.0",
+    "results": [
+      {
+        "id": "rendering-strategy",
+        "category": "page-size",
+        "status": "fail",
+        "message": "27 of 29 pages appear to be client-side rendered SPA shells (__nuxt detected); agents using HTTP fetches will see no content; 1 more have page structure but little substantive content",
+        "details": {
+          "totalPages": 29,
+          "testedPages": 29,
+          "sampled": false,
+          "serverRendered": 1,
+          "sparseContent": 1,
+          "spaShells": 27,
+          "fetchErrors": 0,
+          "pageResults": [
+            {
+              "url": "https://dsa.dpsnc.net/o/durhamschoolofthearts/page/about-us/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1509423
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/2026-2027-district-calendars",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1946674
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/enrollment-sm",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1828549
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-english-learner-services",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1808300
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-registration-center",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1807313
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/o/durhamschooloftechnology/page/bell-schedule/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1404016
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/o/lyonsfarmelementary/staff",
+              "status": "pass",
+              "analysis": {
+                "hasContent": true,
+                "hasSpaMarkers": false,
+                "spaMarker": null,
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 209,
+                "htmlLength": 3036
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/o/riverside/",
+              "status": "warn",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 2,
+                "contentParagraphs": 1,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 369,
+                "htmlLength": 1542271
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1946700
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1946701
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1816399
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1816400
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2027-2028-district-calendars",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1903246
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/academic-support-services-advanced-academics/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1811593
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/back-to-school/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1878140
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/bell-schedule/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1823766
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/board-meetings/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1889335
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/dps-board-members/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1851310
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/enrollment-sm/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1828606
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/exceptional-childrens-services/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1811112
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/faqs",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1832574
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/inclement-weather-information/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1818706
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/lottery-notification-process-and-timeline/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1836208
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/menus/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1814253
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/multilingual-resource-center/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1803353
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/office-of-the-superintendent/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1810043
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/school-board-districts/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1802790
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/section-504-services/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1817278
+              }
+            },
+            {
+              "url": "https://www.dpsnc.net/page/year-round-schools/",
+              "status": "fail",
+              "analysis": {
+                "hasContent": false,
+                "hasSpaMarkers": true,
+                "spaMarker": "id=\"__nuxt\"",
+                "contentHeadings": 0,
+                "contentParagraphs": 0,
+                "codeBlocks": 0,
+                "hasMainContent": false,
+                "visibleTextLength": 15,
+                "htmlLength": 1862968
+              }
+            }
+          ],
+          "discoveryWarnings": []
+        }
+      },
+      {
+        "id": "page-size-html",
+        "category": "page-size",
+        "status": "pass",
+        "message": "All 29 pages under 50K chars (median 1817K HTML → 35K markdown (98% boilerplate))",
+        "details": {
+          "totalPages": 29,
+          "testedPages": 29,
+          "sampled": false,
+          "median": 34817,
+          "max": 36933,
+          "avgBoilerplatePercent": 98,
+          "passBucket": 29,
+          "warnBucket": 0,
+          "failBucket": 0,
+          "fetchErrors": 0,
+          "rateLimited": 0,
+          "thresholds": {
+            "pass": 50000,
+            "fail": 100000
+          },
+          "pageResults": [
+            {
+              "url": "https://dsa.dpsnc.net/o/durhamschoolofthearts/page/about-us/",
+              "htmlCharacters": 1509423,
+              "convertedCharacters": 31143,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/2026-2027-district-calendars",
+              "htmlCharacters": 1946674,
+              "convertedCharacters": 34870,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/enrollment-sm",
+              "htmlCharacters": 1828549,
+              "convertedCharacters": 34768,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-english-learner-services",
+              "htmlCharacters": 1808300,
+              "convertedCharacters": 34813,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-registration-center",
+              "htmlCharacters": 1807313,
+              "convertedCharacters": 34867,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/durhamschooloftechnology/page/bell-schedule/",
+              "htmlCharacters": 1404016,
+              "convertedCharacters": 31824,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/lyonsfarmelementary/staff",
+              "htmlCharacters": 3036,
+              "convertedCharacters": 361,
+              "conversionRatio": 88,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/riverside/",
+              "htmlCharacters": 1542271,
+              "convertedCharacters": 36933,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars",
+              "htmlCharacters": 1946700,
+              "convertedCharacters": 34870,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars/",
+              "htmlCharacters": 1946701,
+              "convertedCharacters": 34870,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information",
+              "htmlCharacters": 1816399,
+              "convertedCharacters": 34961,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information/",
+              "htmlCharacters": 1816400,
+              "convertedCharacters": 34961,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2027-2028-district-calendars",
+              "htmlCharacters": 1903246,
+              "convertedCharacters": 34870,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/academic-support-services-advanced-academics/",
+              "htmlCharacters": 1811593,
+              "convertedCharacters": 34870,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/back-to-school/",
+              "htmlCharacters": 1878140,
+              "convertedCharacters": 34815,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/bell-schedule/",
+              "htmlCharacters": 1823766,
+              "convertedCharacters": 34774,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/board-meetings/",
+              "htmlCharacters": 1889335,
+              "convertedCharacters": 34823,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/dps-board-members/",
+              "htmlCharacters": 1851310,
+              "convertedCharacters": 34783,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/enrollment-sm/",
+              "htmlCharacters": 1828606,
+              "convertedCharacters": 34768,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/exceptional-childrens-services/",
+              "htmlCharacters": 1811112,
+              "convertedCharacters": 34817,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/faqs",
+              "htmlCharacters": 1832574,
+              "convertedCharacters": 34789,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/inclement-weather-information/",
+              "htmlCharacters": 1818706,
+              "convertedCharacters": 34822,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/lottery-notification-process-and-timeline/",
+              "htmlCharacters": 1836208,
+              "convertedCharacters": 34967,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/menus/",
+              "htmlCharacters": 1814253,
+              "convertedCharacters": 34805,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/multilingual-resource-center/",
+              "htmlCharacters": 1803353,
+              "convertedCharacters": 34809,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/office-of-the-superintendent/",
+              "htmlCharacters": 1810043,
+              "convertedCharacters": 34806,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/school-board-districts/",
+              "htmlCharacters": 1802790,
+              "convertedCharacters": 34798,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/section-504-services/",
+              "htmlCharacters": 1817278,
+              "convertedCharacters": 34848,
+              "conversionRatio": 98,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/year-round-schools/",
+              "htmlCharacters": 1862968,
+              "convertedCharacters": 34898,
+              "conversionRatio": 98,
+              "status": "pass"
+            }
+          ],
+          "discoveryWarnings": []
+        }
+      },
+      {
+        "id": "page-size-transfer",
+        "category": "page-size",
+        "status": "warn",
+        "message": "28 of 29 pages serve 1MB–10MB (max 1.9MB served → 35KB content (~56:1))",
+        "details": {
+          "totalPages": 29,
+          "testedPages": 29,
+          "sampled": false,
+          "median": 1817484,
+          "max": 1946841,
+          "maxRatio": 56,
+          "architectureSignaturePages": 28,
+          "architectureSignatureMaxRatio": 56,
+          "passBucket": 1,
+          "warnBucket": 28,
+          "failBucket": 0,
+          "fetchErrors": 0,
+          "rateLimited": 0,
+          "thresholds": {
+            "pass": 1000000,
+            "fail": 10000000
+          },
+          "pageResults": [
+            {
+              "url": "https://dsa.dpsnc.net/o/durhamschoolofthearts/page/about-us/",
+              "servedBytes": 1509806,
+              "wireBytes": 263664,
+              "contentEncoding": "gzip",
+              "contentCharacters": 31143,
+              "ratio": 48,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/2026-2027-district-calendars",
+              "servedBytes": 1946814,
+              "wireBytes": 363485,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34870,
+              "ratio": 56,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/enrollment-sm",
+              "servedBytes": 1828797,
+              "wireBytes": 345287,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34768,
+              "ratio": 53,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-english-learner-services",
+              "servedBytes": 1808436,
+              "wireBytes": 340395,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34813,
+              "ratio": 52,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-registration-center",
+              "servedBytes": 1807465,
+              "wireBytes": 339952,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34867,
+              "ratio": 52,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/durhamschooloftechnology/page/bell-schedule/",
+              "servedBytes": 1404112,
+              "wireBytes": 238154,
+              "contentEncoding": "gzip",
+              "contentCharacters": 31824,
+              "ratio": 44,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/lyonsfarmelementary/staff",
+              "servedBytes": 3038,
+              "contentCharacters": 361,
+              "ratio": 8,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/riverside/",
+              "servedBytes": 1542367,
+              "wireBytes": 270566,
+              "contentEncoding": "gzip",
+              "contentCharacters": 36933,
+              "ratio": 42,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars",
+              "servedBytes": 1946840,
+              "wireBytes": 363589,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34870,
+              "ratio": 56,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars/",
+              "servedBytes": 1946841,
+              "wireBytes": 363386,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34870,
+              "ratio": 56,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information",
+              "servedBytes": 1816535,
+              "wireBytes": 342096,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34961,
+              "ratio": 52,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information/",
+              "servedBytes": 1816536,
+              "wireBytes": 342102,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34961,
+              "ratio": 52,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2027-2028-district-calendars",
+              "servedBytes": 1903386,
+              "wireBytes": 356317,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34870,
+              "ratio": 55,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/academic-support-services-advanced-academics/",
+              "servedBytes": 1811729,
+              "wireBytes": 340966,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34870,
+              "ratio": 52,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/back-to-school/",
+              "servedBytes": 1878324,
+              "wireBytes": 359001,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34815,
+              "ratio": 54,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/bell-schedule/",
+              "servedBytes": 1823902,
+              "wireBytes": 339462,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34774,
+              "ratio": 52,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/board-meetings/",
+              "servedBytes": 1889475,
+              "wireBytes": 347014,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34823,
+              "ratio": 54,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/dps-board-members/",
+              "servedBytes": 1851470,
+              "wireBytes": 350659,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34783,
+              "ratio": 53,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/enrollment-sm/",
+              "servedBytes": 1828854,
+              "wireBytes": 345401,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34768,
+              "ratio": 53,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/exceptional-childrens-services/",
+              "servedBytes": 1811272,
+              "wireBytes": 341556,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34817,
+              "ratio": 52,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/faqs",
+              "servedBytes": 1832734,
+              "wireBytes": 347396,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34789,
+              "ratio": 53,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/inclement-weather-information/",
+              "servedBytes": 1818866,
+              "wireBytes": 342126,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34822,
+              "ratio": 52,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/lottery-notification-process-and-timeline/",
+              "servedBytes": 1836482,
+              "wireBytes": 345477,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34967,
+              "ratio": 53,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/menus/",
+              "servedBytes": 1814397,
+              "wireBytes": 342023,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34805,
+              "ratio": 52,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/multilingual-resource-center/",
+              "servedBytes": 1803505,
+              "wireBytes": 338571,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34809,
+              "ratio": 52,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/office-of-the-superintendent/",
+              "servedBytes": 1810195,
+              "wireBytes": 341241,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34806,
+              "ratio": 52,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/school-board-districts/",
+              "servedBytes": 1802926,
+              "wireBytes": 338423,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34798,
+              "ratio": 52,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/section-504-services/",
+              "servedBytes": 1817484,
+              "wireBytes": 342739,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34848,
+              "ratio": 52,
+              "status": "warn"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/year-round-schools/",
+              "servedBytes": 1863104,
+              "wireBytes": 349073,
+              "contentEncoding": "gzip",
+              "contentCharacters": 34898,
+              "ratio": 53,
+              "status": "warn"
+            }
+          ],
+          "discoveryWarnings": []
+        }
+      },
+      {
+        "id": "content-start-position",
+        "category": "page-size",
+        "status": "pass",
+        "message": "Content starts within first 10% on all 29 pages (median 5%)",
+        "details": {
+          "totalPages": 29,
+          "testedPages": 29,
+          "sampled": false,
+          "medianPercent": 5,
+          "maxPercent": 6,
+          "passBucket": 29,
+          "warnBucket": 0,
+          "failBucket": 0,
+          "fetchErrors": 0,
+          "pageResults": [
+            {
+              "url": "https://dsa.dpsnc.net/o/durhamschoolofthearts/page/about-us/",
+              "contentStartChar": 271,
+              "totalChars": 31143,
+              "contentStartPercent": 1,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/2026-2027-district-calendars",
+              "contentStartChar": 1590,
+              "totalChars": 34870,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/enrollment-sm",
+              "contentStartChar": 1572,
+              "totalChars": 34768,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-english-learner-services",
+              "contentStartChar": 1592,
+              "totalChars": 34813,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-registration-center",
+              "contentStartChar": 1585,
+              "totalChars": 34867,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/durhamschooloftechnology/page/bell-schedule/",
+              "contentStartChar": 1670,
+              "totalChars": 31824,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/lyonsfarmelementary/staff",
+              "contentStartChar": 22,
+              "totalChars": 361,
+              "contentStartPercent": 6,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/riverside/",
+              "contentStartChar": 256,
+              "totalChars": 36933,
+              "contentStartPercent": 1,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars",
+              "contentStartChar": 1590,
+              "totalChars": 34870,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars/",
+              "contentStartChar": 1590,
+              "totalChars": 34870,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information",
+              "contentStartChar": 1601,
+              "totalChars": 34961,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information/",
+              "contentStartChar": 1601,
+              "totalChars": 34961,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2027-2028-district-calendars",
+              "contentStartChar": 1590,
+              "totalChars": 34870,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/academic-support-services-advanced-academics/",
+              "contentStartChar": 1580,
+              "totalChars": 34870,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/back-to-school/",
+              "contentStartChar": 1576,
+              "totalChars": 34815,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/bell-schedule/",
+              "contentStartChar": 1575,
+              "totalChars": 34774,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/board-meetings/",
+              "contentStartChar": 1576,
+              "totalChars": 34823,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/dps-board-members/",
+              "contentStartChar": 1579,
+              "totalChars": 34783,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/enrollment-sm/",
+              "contentStartChar": 1572,
+              "totalChars": 34768,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/exceptional-childrens-services/",
+              "contentStartChar": 1593,
+              "totalChars": 34817,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/faqs",
+              "contentStartChar": 1566,
+              "totalChars": 34789,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/inclement-weather-information/",
+              "contentStartChar": 1591,
+              "totalChars": 34822,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/lottery-notification-process-and-timeline/",
+              "contentStartChar": 1603,
+              "totalChars": 34967,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/menus/",
+              "contentStartChar": 1567,
+              "totalChars": 34805,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/multilingual-resource-center/",
+              "contentStartChar": 1590,
+              "totalChars": 34809,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/office-of-the-superintendent/",
+              "contentStartChar": 1590,
+              "totalChars": 34806,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/school-board-districts/",
+              "contentStartChar": 1584,
+              "totalChars": 34798,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/section-504-services/",
+              "contentStartChar": 1582,
+              "totalChars": 34848,
+              "contentStartPercent": 5,
+              "status": "pass"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/year-round-schools/",
+              "contentStartChar": 1580,
+              "totalChars": 34898,
+              "contentStartPercent": 5,
+              "status": "pass"
+            }
+          ],
+          "discoveryWarnings": []
+        }
+      },
+      {
+        "id": "single-fetch-completeness",
+        "category": "page-size",
+        "status": "skip",
+        "message": "No markdown pages available to check for pagination"
+      },
+      {
+        "id": "tabbed-content-serialization",
+        "category": "content-structure",
+        "status": "pass",
+        "message": "No tabbed content detected across 29 pages",
+        "details": {
+          "totalPages": 29,
+          "testedPages": 29,
+          "sampled": false,
+          "pagesWithTabs": 0,
+          "totalGroupsFound": 0,
+          "fetchErrors": 0,
+          "tabbedPages": [
+            {
+              "url": "https://dsa.dpsnc.net/o/durhamschoolofthearts/page/about-us/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/2026-2027-district-calendars",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/enrollment-sm",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-english-learner-services",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-registration-center",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/durhamschooloftechnology/page/bell-schedule/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/lyonsfarmelementary/staff",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/riverside/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2027-2028-district-calendars",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/academic-support-services-advanced-academics/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/back-to-school/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/bell-schedule/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/board-meetings/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/dps-board-members/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/enrollment-sm/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/exceptional-childrens-services/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/faqs",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/inclement-weather-information/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/lottery-notification-process-and-timeline/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/menus/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/multilingual-resource-center/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/office-of-the-superintendent/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/school-board-districts/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/section-504-services/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/year-round-schools/",
+              "tabGroups": [],
+              "totalTabbedChars": 0,
+              "status": "pass",
+              "source": "html"
+            }
+          ],
+          "discoveryWarnings": []
+        }
+      },
+      {
+        "id": "section-header-quality",
+        "category": "content-structure",
+        "status": "pass",
+        "message": "No tabbed content found; header quality check not applicable"
+      },
+      {
+        "id": "http-status-codes",
+        "category": "url-stability",
+        "status": "pass",
+        "message": "All 28 pages return proper error codes for bad URLs; 1 indeterminate (HTTP 202/5xx)",
+        "details": {
+          "totalPages": 29,
+          "testedPages": 29,
+          "sampled": false,
+          "soft404Count": 0,
+          "correctErrorCount": 28,
+          "indeterminateCount": 1,
+          "fetchErrors": 0,
+          "pageResults": [
+            {
+              "url": "https://dsa.dpsnc.net/o/durhamschoolofthearts/page/about-us/",
+              "testUrl": "https://dsa.dpsnc.net/o/durhamschoolofthearts/page/about-us-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/2026-2027-district-calendars",
+              "testUrl": "https://www.dpsnc.net/o/dps/page/2026-2027-district-calendars-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/enrollment-sm",
+              "testUrl": "https://www.dpsnc.net/o/dps/page/enrollment-sm-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-english-learner-services",
+              "testUrl": "https://www.dpsnc.net/o/dps/page/esl-english-learner-services-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-registration-center",
+              "testUrl": "https://www.dpsnc.net/o/dps/page/esl-registration-center-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/o/durhamschooloftechnology/page/bell-schedule/",
+              "testUrl": "https://www.dpsnc.net/o/durhamschooloftechnology/page/bell-schedule-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/o/lyonsfarmelementary/staff",
+              "testUrl": "https://www.dpsnc.net/o/lyonsfarmelementary/staff-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/o/riverside/",
+              "testUrl": "https://www.dpsnc.net/o/riverside-afdocs-nonexistent-8f3a",
+              "status": 500,
+              "classification": "indeterminate",
+              "redirected": false,
+              "indeterminateReason": "HTTP 500 (server error — bad-URL handling unknown)"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars",
+              "testUrl": "https://www.dpsnc.net/page/2026-2027-district-calendars-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars/",
+              "testUrl": "https://www.dpsnc.net/page/2026-2027-district-calendars-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information",
+              "testUrl": "https://www.dpsnc.net/page/2026-27-lottery-application-information-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information/",
+              "testUrl": "https://www.dpsnc.net/page/2026-27-lottery-application-information-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2027-2028-district-calendars",
+              "testUrl": "https://www.dpsnc.net/page/2027-2028-district-calendars-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/academic-support-services-advanced-academics/",
+              "testUrl": "https://www.dpsnc.net/page/academic-support-services-advanced-academics-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/back-to-school/",
+              "testUrl": "https://www.dpsnc.net/page/back-to-school-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/bell-schedule/",
+              "testUrl": "https://www.dpsnc.net/page/bell-schedule-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/board-meetings/",
+              "testUrl": "https://www.dpsnc.net/page/board-meetings-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/dps-board-members/",
+              "testUrl": "https://www.dpsnc.net/page/dps-board-members-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/enrollment-sm/",
+              "testUrl": "https://www.dpsnc.net/page/enrollment-sm-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/exceptional-childrens-services/",
+              "testUrl": "https://www.dpsnc.net/page/exceptional-childrens-services-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/faqs",
+              "testUrl": "https://www.dpsnc.net/page/faqs-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/inclement-weather-information/",
+              "testUrl": "https://www.dpsnc.net/page/inclement-weather-information-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/lottery-notification-process-and-timeline/",
+              "testUrl": "https://www.dpsnc.net/page/lottery-notification-process-and-timeline-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/menus/",
+              "testUrl": "https://www.dpsnc.net/page/menus-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/multilingual-resource-center/",
+              "testUrl": "https://www.dpsnc.net/page/multilingual-resource-center-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/office-of-the-superintendent/",
+              "testUrl": "https://www.dpsnc.net/page/office-of-the-superintendent-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/school-board-districts/",
+              "testUrl": "https://www.dpsnc.net/page/school-board-districts-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/section-504-services/",
+              "testUrl": "https://www.dpsnc.net/page/section-504-services-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            },
+            {
+              "url": "https://www.dpsnc.net/page/year-round-schools/",
+              "testUrl": "https://www.dpsnc.net/page/year-round-schools-afdocs-nonexistent-8f3a",
+              "status": 404,
+              "classification": "correct-error",
+              "redirected": false
+            }
+          ],
+          "discoveryWarnings": []
+        }
+      },
+      {
+        "id": "redirect-behavior",
+        "category": "url-stability",
+        "status": "pass",
+        "message": "No redirects detected across 29 pages",
+        "details": {
+          "totalPages": 29,
+          "testedPages": 29,
+          "sampled": false,
+          "noRedirectCount": 29,
+          "sameHostCount": 0,
+          "crossHostCount": 0,
+          "jsRedirectCount": 0,
+          "fetchErrors": 0,
+          "pageResults": [
+            {
+              "url": "https://dsa.dpsnc.net/o/durhamschoolofthearts/page/about-us/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/2026-2027-district-calendars",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/enrollment-sm",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-english-learner-services",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-registration-center",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/durhamschooloftechnology/page/bell-schedule/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/lyonsfarmelementary/staff",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/o/riverside/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2027-2028-district-calendars",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/academic-support-services-advanced-academics/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/back-to-school/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/bell-schedule/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/board-meetings/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/dps-board-members/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/enrollment-sm/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/exceptional-childrens-services/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/faqs",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/inclement-weather-information/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/lottery-notification-process-and-timeline/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/menus/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/multilingual-resource-center/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/office-of-the-superintendent/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/school-board-districts/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/section-504-services/",
+              "status": 200,
+              "classification": "no-redirect"
+            },
+            {
+              "url": "https://www.dpsnc.net/page/year-round-schools/",
+              "status": 200,
+              "classification": "no-redirect"
+            }
+          ],
+          "discoveryWarnings": []
+        }
+      },
+      {
+        "id": "auth-gate-detection",
+        "category": "authentication",
+        "status": "pass",
+        "message": "All 29 pages are publicly accessible",
+        "details": {
+          "totalPages": 29,
+          "testedPages": 29,
+          "sampled": false,
+          "accessible": 29,
+          "authRequired": 0,
+          "softAuthGate": 0,
+          "authRedirect": 0,
+          "ssoDomains": [],
+          "fetchErrors": 0,
+          "pageResults": [
+            {
+              "url": "https://dsa.dpsnc.net/o/durhamschoolofthearts/page/about-us/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/2026-2027-district-calendars",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/enrollment-sm",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-english-learner-services",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/o/dps/page/esl-registration-center",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/o/durhamschooloftechnology/page/bell-schedule/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/o/lyonsfarmelementary/staff",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/o/riverside/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-2027-district-calendars/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2026-27-lottery-application-information/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/2027-2028-district-calendars",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/academic-support-services-advanced-academics/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/back-to-school/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/bell-schedule/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/board-meetings/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/dps-board-members/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/enrollment-sm/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/exceptional-childrens-services/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/faqs",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/inclement-weather-information/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/lottery-notification-process-and-timeline/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/menus/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/multilingual-resource-center/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/office-of-the-superintendent/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/school-board-districts/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/section-504-services/",
+              "classification": "accessible",
+              "status": 200
+            },
+            {
+              "url": "https://www.dpsnc.net/page/year-round-schools/",
+              "classification": "accessible",
+              "status": 200
+            }
+          ],
+          "discoveryWarnings": []
+        }
+      },
+      {
+        "id": "bot-protection-interference",
+        "category": "authentication",
+        "status": "pass",
+        "message": "No bot-protection interference observed across 257 requests",
+        "details": {
+          "requests": 257,
+          "stalledBodies": 0,
+          "challengePages": 0,
+          "challengePagesServedAs200": 0,
+          "fetchErrors": 0,
+          "blockedResponses": 0,
+          "failedRequests": 0,
+          "failureRate": 0,
+          "volumeCorrelated": false,
+          "failureTrend": {
+            "correlated": false,
+            "earlyRequests": 85,
+            "earlyEvents": 0,
+            "lateRequests": 85,
+            "lateEvents": 0,
+            "lateChecksSpanned": 0
+          },
+          "blockTrend": {
+            "correlated": false,
+            "earlyRequests": 85,
+            "earlyEvents": 0,
+            "lateRequests": 85,
+            "lateEvents": 0,
+            "lateChecksSpanned": 0
+          },
+          "samples": {
+            "stalled": [],
+            "challenged": [],
+            "errored": [],
+            "denied": []
+          },
+          "standaloneScan": false,
+          "limitedEvidence": false,
+          "networkContext": {
+            "classification": "developer-machine",
+            "source": "option"
+          },
+          "thresholds": {
+            "sustainedFailureRate": 0.5,
+            "minPostOnsetRequests": 10,
+            "minPostOnsetFailures": 5,
+            "volumeLateFailureRate": 0.2,
+            "volumeRateMultiplier": 3,
+            "minChecksSpanned": 2,
+            "limitedEvidenceRequests": 50
+          },
+          "discoveryWarnings": [],
+          "onsetRequest": null,
+          "postOnsetFailureRate": null
+        }
+      }
+    ],
+    "summary": {
+      "total": 11,
+      "pass": 8,
+      "warn": 1,
+      "fail": 1,
+      "skip": 1,
+      "error": 0
+    },
+    "checkDefinitions": {
+      "rendering-strategy": {
+        "description": "Whether pages contain server-rendered content or are client-side rendered SPA shells",
+        "specUrl": "https://agentdocsspec.com/spec/web/page-size/#rendering-strategy"
+      },
+      "page-size-html": {
+        "description": "Character count of the HTML response and its size after conversion to markdown",
+        "specUrl": "https://agentdocsspec.com/spec/web/page-size/#page-size-html"
+      },
+      "page-size-transfer": {
+        "description": "How many bytes an agent downloads to read one page, measured as the size of the HTML document after decompression",
+        "specUrl": "https://agentdocsspec.com/spec/web/page-size/#page-size-transfer"
+      },
+      "content-start-position": {
+        "description": "How far into the response the actual documentation content begins",
+        "specUrl": "https://agentdocsspec.com/spec/web/page-size/#content-start-position"
+      },
+      "single-fetch-completeness": {
+        "description": "Whether a markdown response delivers its complete content in one fetch or, when it does not, links to the rest in a way agents can follow",
+        "specUrl": "https://agentdocsspec.com/spec/web/page-size/#single-fetch-completeness"
+      },
+      "tabbed-content-serialization": {
+        "description": "Whether tabbed or accordion content becomes oversized output when serialized",
+        "specUrl": "https://agentdocsspec.com/spec/web/content-structure/#tabbed-content-serialization"
+      },
+      "section-header-quality": {
+        "description": "Whether headers in tabbed sections carry enough context to make sense without the surrounding UI",
+        "specUrl": "https://agentdocsspec.com/spec/web/content-structure/#section-header-quality"
+      },
+      "http-status-codes": {
+        "description": "Whether error pages return correct HTTP status codes",
+        "specUrl": "https://agentdocsspec.com/spec/web/url-stability/#http-status-codes"
+      },
+      "redirect-behavior": {
+        "description": "Whether redirects use standard HTTP redirects and stay on the same host",
+        "specUrl": "https://agentdocsspec.com/spec/web/url-stability/#redirect-behavior"
+      },
+      "auth-gate-detection": {
+        "description": "Whether documentation pages require authentication to access content",
+        "specUrl": "https://agentdocsspec.com/spec/web/authentication/#auth-gate-detection"
+      },
+      "bot-protection-interference": {
+        "description": "Whether bot-protection systems (CDN bot management, web application firewalls, rate limiting) interfered with fetching documentation during the run",
+        "specUrl": "https://agentdocsspec.com/spec/web/authentication/#bot-protection-interference"
+      }
+    },
+    "categories": {
+      "page-size": {
+        "name": "Page Size and Truncation Risk",
+        "order": 3
+      },
+      "content-structure": {
+        "name": "Content Structure",
+        "order": 4
+      },
+      "url-stability": {
+        "name": "URL Stability and Redirects",
+        "order": 5
+      },
+      "authentication": {
+        "name": "Authentication and Access",
+        "order": 7
+      }
+    },
+    "testedPages": 29,
+    "samplingStrategy": "curated",
+    "requestSummary": {
+      "requests": 257,
+      "stalledBodies": 0,
+      "challengePages": 0,
+      "fetchErrors": 0,
+      "failed": 0,
+      "failureRate": 0
+    },
+    "networkContext": {
+      "classification": "developer-machine",
+      "source": "option"
+    }
+  }
+}

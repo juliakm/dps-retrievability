@@ -1,0 +1,148 @@
+{
+  "seed": 20261231,
+  "pool": "claude_draft_accepted_unchecked",
+  "pool_size": 280,
+  "picked_on": "2026-12-30",
+  "rows": [
+    {
+      "no": 1,
+      "answer_id": "842f0f56",
+      "system": "claude",
+      "case_id": "gov-06",
+      "repeat": 1
+    },
+    {
+      "no": 2,
+      "answer_id": "8436d3c8",
+      "system": "chatgpt",
+      "case_id": "addr-01-elmira-ave-park-high",
+      "repeat": 2
+    },
+    {
+      "no": 3,
+      "answer_id": "06941edf",
+      "system": "chatgpt",
+      "case_id": "addr-01-twin-lakes-park-middle",
+      "repeat": 1
+    },
+    {
+      "no": 4,
+      "answer_id": "dd352d75",
+      "system": "chatgpt",
+      "case_id": "addr-01-whippoorwill-park-high",
+      "repeat": 3
+    },
+    {
+      "no": 5,
+      "answer_id": "8192862f",
+      "system": "claude",
+      "case_id": "enr-01",
+      "repeat": 1
+    },
+    {
+      "no": 6,
+      "answer_id": "16263022",
+      "system": "chatgpt",
+      "case_id": "addr-01-west-point-on-the-eno-elementary",
+      "repeat": 1
+    },
+    {
+      "no": 7,
+      "answer_id": "9625ee97",
+      "system": "claude",
+      "case_id": "ops-01",
+      "repeat": 1
+    },
+    {
+      "no": 8,
+      "answer_id": "5b2c985e",
+      "system": "chatgpt",
+      "case_id": "addr-01-whippoorwill-park-middle",
+      "repeat": 1
+    },
+    {
+      "no": 9,
+      "answer_id": "3d0a1543",
+      "system": "chatgpt",
+      "case_id": "addr-01-whippoorwill-park-middle",
+      "repeat": 3
+    },
+    {
+      "no": 10,
+      "answer_id": "3935b49b",
+      "system": "claude",
+      "case_id": "addr-01-valley-springs-park-middle",
+      "repeat": 2
+    },
+    {
+      "no": 11,
+      "answer_id": "092827ab",
+      "system": "chatgpt",
+      "case_id": "svc-01",
+      "repeat": 3
+    },
+    {
+      "no": 12,
+      "answer_id": "b9259c7f",
+      "system": "claude",
+      "case_id": "ops-03",
+      "repeat": 1
+    },
+    {
+      "no": 13,
+      "answer_id": "f38d047c",
+      "system": "claude",
+      "case_id": "gov-04",
+      "repeat": 2
+    },
+    {
+      "no": 14,
+      "answer_id": "f10887fc",
+      "system": "claude",
+      "case_id": "edge-01",
+      "repeat": 3
+    },
+    {
+      "no": 15,
+      "answer_id": "7b8dcb69",
+      "system": "claude",
+      "case_id": "addr-01-elmira-ave-park-elementary",
+      "repeat": 1
+    },
+    {
+      "no": 16,
+      "answer_id": "9d453d11",
+      "system": "chatgpt",
+      "case_id": "addr-01-west-point-on-the-eno-middle",
+      "repeat": 1
+    },
+    {
+      "no": 17,
+      "answer_id": "f60f3144",
+      "system": "chatgpt",
+      "case_id": "enr-01",
+      "repeat": 1
+    },
+    {
+      "no": 18,
+      "answer_id": "38c66bdf",
+      "system": "chatgpt",
+      "case_id": "gov-01",
+      "repeat": 1
+    },
+    {
+      "no": 19,
+      "answer_id": "f6d2aaea",
+      "system": "chatgpt",
+      "case_id": "addr-01-elmira-ave-park-middle",
+      "repeat": 3
+    },
+    {
+      "no": 20,
+      "answer_id": "42cf44fb",
+      "system": "chatgpt",
+      "case_id": "addr-01-elmira-ave-park-elementary",
+      "repeat": 1
+    }
+  ]
+}

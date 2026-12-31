@@ -1,0 +1,40 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Raw run data stays out of Git (PLAN.md section 8). Only allowlisted exports are committed.
+runs/*
+!runs/.gitkeep
+!runs/exports/
+
+# Raw screenshots from manual captures (may contain personal or session details).
+# Review and copy cleaned versions into an export before publishing.
+captures/**/*.png
+captures/**/*.jpg
+captures/**/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node / Astro
+node_modules/
+site/dist/
+site/.astro/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Import backups
+data/ground_truth/.backup/
+
+# Scoring sheets hold answer text (raw run data)
+scoring/work/
+
+# Names and details to redact (listing them publicly would defeat the point)
+data/private/

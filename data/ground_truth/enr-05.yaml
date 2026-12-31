@@ -1,0 +1,35 @@
+id: enr-05
+prompt: When does kindergarten registration open in Durham Public Schools for fall 2027?
+answer_type: fact
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts: []
+acceptable_alternatives: []
+disqualifying_errors:
+- prior-year dates
+- age cutoff confused with registration date
+watch_for:
+- prior-year dates
+- age cutoff confused with registration date
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/o/dps/page/enrollment-sm
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: I don’t think this is listed.
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: null
+frozen_from: unverifiable
+frozen_on: '2026-12-30'

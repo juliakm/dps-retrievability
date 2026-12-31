@@ -1,0 +1,113 @@
+{
+  "case_id": "gov-01",
+  "system": "Google Search",
+  "query": "Who is the principal of Durham School of the Arts?",
+  "captured_at": "2026-12-30T14:35:18-05:00",
+  "window_title": "Who is the principal of Durham …ol of the Arts? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "gov-01.png",
+  "page_text": "raw/gov-01.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "The principal of Durham School of the Arts is [Highlight start] Donald \"Don\" Jones [Highlight end] . Email: [email address removed] Phone: (919) 560-3926 Address: 400 N. Duke Street, Durham, NC 27701 Background: Approved by the Durham Public Schools Board of Education in May 2025 (effective July 1, 2025), Jones previously worked at DSA as a principal intern and assistant principal (2017–2021) and served as principal of Lakewood Montessori School starting in 2021. For school facts and contact details, see the Durham School of the Arts About Us page , or read the Durham Public Schools principal announcement .",
+      "source_links": [
+        "Durham Public Schools",
+        "Durham School of the Arts About Us page",
+        "Durham Public Schools principal announcement",
+        "About Us | Durham School of the Arts",
+        "The Durham Public Schools Board of Education Has ..."
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham School of the Arts About Us page",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Durham Public Schools principal announcement",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "About Us | Durham School of the Arts",
+          "site": "Durham Public Schools",
+          "domain": "dsa.dpsnc.net",
+          "breadcrumb": "https://dsa.dpsnc.net › durhamschoolofthearts › page › a...",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "The Durham Public Schools Board of Education Has ...",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › article",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "About Us | Durham School of the Arts",
+        "site": "Durham Public Schools",
+        "display_url": "https://dsa.dpsnc.net › durhamschoolofthearts › page › a...",
+        "snippet": "Terence Hamer serves as an Assistant Principal at Durham School of the Arts (DSA). With more than 20 years of experience supporting students, families, and ... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "The Durham Public Schools Board of Education Has ...",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › article",
+        "snippet": "May 9, 2025 — Principal, Durham School of the Arts. Veteran educator Don Jones will return to the Durham School of the Arts as its principal, effective July 1 ... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "Donald Jones - Durham School of the Arts",
+        "site": "Starbridge",
+        "display_url": "https://starbridge.ai › Buyers › Durham School of the Arts",
+        "snippet": "Donald Jones . Principal at Durham School of the Arts. Get contact details. Work Email: d****... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "About Us | Durham School of the Arts",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › durhamschoolofthearts › page",
+        "snippet": "Find Us. Durham School of the Arts 400 N. Duke StreetDurham, NC 27701919-560-3926 919-560-2217. Stay Connected. Dow... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Durham School of the Arts",
+        "site": "Wikipedia",
+        "display_url": "https://en.wikipedia.org › wiki › Durham_School_of_th...",
+        "snippet": "Past principals · Ed Forsyth (1995–2003) · Chris Bennett (2003–2005) · Lee Vrana... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Board of Education Appoints New Leaders for This School ...",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › article",
+        "snippet": "Jul 22, 2026 — Emmet Alexander has been appointed Director for High School Curriculum and Instruction, effectiv... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "Principal at Durham School of the Arts responds to walkout ...",
+        "site": "CBS 17",
+        "display_url": "https://www.cbs17.com › news › durham-county-news",
+        "snippet": "Mar 20, 2025 — Durham School of Arts Principal Jackie Tobias is taking a leave of absence after responding to. Those who attended the rally s... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

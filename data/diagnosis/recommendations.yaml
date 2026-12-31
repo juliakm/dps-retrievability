@@ -1,0 +1,110 @@
+# Ranked fixes for DPS (PLAN.md section 6). Only DPS-owned, confirmed records with medium or
+# high confidence (data/diagnosis/records.yaml). Ranked by impact on families, number of
+# questions affected, strength of evidence, then effort. Drafted by Claude Opus 5.5 for owner
+# review, 2026-12-30.
+
+- rank: 1
+  record: D02
+  fix: Make DPS site search include school websites by default.
+  why: >-
+    Families look up their own school's principal, phone number and teachers. With the default
+    filter, none of those pages came back in 50 results.
+  questions: 3
+  evidence: high
+  effort: low (a search setting)
+  owner: DPS web team (site search settings)
+  retest: Rerun gov-01, gov-02 and gov-04 in DPS site search with default settings.
+
+- rank: 2
+  record: D03
+  fix: In DPS site search, list how-to pages before news, events and social posts, or give those their own tab.
+  why: >-
+    Only 2 to 5 of the top 10 results were pages. The answer page was in the top 3 for 13 of 32
+    questions.
+  questions: 32
+  evidence: high
+  effort: medium (search configuration, may need the platform vendor)
+  owner: DPS web team, with the website platform vendor
+  retest: Rerun the 32 DPS site searches that have a DPS answer page; count answer pages in the top 3.
+
+- rank: 3
+  record: D10
+  fix: >-
+    Publish one plain "Find your assigned school" page: assignments come only from the locator,
+    real estate listings may be out of date since the 2025-26 boundary change, with links to the
+    locator and the Office of Student Assignment.
+  why: >-
+    School assignment decides where a child goes. AI answers that named a school were wrong 15
+    of 61 times (ChatGPT) and 9 of 25 (Claude), mostly from out-of-date real estate listings.
+  questions: 24
+  evidence: high (that AI tools guess from listings); medium (that a page will change answers)
+  effort: low
+  owner: DPS Office of Student Assignment with the web team; the locator is the City of Durham's
+  retest: Rerun the address questions; recount named-school accuracy and locator referrals.
+
+- rank: 4
+  record: D01
+  fix: >-
+    Pin this school year's calendar as the top result for calendar searches, and label next
+    year's page "Next school year (2027-28)" in its title and first line.
+  why: >-
+    For spring break, teacher workdays and MLK Day, DPS site search put next year's calendar
+    first. For the last day of school, the current calendar was 46th.
+  questions: 4
+  evidence: high
+  effort: low
+  owner: DPS web team
+  retest: Rerun cal-03, cal-04, cal-05 and cal-07 in DPS site search.
+
+- rank: 5
+  record: D04
+  fix: >-
+    Put parents' words in page titles or first sentences: "Interpreters and translation",
+    "Gifted (AIG) testing", "Magnet lottery results", "Register a child who is learning English",
+    and add them as search synonyms.
+  why: >-
+    DPS site search missed the interpreter, gifted-testing and lottery-results pages entirely,
+    and ranked the ESL Registration Center 20th. Google found most of them.
+  questions: 4
+  evidence: medium
+  effort: low (editing titles and intros)
+  owner: Page owners (Multilingual Resource Center, Advanced Academics, Student Assignment, ESL)
+  retest: Rerun svc-02, svc-03, enr-06 and enr-07 in DPS site search and Google.
+
+- rank: 6
+  record: D17
+  fix: >-
+    At the top of past calendar pages, say "This calendar is for a past school year" and link to
+    the current one (or redirect old pages to the District Calendars hub).
+  why: >-
+    The 2025-26 page outranked the 2026-27 page on Google for "when does school start", and a
+    ChatGPT answer used it and gave last year's spring break.
+  questions: 2
+  evidence: medium
+  effort: low
+  owner: DPS web team
+  retest: Rerun edge-03 and cal-01 on Google and ChatGPT.
+
+- rank: 7
+  record: D05
+  fix: >-
+    Move this year's menus into a "2026-2027 Menus" folder and link the current month at the
+    top of the Menus page.
+  why: This year's menus sit in a folder named 2025-2026, and Claude called them last year's.
+  questions: 1
+  evidence: high
+  effort: low
+  owner: School Nutrition Services
+  retest: Rerun ops-07 on all systems.
+
+- rank: 8
+  record: D08
+  fix: >-
+    Next to the disguised email on the Multilingual Resource Center page, give a plain phone
+    number (and consider a mailto link or a contact form).
+  why: Claude treated the "[at]"/"[dot]" address as masked and gave families no working contact.
+  questions: 1
+  evidence: medium
+  effort: low
+  owner: Multilingual Resource Center
+  retest: Rerun svc-03 on Claude and ChatGPT.

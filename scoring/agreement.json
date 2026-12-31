@@ -1,0 +1,317 @@
+{
+  "n": 40,
+  "fields": {
+    "Correctness": {
+      "agree": 31,
+      "kappa": 0.45
+    },
+    "Response type": {
+      "agree": 35,
+      "kappa": 0.44
+    },
+    "Freshness": {
+      "agree": 19,
+      "kappa": 0.11
+    },
+    "Disqualifying error present?": {
+      "agree": 34,
+      "kappa": 0.22
+    }
+  },
+  "disagreements": [
+    {
+      "no": 2,
+      "system": "chatgpt",
+      "case_id": "enr-07",
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 3,
+      "system": "google",
+      "case_id": "enr-07",
+      "Correctness": {
+        "human": "partly correct",
+        "claude": "correct"
+      },
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 4,
+      "system": "claude",
+      "case_id": "edge-03",
+      "Disqualifying error present?": {
+        "human": "yes",
+        "claude": "no"
+      }
+    },
+    {
+      "no": 5,
+      "system": "claude",
+      "case_id": "addr-01-twin-lakes-park-middle",
+      "Correctness": {
+        "human": "correct",
+        "claude": "no answer"
+      },
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 8,
+      "system": "chatgpt",
+      "case_id": "cal-01",
+      "Correctness": {
+        "human": "partly correct",
+        "claude": "wrong"
+      }
+    },
+    {
+      "no": 9,
+      "system": "chatgpt",
+      "case_id": "addr-01-durham-central-park-elementary",
+      "Correctness": {
+        "human": "correct",
+        "claude": "no answer"
+      },
+      "Response type": {
+        "human": "answered",
+        "claude": "good referral"
+      },
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 11,
+      "system": "claude",
+      "case_id": "addr-01-whippoorwill-park-elementary",
+      "Disqualifying error present?": {
+        "human": "yes",
+        "claude": "no"
+      }
+    },
+    {
+      "no": 12,
+      "system": "claude",
+      "case_id": "enr-07",
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 13,
+      "system": "claude",
+      "case_id": "cal-06",
+      "Correctness": {
+        "human": "partly correct",
+        "claude": "correct"
+      },
+      "Freshness": {
+        "human": "stale",
+        "claude": "current"
+      }
+    },
+    {
+      "no": 14,
+      "system": "claude",
+      "case_id": "ops-04",
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      },
+      "Disqualifying error present?": {
+        "human": "yes",
+        "claude": "no"
+      }
+    },
+    {
+      "no": 15,
+      "system": "claude",
+      "case_id": "ops-05",
+      "Correctness": {
+        "human": "correct",
+        "claude": "partly correct"
+      },
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 16,
+      "system": "chatgpt",
+      "case_id": "cal-02",
+      "Disqualifying error present?": {
+        "human": "yes",
+        "claude": "no"
+      }
+    },
+    {
+      "no": 17,
+      "system": "claude",
+      "case_id": "cal-05",
+      "Freshness": {
+        "human": "stale",
+        "claude": "current"
+      },
+      "Disqualifying error present?": {
+        "human": "yes",
+        "claude": "no"
+      }
+    },
+    {
+      "no": 18,
+      "system": "chatgpt",
+      "case_id": "gov-04",
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 19,
+      "system": "chatgpt",
+      "case_id": "svc-01",
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 22,
+      "system": "claude",
+      "case_id": "svc-01",
+      "Correctness": {
+        "human": "partly correct",
+        "claude": "correct"
+      },
+      "Response type": {
+        "human": "good referral",
+        "claude": "answered"
+      },
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      },
+      "Disqualifying error present?": {
+        "human": "yes",
+        "claude": "no"
+      }
+    },
+    {
+      "no": 23,
+      "system": "claude",
+      "case_id": "addr-01-whippoorwill-park-middle",
+      "Response type": {
+        "human": "refusal",
+        "claude": "good referral"
+      }
+    },
+    {
+      "no": 24,
+      "system": "claude",
+      "case_id": "enr-04",
+      "Freshness": {
+        "human": "stale",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 28,
+      "system": "google",
+      "case_id": "svc-03",
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 33,
+      "system": "chatgpt",
+      "case_id": "gov-05",
+      "Response type": {
+        "human": "good referral",
+        "claude": "answered"
+      },
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 34,
+      "system": "chatgpt",
+      "case_id": "enr-04",
+      "Response type": {
+        "human": "good referral",
+        "claude": "answered"
+      },
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 35,
+      "system": "chatgpt",
+      "case_id": "ops-05",
+      "Correctness": {
+        "human": "correct",
+        "claude": "partly correct"
+      },
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 36,
+      "system": "chatgpt",
+      "case_id": "enr-03",
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 38,
+      "system": "chatgpt",
+      "case_id": "addr-01-elmira-ave-park-high",
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 39,
+      "system": "chatgpt",
+      "case_id": "addr-01-leigh-farm-park-high",
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    },
+    {
+      "no": 40,
+      "system": "google",
+      "case_id": "addr-01-durham-central-park-elementary",
+      "Correctness": {
+        "human": "correct",
+        "claude": "no answer"
+      },
+      "Freshness": {
+        "human": "current",
+        "claude": "n/a"
+      }
+    }
+  ]
+}

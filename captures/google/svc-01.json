@@ -1,0 +1,159 @@
+{
+  "case_id": "svc-01",
+  "system": "Google Search",
+  "query": "How do I request an evaluation of my child for special education or a 504 plan in Durham Public Schools?",
+  "captured_at": "2026-12-30T14:31:42-05:00",
+  "window_title": "How do I request an evaluation …ublic Schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "svc-01.png",
+  "page_text": "raw/svc-01.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "To request a special education (IEP) or Section 504 evaluation in Durham Public Schools (DPS), [Highlight start] submit a formal, dated written request directly to your child’s school principal [Highlight end] . Putting your request in writing creates an official paper trail and triggers mandatory legal timelines. Which evaluation should you request? If you aren't sure which path fits best, you can request a comprehensive evaluation to determine eligibility for both: Special Education (IEP). Best if your child needs specialized instruction, modified curriculum, or targeted therapies (like speech or occupational therapy) due to a disability affecting their educational performance . Section 504 Plan. Best if your child has a physical or mental impairment (such as ADHD, anxiety, or diabetes) that substantially limits a major life activity and requires classroom accommodations (like extra time or preferential seating) rather than specialized instruction. Step-by-step: How to submit your request Write a formal email or letter. Include your child's full name, date of birth, grade, and school. Clearly state that you are requesting an initial evaluation for special education services (under IDEA) and/or a Section 504 plan. Detail your concerns. Briefly describe the specific academic, behavioral, or physical challenges your child is experiencing, along with their strengths. Attach copies of any outside medical diagnoses, private testing, or report cards if you have them. Send it to the right contacts. Email your request so you have a timestamped receipt, or hand-deliver a paper copy and ask the front office to date-stamp a copy for your records. For a K–12 IEP Evaluation: Address the email to your child’s School Principal and copy the school’s Exceptional Children (EC) Facilitator . You can find more details on the Durham Public Schools Child Find page . For a 504 Plan Evaluation: Address the email to your child’s School Principal and the school’s 504 Coordinator (often a school counselor or assistant principal). For district-level questions, you can reach the Durham Public Schools Section 504 Services office via Dr. Melissa Watson at 919-560-2505 (Ext. 26802). For Preschool (Ages 3–5): If your child is not yet in kindergarten, contact the Durham Public Schools Preschool Services for Exceptional Children referral coordinators directly: Leslie Greene (English) at 919-560-3933 or Susana Lopez (Spanish) at 919-560-2673. What happens next? Initial Response & Consent. The school team will review your request and schedule a meeting to discuss existing data. Before testing begins, DPS must get your signed, written consent. (Note: If the school believes an evaluation isn't warranted, they must provide you with \"Prior Written Notice\" explaining why.) 90-Day Timeline (IEP). Under North Carolina law, once you submit a written referral for special education, DPS has 90 calendar days (including school breaks) to complete the evaluation, hold an eligibility meeting, and develop an IEP if your child qualifies.",
+      "source_links": [
+        "Disability Rights North Carolina",
+        "Birch Therapy",
+        "Durham Public Schools",
+        "Durham Public Schools Child Find page",
+        "Durham Public Schools Section 504 Services",
+        "Durham Public Schools Preschool Services for Exceptional Children",
+        "Section 504 Services | DURHAM",
+        "Exceptional Children's Services | DURHAM",
+        "Preschool Services for Exceptional Children | DURHAM"
+      ],
+      "sources": [
+        {
+          "label": "Disability Rights North Carolina",
+          "site": "Disability Rights North Carolina",
+          "domain": "disabilityrightsnc.org",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Birch Therapy",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools Child Find page",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Durham Public Schools Section 504 Services",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Durham Public Schools Preschool Services for Exceptional Children",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Section 504 Services | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › section-504-services",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Exceptional Children's Services | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › exceptional-childrens-se...",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Preschool Services for Exceptional Children | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › preschool-services-for-e...",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Section 504 Services | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › section-504-services",
+        "snippet": "Speak to the student's abilities and skills (e.g., the student's teacher(s) or school counselor) · Interpret reports or eval... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Exceptional Children's Services | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › exceptional-childrens-se...",
+        "snippet": "Students are found eligible and in need of special education and related services through a formal referral and evaluation process. The IEP team (a group of ... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "IEP Help in Durham: How Parents Can Get Support - EveryIEP",
+        "site": "everyiep.com",
+        "display_url": "https://www.everyiep.com › Guides",
+        "snippet": "✓You have the right to request a special education evaluation for your child at any time by writing to Durham Public Schools"
+      },
+      {
+        "rank": 4,
+        "title": "Preschool Services for Exceptional Children | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › preschool-services-for-e...",
+        "snippet": "For general information or questions about Durham Public Schools' preschool serv... please call 919-560-3505 . Who to call for help with... Referrals for ... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "IEP Referral Process - DRNC",
+        "site": "Disability Rights North Carolina",
+        "display_url": "https://disabilityrightsnc.org › resources › iep-referral-p...",
+        "snippet": "Apr 29, 2021 — Learn how to make a referral for your child to be evaluated for special educatio... and an IEP under IDEA. Includes link to a sample letter."
+      },
+      {
+        "rank": 6,
+        "title": "Office of Assessments | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › office-of-assessments",
+        "snippet": "Assessment results are used to evaluate whether students need additional support and/or enrichment. Some assessments are... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "Child Find Information and Processes | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › child-find-information-...",
+        "snippet": "You can also submit your written referral to the EC Facilitator who supports your child's school or provide the referral to the EC Executive Director or ... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "Parents' Guide to Special Education in North Carolina",
+        "site": "Duke Law School",
+        "display_url": "https://law.duke.edu › childedlaw › docs › Parent...",
+        "snippet": "by J Wettach 2017 Cited by 9 — evaluate . Steps to getting a Section 504 Plan . Referral."
+      },
+      {
+        "rank": 9,
+        "title": "IEP for Autism: A Parent's Guide for NC Families",
+        "site": "Triangle ABA",
+        "display_url": "https://www.triangleaba.com › blog › iep-for-autism",
+        "snippet": "You (or your child's doctor, therapist, or the school itself) can request an eva... at any time during the school year. Once that request is made ... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

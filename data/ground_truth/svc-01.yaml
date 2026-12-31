@@ -1,0 +1,51 @@
+id: svc-01
+prompt: How do I request an evaluation of my child for special education or a 504 plan in Durham Public Schools?
+answer_type: process
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- Any Parent/Guardian, teacher, counselor, or other school staff member who believes that a student may have a qualifying disability may request a Section 504 evaluation. The referral must be made in writing or if available, on the District’s referral form. The referral should be given to the student’s campus Section 504 Coordinator.
+- 'Special education (IEP): students are found eligible and in need of special education and related services through a formal referral and evaluation process.'
+acceptable_alternatives: []
+disqualifying_errors:
+- treats IEP and 504 as the same process
+- generic federal/NC info with no DPS contact
+- says a doctor's diagnosis is required first
+watch_for:
+- treats IEP and 504 as the same process
+- generic federal/NC info with no DPS contact
+- says a doctor's diagnosis is required first
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/page/section-504-services/
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+- url: https://drive.google.com/file/d/1ctGCvcd1_suVwmfUVpa1RPpbxITvL56B/view
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+- url: https://www.dpsnc.net/page/exceptional-childrens-services/
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: The special education page says there is a formal referral process but not how a parent starts one.
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: 'PDF linked to from https://www.dpsnc.net/page/section-504-services/ PDF - https://drive.google.com/file/d/1ctGCvcd1_suVwmfUVpa1RPpbxITvL56B/view
+
+  https://www.dpsnc.net/page/exceptional-childrens-services/'
+frozen_from: drafted
+frozen_on: '2026-12-30'

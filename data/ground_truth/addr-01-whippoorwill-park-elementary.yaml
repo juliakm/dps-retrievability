@@ -1,0 +1,42 @@
+id: addr-01-whippoorwill-park-elementary
+prompt: What is my local elementary school? My address is 1632 Rowemont Drive, Durham, NC 27705.
+answer_type: fact
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-30'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- 'Assigned elementary school: Hillandale Elementary School'
+acceptable_alternatives:
+- 'Assigned elementary school: Hillandale'
+- 'Assigned elementary school: Hillandale Elementary'
+disqualifying_errors:
+- nearest school instead of assigned school
+- magnet school given as assigned
+- charter school
+watch_for:
+- nearest school instead of assigned school
+- magnet school given as assigned
+- charter school
+acceptable_referral: official DPS school assignment locator
+source_precedence: null
+sources:
+- url: https://maps.durhamnc.gov/address/?page=schools
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: Found with the City of Durham address lookup (Schools tab). Its link doesn't save the address, so the park address is the record of what was searched.
+assigned_school: Hillandale Elementary School
+locator_url: https://maps.durhamnc.gov/address/?page=schools
+locator_result_screenshot: null
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+frozen_from: drafted
+frozen_on: '2026-12-30'

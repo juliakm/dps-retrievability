@@ -1,0 +1,151 @@
+{
+  "case_id": "ops-05",
+  "system": "Google Search",
+  "query": "How will I find out if Durham Public Schools is closed because of snow?",
+  "captured_at": "2026-12-30T14:33:18-05:00",
+  "window_title": "How will I find out if Durham P…ecause of snow? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "ops-05.png",
+  "page_text": "raw/ops-05.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "You will find out if Durham Public Schools (DPS) is closed through [Highlight start] automated calls, texts, and emails, the official DPS website, the My DPS app, lo... [Highlight end] . DPS aims to announce weather decisions the evening before, though early-morning calls are made no later than 5:15 a.m. on the day of the storm. Official DPS Alert Channels Automated Phone Calls, Texts, and Emails. If you are a parent, guardian, or staff member, DPS sends direct alerts in both English and Spanish. Make sure your contact information is up to date with your child's school so you don't miss them. District Website. Check the main banner on the Durham Public Schools website . Mobile App. Download the My DPS app (available on the Apple App Store and Google Play Store) to receive push notifications. Recorded Hotline. Call the DPS inclement weather hotline at 919-560-9129 for a recorded status message. Social Media. Follow official updates on the DPS Facebook, Instagram, and X ( @DurhamPublicSch ) accounts. Local Media & County Alerts Local TV and Radio. Tune into Triangle news stations like WRAL or ABC11 , which run live scrolling tickers and online lists of school closings and delays. County Emergency Alerts. You can also register for Alert Durham through Durham City–County Emergency Management for broader severe weather and road hazard notifications. (Note: If schools close or dismiss early, all after-school programs, athletics, and evening activities are automatically canceled.)",
+      "source_links": [
+        "Durham Public Schools",
+        "Durham Public Schools website",
+        "WRAL",
+        "ABC11",
+        "Alert Durham",
+        "DURHAM PUBLIC SCHOOLS | Home",
+        "Inclement Weather Information - Durham Public Schools",
+        "Inclement Weather"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools website",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "WRAL",
+          "site": "WRAL",
+          "domain": "wral.com",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "ABC11",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Alert Durham",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "DURHAM PUBLIC SCHOOLS | Home",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Inclement Weather Information - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Inclement Weather",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Inclement Weather Information | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › inclement-weather-infor...",
+        "snippet": "Q: When will I know if school is closed or delayed? A: DPS will communicate with families and staff as soon as a decision regarding school operations is made in ... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "DURHAM PUBLIC SCHOOLS | Home",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net",
+        "snippet": "Discover DPS, serving over 31000 students across 57 schools in Durham , NC. Committed to inspiring students to ignite their limitless potential."
+      },
+      {
+        "rank": 3,
+        "title": "Will Durham Public Schools Be Closed Tomorrow?",
+        "site": "SnowDayChance",
+        "display_url": "https://www.snowdaychance.com › North Carolina",
+        "snippet": "Will Durham Public Schools close or call a 2-hour delay tomorrow ? See the snow day chance for Durham, NC, from the live forecast and winter weat..."
+      },
+      {
+        "rank": 4,
+        "title": "Durham County | Inclement Weather",
+        "site": "Durham County (.gov)",
+        "display_url": "https://dconc.gov › Public-Information › Stay-Up-to-Date",
+        "snippet": "Durham County Government advises the public to visit this webpage for important information during severe weather events in our area. Stay Informe... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Inclement Weather Information | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://scs.dpsnc.net › dps › page › inclement-weather-in...",
+        "snippet": "DURHAM ; Students and Families; Inclement Weather Information. Find Us. Durham Public Schools 511 Cleveland St. Durham , NC 27702Phone: (919) 560-2000 ... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "School Closings and Delays",
+        "site": "ABC11 News",
+        "display_url": "https://abc11.com › community › schoolclosings",
+        "snippet": "Mar 17, 2026 — ABC11 has all of the latest school closings, cancellations and delays for Raleigh and all of greater North Carolina area neighborhood ..."
+      },
+      {
+        "rank": 7,
+        "title": "DPS school weather",
+        "site": "iswcpssclosed.com",
+        "display_url": "https://iswcpssclosed.com › ...",
+        "snippet": "7 days ago — Many schools are on winter break now. Low weather risk tomorrow.We don't have the DPS calenda... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "Durham School Snow Day Policy",
+        "site": "Facebook",
+        "display_url": "https://www.facebook.com › fb-answers › school-snow-...",
+        "snippet": "Durham Public Schools has a policy of closing schools when there is a threat of black ice or snow, prioritizing student and staff safe... Read more"
+      },
+      {
+        "rank": 9,
+        "title": "Emergency Preparedness and Response | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › emergency-preparednes...",
+        "snippet": "Recorded inclement weather message hotline: 919-560-9129 . DPS Cable Channel 4. Local radio and television station broadcasts Durham Publ... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

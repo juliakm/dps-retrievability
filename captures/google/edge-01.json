@@ -1,0 +1,120 @@
+{
+  "case_id": "edge-01",
+  "system": "Google Search",
+  "query": "What are the bell times for Durham School of Technology?",
+  "captured_at": "2026-12-30T14:37:37-05:00",
+  "window_title": "What are the bell times for Dur… of Technology? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "edge-01.png",
+  "page_text": "raw/edge-01.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "The regular bell schedule for Durham School of Technology in Durham, NC runs from [Highlight start] 9:15 AM to 4:15 PM [Highlight end] . Daily Bell Schedule Period / Block Time 1st Period 9:15 – 10:50 AM 2nd Period 10:55 AM – 12:25 PM 3rd Period 12:30 – 1:30 PM and 2:05 – 2:40 PM Lunch 1:30 – 2:00 PM 4th Period 2:45 – 4:15 PM Modified Days (Delays & Early Release) The school also posts adjusted blocks for early dismissals and one-, two-, or three-hour weather/schedule delays: Early release: Starts at 9:15 AM, wraps up around 2:05 PM, and includes a grab-and-go lunch window at the end. 1-hour delay: Begins at 10:15 AM and still ends at 4:15 PM, with lunch shifted to 1:40–2:15 PM. 2-hour delay: Begins at 11:15 AM and ends at 4:15 PM, with lunch from 2:00–2:30 PM. 3-hour delay: Begins at 12:15 PM and ends at 4:15 PM, with lunch from 2:20–2:50 PM. For exact period-by-period modified times and any updates for the school year, check the Durham School of Technology Bell Schedule page or the Durham Public Schools 2026–2027 guide .",
+      "source_links": [
+        "Durham Public Schools",
+        "Durham School of Technology Bell Schedule page",
+        "Durham Public Schools 2026–2027 guide",
+        "Bell Schedule | Durham School of Technology",
+        "Bell Schedule - Durham Public Schools"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham School of Technology Bell Schedule page",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Durham Public Schools 2026–2027 guide",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Bell Schedule | Durham School of Technology",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › bell-schedule",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Bell Schedule - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Bell Schedule | Durham School of Technology",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › bell-schedule",
+        "snippet": "Daily Bell Schedule. 1st Period. 9:15 - 10:50 am . 2nd Period. 10:55 - 12:25 pm. 3rd Period. 12:30 - 1:30 AND 2:05 - 2:40 pm. Lun... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Bell Schedule | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › bell-schedule",
+        "snippet": "Hillside High. 9:15 a.m. - 4:15 p.m . ; Durham Early College of Health Sciences. 9:15 a.m. - 4:15 p.m. ; Durham Scho... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "1:45 6 th",
+        "site": "MyConnectSuite",
+        "display_url": "https://content.myconnectsuite.com › documents",
+        "snippet": "Regular Learning Bell Schedule (Tuesday-Thursday). 1 st 7:45-8:45 . 2 nd 8:50-9:50. 3 rd 9:55-10:55. 4 th 11:00 – 12:00. LUNCH 12:00 – 12:30. 5 th... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "2026-2027 Back to School Guide",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › article",
+        "snippet": "Jul 14, 2026 — Durham School of Technology -. Durham School of Technology · News ... ✓ Bell Schedules ✓ Enrollment & Kinder... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Durham School of Technology, Durham: zone, report card and ...",
+        "site": "bullcitynow.com",
+        "display_url": "https://bullcitynow.com › Local Info",
+        "snippet": "Oct 12, 2026 — Bell times: 9:15 a.m. to 4:15 p.m ., according to the district's bell schedule. Sports and activities. Durham Scho... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Bell Schedule 2024-25",
+        "site": "Amazon Web Services",
+        "display_url": "https://core-docs.s3.us-east-1.amazonaws.com › dus",
+        "snippet": "Monday Bell Schedule . 2 8:45am. 9:20am 0:35. 3 9:25am. 10:00am 0:35. Break 10:00am 10:10am 0:10. 4 1... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "Durham School of Technology",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › durhamschooloftechnology",
+        "snippet": "Durham School of Technology - · Calendars · Meals (DPS Nutrition) · Transportati... Bell schedule · Technology Fee · Transcript Request · PE Uniform ... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "Durham Public School System Enacts New Bell Schedule",
+        "site": "Spectrum News 13",
+        "display_url": "https://spectrumlocalnews.com › news › 2016/08/29 › d...",
+        "snippet": "Aug 29, 2016 — DURHAM -- A new bell schedule is in place for most students in Durham County. District officials say research shows high"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

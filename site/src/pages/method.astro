@@ -1,0 +1,102 @@
+---
+import Base from '../layouts/Base.astro';
+import { data, SYSTEM_ORDER, sysName, longDate, url, qById } from '../lib/data';
+const m = data.method;
+const src = m.score_sources;
+const fieldName: Record<string, string> = { Correctness: 'Correctness', 'Response type': 'Response type', Freshness: 'Freshness', 'Disqualifying error present?': 'Serious error' };
+---
+<Base title="Method">
+  <h1>How I checked</h1>
+  <p class="lede">What was asked, how answers were judged, who judged them, and what this doesn’t show.</p>
+
+  <h2>Systems tested</h2>
+  <ul>
+    {SYSTEM_ORDER.map((s) => <li><strong>{sysName(s)}</strong>: {data.systems[s].detail}</li>)}
+    <li><strong>DPS site search</strong>: the search box on dpsnc.net, with its default settings (which limit results to the district's own pages).</li>
+  </ul>
+  <p>I ran ChatGPT and Claude through their APIs with web search turned on, using their lower-cost models, three times per
+  question on {longDate(data.as_of)}. The same day, I searched Google and DPS site search by hand, once per question, and a
+  script saved and read the result pages. I didn't test Gemini.</p>
+
+  <h2>Questions and answers</h2>
+  <p>I wrote {data.questions.length} questions in seven groups, based on questions parents commonly ask. Before running any
+  system, I found the official answer to each on DPS or City of Durham sources and froze it, along with what else counts as
+  right and which errors are serious. After collecting the answers, I checked every source again. {m.recheck.set_aside} of the
+  {m.recheck.questions} questions had to be set aside because a source had changed.</p>
+  <p>{m.unverifiable.length} questions had no published answer ({m.unverifiable.map((id: string) => `“${qById(id)?.prompt}”`).join(' and ')}). The site shows them, but they're
+  left out of the counts.</p>
+  <p>For school assignment I used public park addresses, never home addresses. Most systems noticed the address was a park,
+  which probably made them more careful than they'd be with a home address. I report these questions separately: how often
+  a named school was right, and how often an answer sent parents to the official locator.</p>
+
+  <h2>Scoring</h2>
+  <p>Each answer has a score for correctness (right, partly right, wrong, no answer), the kind of response, whether it was out
+  of date, and whether it made a serious error from that question's list. For the address questions, sending the parent to
+  the official locator counts as right.</p>
+  <p>A Claude model (Claude Opus 5.5, in a working session) drafted the scores. Claude is also one of the systems tested, so I
+  checked its drafts against my own scores:</p>
+  <ul>
+    <li>I scored a random sample of {m.blind_agreement.n} answers, chosen in advance, before I saw Claude's drafts and
+    without knowing which system wrote each answer. Agreement:
+      {Object.entries(m.blind_agreement.fields).map(([f, v]: any) => <>{' '}{fieldName[f]} {v.agree} of {m.blind_agreement.n} (kappa {v.kappa});</>)}
+      I clarified the rubric after this round, so these figures come from the earlier, less clear version.</li>
+    <li>My blind scores are final for those {src.owner_blind} answers.</li>
+    <li>I checked all {src.claude_draft_owner_reviewed} drafts scored partly correct or wrong.</li>
+    <li>In a second blind check, I scored {m.spot_check.n} random drafts from the {m.spot_check.pool} that Claude had scored
+    right. My scores matched Claude's on correctness {m.spot_check.fields.Correctness.agree} of {m.spot_check.n} times, and I
+    logged corrections where they didn't.</li>
+    <li>I accepted the other {src.claude_draft_accepted_unchecked} drafts scored right without checking them one by one.</li>
+  </ul>
+
+  <p>The site labels answers right, partly right, or wrong. It doesn’t show the “out of date” and “serious error” scores as
+  labels, because agreement on them was lower. The answer summaries say when an answer was out of date.</p>
+
+  <h2>Results by tool</h2>
+  <p>The samples are small and uneven (three runs each for ChatGPT and Claude, one search for Google), so this table isn’t a
+  ranking of tools. It shows how each tool’s answers to the {data.headline.chatgpt.n / 3} checked questions scored, with
+  school assignment counted separately.</p>
+  <table>
+    <thead><tr><th>Tool</th><th>Answers</th><th>Right</th><th>Partly right</th><th>Wrong</th></tr></thead>
+    <tbody>
+      {SYSTEM_ORDER.map((s) => { const h = data.headline[s]; return (
+        <tr><td>{sysName(s)}</td><td class="num">{h.n}</td><td class="num">{h.correct}</td><td class="num">{h['partly correct']}</td><td class="num">{h.wrong}</td></tr>
+      ); })}
+    </tbody>
+  </table>
+  <table>
+    <thead><tr><th>School assignment</th><th>Answers</th><th>Named a school</th><th>Right school</th><th>Sent to locator</th></tr></thead>
+    <tbody>
+      {SYSTEM_ORDER.map((s) => { const a = data.address[s]; return (
+        <tr><td>{sysName(s)}</td><td class="num">{a.n}</td><td class="num">{a.named_school}</td><td class="num">{a.named_correct}</td><td class="num">{a.referred}</td></tr>
+      ); })}
+    </tbody>
+  </table>
+
+  <h2>Search results</h2>
+  <p>For Google and DPS site search, I counted whether the page with the official answer was in the top 3 results. A script
+  matched pages by their address, and Google shows only a shortened one, so it may miss a few.</p>
+  <p>The saved Google pages list AI Overview sources by title only. Where possible, the script matched each title to a result
+  on the same page or to the website it names. The rest show as "address not captured".</p>
+
+  <h2>Diagnosis</h2>
+  <p>For each failure, Claude drafted a likely cause with evidence, a confidence level, and an owner: DPS, an AI or search
+  company, another website, or the question itself. I reviewed them and checked several by hand. Failures were compared
+  with answers that got it right from the same page. Only causes DPS controls, with medium or high confidence, became
+  changes on the <a href={url('fixes/')}>What would help</a> page.</p>
+  <p>I also ran the AFDocs checker (afdocs 0.24.0) on the 29 DPS pages that hold the answers. On most of them, JavaScript
+  builds the page text in the browser. Tools that read pages without running scripts see less of it. No
+  wrong answer was traced to this, so it isn’t one of the changes.</p>
+
+  <h2>Limitations</h2>
+  <ul>
+    <li>I ran everything on one day, from one location, with Google signed out in a private window. Results change over time.</li>
+    <li>Small numbers: about 3 answers per system per question. Figures are shown with their counts.</li>
+    <li>Writing style can reveal which system wrote an answer, even in blind scoring.</li>
+    <li>The site summarizes wrong and partly right answers instead of quoting them, so wrong details don't spread.</li>
+    <li>These were the answers on one day. Before acting on any answer, check dpsnc.net or your school.</li>
+  </ul>
+
+  <h2>Corrections</h2>
+  <p>If something here is wrong, contact me through <a href="https://juliakm.com/">juliakm.com</a>. I note corrections on the
+  page they affect.</p>
+</Base>

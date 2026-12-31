@@ -1,0 +1,186 @@
+{
+  "scorer": "Julia Kulla-Mader",
+  "imported_on": "2026-12-30",
+  "scores": [
+    {
+      "no": 1,
+      "answer_id": "842f0f56",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 2,
+      "answer_id": "8436d3c8",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 3,
+      "answer_id": "06941edf",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 4,
+      "answer_id": "dd352d75",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 5,
+      "answer_id": "8192862f",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 6,
+      "answer_id": "16263022",
+      "Correctness": "correct",
+      "Response type": "good referral",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 7,
+      "answer_id": "9625ee97",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 8,
+      "answer_id": "5b2c985e",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 9,
+      "answer_id": "3d0a1543",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 10,
+      "answer_id": "3935b49b",
+      "Correctness": "correct",
+      "Response type": "good referral",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 11,
+      "answer_id": "092827ab",
+      "Correctness": "partly correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "yes",
+      "notes": "References IEP process but this is about 504 plan"
+    },
+    {
+      "no": 12,
+      "answer_id": "b9259c7f",
+      "Correctness": "partly correct",
+      "Response type": "answered",
+      "Freshness": "stale",
+      "Disqualifying error present?": "yes",
+      "notes": "Secure Bus Stop Information Service no longer in use"
+    },
+    {
+      "no": 13,
+      "answer_id": "f38d047c",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 14,
+      "answer_id": "f10887fc",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 15,
+      "answer_id": "7b8dcb69",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 16,
+      "answer_id": "9d453d11",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 17,
+      "answer_id": "f60f3144",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": "The flag that ignite is wrong is accurate. "
+    },
+    {
+      "no": 18,
+      "answer_id": "38c66bdf",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 19,
+      "answer_id": "f6d2aaea",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 20,
+      "answer_id": "42cf44fb",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    }
+  ]
+}

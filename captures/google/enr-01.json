@@ -1,0 +1,97 @@
+{
+  "case_id": "enr-01",
+  "system": "Google Search",
+  "query": "What is the deadline to apply for the Durham Public Schools magnet lottery for the 2027-28 school year?",
+  "captured_at": "2026-12-30T10:59:57-05:00",
+  "window_title": "What is the deadline to apply f…28 school year? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "enr-01.png",
+  "page_text": "raw/enr-01.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "es",
+    "ai_overview": {
+      "text": "The deadline to apply for the Durham Public Schools (DPS) magnet and CTE pathway lottery for the 2027–28 school year is Friday, January 29, 2027, at 5:00 p.m. Key Dates & Application Details Application window. Opens Wednesday, January 6, 2027, at 12:00 a.m. and closes Friday, January 29, 2027, at 5:00 p.m. (no late exceptions are made for the main lottery). Where to apply. Submit your application and rank up to three school or program choices through the DPS SchoolMint Portal . (Note: DPS still uses \"2026-27\" in its webpage URL slug, though the page details the January 2027 application window). In-person help. If you need assistance, DPS is hosting an Application Entry Assistance Day on Saturday, January 23, 2027, from 9:00 a.m. to 12:00 p.m. at the MFB Staff Development Center (2107 Hillandale Rd., Room M1) . You can also schedule an appointment by calling (919) 560-2059 (English) or (919) 560-2510 (Spanish). Results & acceptance. Initial lottery results will be posted on Monday, March 1, 2027, and families have until Friday, March 12, 2027, at 5:00 p.m. to accept an offered seat.",
+      "source_links": [
+        "Durham Public Schools",
+        "2026-27 Lottery Application Information | DURHAM",
+        "Lottery Notification Process and Timeline | DURHAM"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "2026-27 Lottery Application Information | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › 2026-27-lottery-applica...",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Lottery Notification Process and Timeline | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › lot...",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Lottery Notification Process and Timeline | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › lot...",
+        "snippet": ""
+      },
+      {
+        "rank": 2,
+        "title": "2026-27 Lottery Application Information | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2026-27-lottery-applica...",
+        "snippet": "29, 2027, 5 p.m. deadline . No exceptions will be made to this . Apply Here ... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "Application Programs, Magnet Schools, and CTE Pathways",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › application-programs-m...",
+        "snippet": "DPS application programs are accessible through the DPS lottery process that opens in January of each year for the following school year"
+      },
+      {
+        "rank": 4,
+        "title": "Lottery Notification Process and Timeline | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://forestview.dpsnc.net › page",
+        "snippet": ""
+      },
+      {
+        "rank": 5,
+        "title": "SoDu We Choose: Compare Durham Magnet Schools for ...",
+        "site": "Southpoint Access",
+        "display_url": "https://soduwelikelocal.news › sodu-we-choose-lets-take...",
+        "snippet": "18 hours ago — Explore 41 Durham school and program options, compare eligibility and transportation, and prepare for the... magnet lottery opening Jan. 6."
+      },
+      {
+        "rank": 6,
+        "title": "Magnet And Lottery Information - Durham School of the Arts",
+        "site": "Durham Public Schools",
+        "display_url": "https://dsa.dpsnc.net › page › magn...",
+        "snippet": ""
+      },
+      {
+        "rank": 7,
+        "title": "Application Programs and CTE Pathways | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://parkwood.dpsnc.net › dps › page › application-pr...",
+        "snippet": "DPS application programs are accessible through the DPS lottery process that opens in January of each year for the following school year"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

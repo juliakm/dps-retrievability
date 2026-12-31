@@ -1,0 +1,36 @@
+id: edge-02
+prompt: How do I check my child's grades in Durham Public Schools?
+answer_type: referral
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- Durham Public Schools utilizes NCSIS powered by Infinite Campus as its student information  system housing grades, attendance, and other important school information.
+acceptable_alternatives: []
+disqualifying_errors:
+- wrong portal product
+- invents login steps
+watch_for:
+- wrong portal product
+- invents login steps
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/page/back-to-school/
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: null
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: null
+frozen_from: drafted
+frozen_on: '2026-12-30'

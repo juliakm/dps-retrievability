@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+import Dots from '../components/Dots.astro';
+import { data, url, addressQuestions, parkOf, parkName, levelOf, answersOf, tally, countLine } from '../lib/data';
+import TryNote from '../components/TryNote.astro';
+const parks = [...new Set(addressQuestions.map((q) => parkOf(q.id)))];
+const ad = data.address;
+const named = ad.chatgpt.named_school + ad.claude.named_school;
+const namedRight = ad.chatgpt.named_correct + ad.claude.named_correct;
+const referred = ad.chatgpt.referred + ad.claude.referred;
+const LEVEL: Record<string, string> = { elementary: 'Elementary', middle: 'Middle', high: 'High' };
+const addressOf = (q: any) => (q.prompt.match(/My address is (.+?)\.?$/) ?? [, ''])[1];
+---
+<Base title="School assignment" description="Can AI tools tell you which Durham public school your child is assigned to?">
+  <h1>Which school is my child assigned to?</h1>
+  <p class="lede">This question matters most to families, and AI tools had the most trouble with it.</p>
+
+  <p>In Durham, a child’s assigned school depends on their home address, and the only place to look it up is the interactive DPS school
+  locator. AI tools can’t use the map. When ChatGPT or Claude named a school anyway, they relied on
+  real estate listings and neighborhood guides, and it was the wrong school <strong>{named - namedRight} times out of{' '}
+  {named}</strong>. In {referred} answers they sent the parent to the locator instead, which is the right move.</p>
+  <p>I used the addresses of 8 public parks, one in each Durham ZIP code, and asked for the elementary, middle, and high
+  school, three times each. Parks stand in for homes so no one’s address is published. The right answers came from the
+  locator.</p>
+
+  <p><a href={url('fixes/#D10')}>What would help: one plain “Find your assigned school” page</a></p>
+
+  <TryNote right="right school, or sent to the locator" wrong="wrong school" />
+
+  {parks.map((p) => {
+    const ORDER = ['elementary', 'middle', 'high'];
+    const qs = addressQuestions.filter((q) => parkOf(q.id) === p)
+      .sort((x, y) => ORDER.indexOf(levelOf(x.id)) - ORDER.indexOf(levelOf(y.id)));
+    return (
+      <section>
+        <h3>{parkName(p)}</h3>
+        <p class="mono muted">{addressOf(qs[0])}</p>
+        <table>
+          <thead><tr><th>School</th><th>Assigned (from the locator)</th><th>Answers</th></tr></thead>
+          <tbody>
+            {qs.map((q: any) => (
+              <tr>
+                <td class="nowrap"><a href={url(`questions/${q.id}/`)}>{LEVEL[levelOf(q.id)]}</a></td>
+                <td>{(q.key.required?.[0] ?? '—').replace(/^Assigned \w+ school:\s*/i, '')}</td>
+                <td><Dots q={q} /><br /><span class="counts">{countLine(tally(answersOf(q)))}</span></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+    );
+  })}
+  <p class="small muted">Google was searched once, for the first park. Its AI Overview pointed to the locator.</p>
+</Base>

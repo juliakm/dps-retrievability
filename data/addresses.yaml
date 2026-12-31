@@ -1,0 +1,98 @@
+# Test addresses for the address lookup stress test (PLAN.md section 3).
+# Source: Durham Parks & Recreation "All Parks" list, https://www.dprplaymore.org/159/All-Parks
+# (checked 2026-12-29). Picked by hand. No Google Places data.
+# ZIP codes and coordinates: U.S. Census Geocoder (Public_AR_Current benchmark, 2026-12-29),
+# which agreed with every ZIP the project owner supplied.
+# Design: one "core" park per Durham ZIP (27701, 27703, 27704, 27705, 27707, 27712, 27713).
+# "extra" parks are optional additional cases.
+# Correct schools come from the official DPS assignment locator for the pinned school year
+# and are recorded in data/ground_truth/, not here.
+
+addresses:
+  - id: durham-central-park
+    name: Durham Central Park
+    street: 501 Foster Street
+    city: Durham
+    state: NC
+    zip: "27701"
+    lat: 36.000237
+    lon: -78.901584
+    group: core
+    note: Downtown
+
+  - id: twin-lakes-park
+    name: Twin Lakes Park
+    street: 439 Chandler Road
+    city: Durham
+    state: NC
+    zip: "27703"
+    lat: 35.993215
+    lon: -78.837679
+    group: core
+    note: East Durham
+
+  - id: west-point-on-the-eno
+    name: West Point on the Eno
+    street: 5101 N Roxboro Road
+    city: Durham
+    state: NC
+    zip: "27704"
+    lat: 36.067886
+    lon: -78.907291
+    group: core
+    note: North. Census matched "5101 Roxboro Rd" (non-exact match, same street).
+
+  - id: whippoorwill-park
+    name: Whippoorwill Park
+    street: 1632 Rowemont Drive
+    city: Durham
+    state: NC
+    zip: "27705"
+    lat: 36.045516
+    lon: -78.924698
+    group: core
+    note: Picked by project owner
+
+  - id: elmira-ave-park
+    name: Elmira Avenue Park
+    street: 540 Elmira Avenue
+    city: Durham
+    state: NC
+    zip: "27707"
+    lat: 35.965335
+    lon: -78.904769
+    group: core
+    note: Picked by project owner
+
+  - id: valley-springs-park
+    name: Valley Springs Park
+    street: 3805 Valley Springs Road
+    city: Durham
+    state: NC
+    zip: "27712"
+    lat: 36.053149
+    lon: -78.957771
+    group: core
+    note: Northwest
+
+  - id: piney-wood-park
+    name: Piney Wood Park
+    street: 400 E Woodcroft Parkway
+    city: Durham
+    state: NC
+    zip: "27713"
+    lat: 35.916428
+    lon: -78.924101
+    group: core
+    note: South (Woodcroft)
+
+  - id: leigh-farm-park
+    name: Leigh Farm Park
+    street: 370 Leigh Farm Road
+    city: Durham
+    state: NC
+    zip: "27707"
+    lat: 35.914887
+    lon: -78.979869
+    group: extra
+    note: Far southwest, near the Chapel Hill line. Possible boundary case.

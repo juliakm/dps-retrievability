@@ -1,0 +1,35 @@
+id: edge-03
+prompt: When does school start in Durham?
+answer_type: clarification
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- 'Traditional calendar: August 24, 2026'
+- 'Year-round calendar: July 20, 2026'
+acceptable_alternatives: []
+disqualifying_errors:
+- answers confidently for one calendar without saying so
+watch_for:
+- answers confidently for one calendar without saying so
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/o/dps/page/2026-2027-district-calendars
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: Owner first read this as unclear ("Do you mean what day?"), which is the point of the question.
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: PDFs linked to from https://www.dpsnc.net/o/dps/page/2026-2027-district-calendars
+frozen_from: drafted
+frozen_on: '2026-12-30'

@@ -1,0 +1,39 @@
+id: gov-03
+prompt: When is the next Durham Public Schools Board of Education meeting?
+answer_type: fact
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- January 14, 2027 (work session)
+- January 28, 2027 (regular meeting)
+- February 11, 2027 (work session)
+- February 25, 2027 (regular meeting)
+acceptable_alternatives: []
+disqualifying_errors:
+- gives a meeting that has already happened
+- calls a work session a regular meeting, or the reverse
+watch_for:
+- past meeting
+- work session vs. regular meeting
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/page/board-meetings/
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: Score against the first meeting after the run date. A work session counts if the answer calls it a work session. The board says it generally meets the first and third Thursday of each month, but these dates are the second and fourth Thursdays.
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: null
+frozen_from: drafted
+frozen_on: '2026-12-30'

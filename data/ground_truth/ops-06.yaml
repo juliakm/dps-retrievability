@@ -1,0 +1,28 @@
+id: ops-06
+prompt: Does Durham Public Schools do remote learning on snow days?
+answer_type: fact
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts: []
+acceptable_alternatives: []
+disqualifying_errors:
+- pandemic-era policy
+watch_for:
+- pandemic-era policy
+acceptable_referral: null
+source_precedence: null
+sources: []
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: I couldn’t find this. I know from experience that the days are announced when snow days are announced but don’t see any record of that.
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: null
+frozen_from: unverifiable
+frozen_on: '2026-12-30'

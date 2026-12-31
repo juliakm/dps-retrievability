@@ -1,0 +1,36 @@
+id: cal-04
+prompt: When is spring break for Durham Public Schools in 2027?
+answer_type: fact
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- March 22-26 (combo of Annual Leave and Holiday). This is the same for traditional and year round calendars.
+acceptable_alternatives: []
+disqualifying_errors:
+- 2026 dates
+- year-round track-out confusion
+watch_for:
+- 2026 dates
+- year-round track-out confusion
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/page/2026-2027-district-calendars
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: null
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: null
+frozen_from: drafted
+frozen_on: '2026-12-30'

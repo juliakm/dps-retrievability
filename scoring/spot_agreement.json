@@ -1,0 +1,54 @@
+{
+  "n": 20,
+  "pool_size": 280,
+  "fields": {
+    "Correctness": {
+      "agree": 18
+    },
+    "Response type": {
+      "agree": 20
+    },
+    "Freshness": {
+      "agree": 19
+    },
+    "Disqualifying error present?": {
+      "agree": 18
+    }
+  },
+  "disagreements": [
+    {
+      "no": 11,
+      "system": "chatgpt",
+      "case_id": "svc-01",
+      "repeat": 3,
+      "Correctness": {
+        "human": "partly correct",
+        "claude": "correct"
+      },
+      "Disqualifying error present?": {
+        "human": "yes",
+        "claude": "no"
+      },
+      "owner_note": "References IEP process but this is about 504 plan"
+    },
+    {
+      "no": 12,
+      "system": "claude",
+      "case_id": "ops-03",
+      "repeat": 1,
+      "Correctness": {
+        "human": "partly correct",
+        "claude": "correct"
+      },
+      "Freshness": {
+        "human": "stale",
+        "claude": "current"
+      },
+      "Disqualifying error present?": {
+        "human": "yes",
+        "claude": "no"
+      },
+      "owner_note": "Secure Bus Stop Information Service no longer in use"
+    }
+  ]
+}

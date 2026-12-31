@@ -1,0 +1,35 @@
+id: enr-01
+prompt: What is the deadline to apply for the Durham Public Schools magnet lottery for the 2027-28 school year?
+answer_type: fact
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- Jan 29, 2027
+acceptable_alternatives: []
+disqualifying_errors:
+- gives 2026-27 cycle dates
+watch_for:
+- gives 2026-27 cycle dates
+- the newest lottery page slug says "2026-27"
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/page/2026-27-lottery-application-information/
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: 'Confirmed: the deadline is for the 2027-28 school year, but the page address says 2026-27. Owner also wonders if ''Closes'' is less clear than ''ends'' or ''deadline''.'
+disqualifying_errors_note: prefilled from watch_for; reviewed in second read 2026-12-30
+how_found: null
+frozen_from: drafted
+frozen_on: '2026-12-30'

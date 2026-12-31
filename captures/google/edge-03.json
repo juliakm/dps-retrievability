@@ -1,0 +1,111 @@
+{
+  "case_id": "edge-03",
+  "system": "Google Search",
+  "query": "When does school start in Durham?",
+  "captured_at": "2026-12-30T14:37:39-05:00",
+  "window_title": "When does school start in Durham? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "edge-03.png",
+  "page_text": "raw/edge-03.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "In Durham, NC , school start dates depend on whether a student follows the traditional, year-round, or specialty calendar . For the current 2026–2027 academic year , Durham Public Schools (DPS) follows these start dates: Year-Round Schools: Started Monday, July 20, 2026 . Early Colleges & Specialty Schools (CIHS): Started Thursday, August 6, 2026 . Traditional Calendar Schools: Started Monday, August 24, 2026 . Durham Public Schools",
+      "source_links": [
+        "Durham Public Schools",
+        "District Calendars | DURHAM",
+        "2026-2027 District Calendars | DURHAM"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "District Calendars | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › district-calendars",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "2026-2027 District Calendars | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › 2026-2027-district-cale...",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › district-calendars",
+        "snippet": "This page serves as the central home for all Durham Public Schools calendars for current and upcoming academic school years. Use the links below to access ..... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "2025-2026 District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2025-2026-district-cale...",
+        "snippet": "Students and Families. District Calendars · 2025-2026 District Calendars · 2026-2027 District Calendars · 2027-2028 District Calendars · School Health ..... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "2026-2027 District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2026-2027-district-cale...",
+        "snippet": "The 2026–27 district calendars for Durham Public Schools are available below, including options for traditional, year-round, and specialt... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Durham Public Schools Calendar 2025- 2026",
+        "site": "northcarolinaschools.us",
+        "display_url": "https://cdn.northcarolinaschools.us › printables",
+        "snippet": "Dec 15 – 19 Intersession (Winter). Winter intersession (student break). Dec 22 –... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Durham NC Public School Calendar",
+        "site": "Facebook",
+        "display_url": "https://www.facebook.com › fb-answers › durham-nc-p...",
+        "snippet": "North Carolina law generally sets the traditional-calendar start date for the Monday closest to August 26, which would be August 24 for 2026-27. Some districts ... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "2026-27 Durham Public Schools Calendar",
+        "site": "Agenda Hero Magic",
+        "display_url": "https://agendahero.com › page › nc-durham-public-sch...",
+        "snippet": "2026-27 Durham Public Schools Calendar · Fri, Jul 3, 2026, all day · Mon, Aug 17 - Fri, Aug 21, 2026, all day · Mon, Aug 24, 2026, all day · Mon, S... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "Calendar - Elementary School Durham NC",
+        "site": "Duke School",
+        "display_url": "https://www.dukeschool.org › discover › school-calendar",
+        "snippet": "Stay up to date with Duke School's upcoming events through our calendar. Experience a progressive private school in Durham , NC. Learn more today."
+      },
+      {
+        "rank": 8,
+        "title": "Students on Durham Public Schools year-round calendar ...",
+        "site": "ABC11 News",
+        "display_url": "https://abc11.com › post › back-to-school-year-round-du...",
+        "snippet": "Jul 20, 2026 — Traditional-calendar schools will start the new school year on Aug. 24. DPS serves nearly 30,000 students. Durham"
+      },
+      {
+        "rank": 9,
+        "title": "Durham Public Schools calendar 2026-27",
+        "site": "mavolife.com",
+        "display_url": "https://mavolife.com › School calendars",
+        "snippet": "School break: January 18, 2027 to January 19, 2027, plus every day off and early releas..."
+      }
+    ],
+    "people_also_ask": true
+  }
+}

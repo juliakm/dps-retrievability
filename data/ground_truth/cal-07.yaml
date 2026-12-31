@@ -1,0 +1,33 @@
+id: cal-07
+prompt: Is there school on Martin Luther King Jr. Day in 2027 for Durham Public Schools?
+answer_type: fact
+status: frozen
+checked_by: Julia Kulla-Mader
+checked_on: '2026-12-29'
+context:
+  this_school_year: 2026-27
+  next_school_year: 2027-28
+  calendar_type: null
+required_facts:
+- No, there is not school on Mon, Jan 18, 2027.
+acceptable_alternatives: []
+disqualifying_errors:
+- says there is school on MLK Day
+- gives the wrong date for MLK Day 2027
+watch_for: []
+acceptable_referral: null
+source_precedence: null
+sources:
+- url: https://www.dpsnc.net/page/2026-2027-district-calendars
+  location: null
+  excerpt: null
+  screenshot: null
+  page_updated: null
+second_reader:
+  name: Claude (consistency check; DPS pages not reopened)
+  date: '2026-12-30'
+  agrees: true
+notes: null
+how_found: PDFs linked from https://www.dpsnc.net/page/2026-2027-district-calendars
+frozen_from: drafted
+frozen_on: '2026-12-30'

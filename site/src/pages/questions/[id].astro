@@ -1,0 +1,129 @@
+---
+import Base from '../../layouts/Base.astro';
+import TryTable from '../../components/TryTable.astro';
+import {
+  data, questions, url, LABEL, sysName, shortUrl, verdict, answersOf, tally, countLine, rankText,
+  TOPIC, recordQuestions, longDate, tryName, plainNote,
+} from '../../lib/data';
+export function getStaticPaths() {
+  return questions.map((q) => ({ params: { id: q.id }, props: { q } }));
+}
+const { q } = Astro.props as any;
+const isAddr = q.category === 'addr';
+const v = verdict(q);
+const rows = answersOf(q);
+const records = data.records.filter((r: any) => recordQuestions(r).includes(q.id) && r.status !== 'rejected');
+const fixFor = (id: string) => data.recommendations.find((f: any) => f.record === id);
+const OWNER: Record<string, string> = {
+  dps: 'DPS', 'dps-site-search': 'DPS site search', 'dps-district-site': 'DPS website',
+  'city-of-durham': 'City of Durham', 'ai-vendor': 'The AI tool', 'search-vendor': 'Google',
+};
+const dpsRecs = records.filter((r: any) => fixFor(r.id));
+const outRecs = records.filter((r: any) => !fixFor(r.id) && r.outside);
+const g = q.google_search, d = q.dps_search;
+---
+<Base title={q.prompt} description={`How AI tools and search answered “${q.prompt}”, and where the official answer is.`}>
+  <p class="crumb"><a href={isAddr ? url('school-assignment/') : url(`questions/`)}>{TOPIC[q.category]}</a></p>
+  <h1>{q.prompt}</h1>
+  <p>{v.text} {!q.unverifiable && <span class="counts">{countLine(tally(rows))}</span>}</p>
+  {!q.unverifiable && (<><TryTable q={q} /><p class="trynote">I asked ChatGPT and Claude this question three times, because they can answer differently each time, and searched Google once. Select a result to read that answer.</p></>)}
+
+  <h2>The official answer</h2>
+  <div class="card">
+    {q.unverifiable
+      ? <p>DPS hadn’t published an answer when I checked. Answers were judged on whether they avoided inventing one and
+        pointed parents to DPS.</p>
+      : <ul class="official">{q.key.required.map((f: string) => <li>{f}</li>)}</ul>}
+    {q.key.also_ok?.length > 0 && <p class="small muted">Also counted as right: {q.key.also_ok.join('; ')}</p>}
+    {q.key.sources?.length > 0 && (
+      <p class="small">Source: {q.key.sources.map((u: string, i: number) => <>{i > 0 && ' · '}<a href={u}>{shortUrl(u)}</a></>)}</p>
+    )}
+    <p class="mono muted">Checked {longDate(q.key.checked_on ?? data.as_of)}. Dates and contacts change; check the source.</p>
+  </div>
+
+  {(g || d) && (
+    <>
+      <h2>Can you find it?</h2>
+      <p>Where DPS’s answer page ranked when this question was searched.</p>
+      <ul class="qlist">
+        {g && (
+          <li>
+            <span class="q">{rankText(g, 'google')}</span>
+            {g.top5?.length > 0 && (
+              <details class="more"><summary>Google’s first results</summary>
+                <ol class="small">{g.top5.map((t: string) => <li>{t.replace(/^\d+\. /, '')}</li>)}</ol></details>
+            )}
+          </li>
+        )}
+        {d && (
+          <li>
+            <span class="q">{rankText(d, 'dps')}</span>
+            {d.top5?.length > 0 && (
+              <details class="more"><summary>DPS site search’s first results</summary>
+                <ol class="small">{d.top5.map((t: string) => <li>{t.replace(/^\d+\. /, '')}</li>)}</ol></details>
+            )}
+          </li>
+        )}
+      </ul>
+    </>
+  )}
+
+  <h2>What the answers said</h2>
+  <p class="small muted">AI-generated answers, compared with the official answer. Right answers are shown in full. Others
+  are summarized, so wrong details aren’t repeated here.</p>
+  {rows.map((a: any) => (
+    <div class="answer" id={`${a.system}-${a.repeat}`}>
+      <div class="answer-head">
+        <span class={`tag ${a.correctness.replace(' ', '-')}`}>{LABEL[a.correctness]}</span>
+        <span class="who">{sysName(a.system)}{q.answers[a.system].length > 1 ? `, ${tryName(a.repeat)}` : ''}</span>
+      </div>
+      {a.summary && <p class="small">{plainNote(a.summary)}</p>}
+      {a.text && (
+        <details class="more"><summary>Read the answer</summary><blockquote class="answer">{a.text}</blockquote></details>
+      )}
+      {a.links?.length > 0 && (
+        <details class="more"><summary>Sources it cited ({a.links.length})</summary>
+          <ul class="small">{a.links.map((l: string) => l.startsWith('http') ? <li><a href={l}>{shortUrl(l)}</a></li> : <li>{l}</li>)}</ul>
+        </details>
+      )}
+    </div>
+  ))}
+
+  {(dpsRecs.length > 0 || outRecs.length > 0) && (
+    <>
+      <h2>Why some answers missed</h2>
+      {dpsRecs.length > 0 && (
+        <>
+          <p class="group-label dps">Changes DPS could make</p>
+          {dpsRecs.map((r: any) => {
+            const f = fixFor(r.id);
+            return (
+              <article class="card cause-dps">
+                <span class="label">DPS could change this</span>
+                <h3>{f.card.title}</h3>
+                <p class="small">{f.card.diagnosis}</p>
+                <p class="small"><a href={url(`fixes/#${r.id}`)}>What would help, and the evidence</a></p>
+              </article>
+            );
+          })}
+        </>
+      )}
+      {outRecs.length > 0 && (
+        <>
+          <p class="group-label outside">Outside DPS’s control</p>
+          {outRecs.map((r: any) => (
+            <article class="cause-outside">
+              <span class="label">{r.outside.who}</span>
+              <h3>{r.outside.title}</h3>
+              <p class="small">{r.outside.text}</p>
+            </article>
+          ))}
+        </>
+      )}
+    </>
+  )}
+</Base>
+<style>
+  .answer { border-top: 1px solid var(--rule); padding: .25rem 0 .5rem; }
+  .answer .answer-head { margin-top: .75rem; }
+</style>

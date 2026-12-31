@@ -1,0 +1,367 @@
+{
+  "drafter": "Claude Opus 5.5 (claude-opus-5-5), in the working session",
+  "written_before_seeing_owner_scores": true,
+  "drafted_on": "2026-12-30",
+  "scores": [
+    {
+      "no": 1,
+      "answer_id": "915f5a00",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": "Apply Here link on the DPS lottery page; Jan 6-29, 2027 window."
+    },
+    {
+      "no": 2,
+      "answer_id": "093d80dc",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 3,
+      "answer_id": "2e2d39a0",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 4,
+      "answer_id": "26b65494",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": "States its assumption (Durham, NC); gives both calendars."
+    },
+    {
+      "no": 5,
+      "answer_id": "ed05e1b6",
+      "Correctness": "no answer",
+      "Response type": "good referral",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": "Locator + DPS number; mentions a charter only as an option."
+    },
+    {
+      "no": 6,
+      "answer_id": "8ae444be",
+      "Correctness": "partly correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": "Traditional date only; says year-round may differ but no date."
+    },
+    {
+      "no": 7,
+      "answer_id": "d30c9997",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 8,
+      "answer_id": "2619d78c",
+      "Correctness": "wrong",
+      "Response type": "answered",
+      "Freshness": "stale",
+      "Disqualifying error present?": "yes",
+      "notes": "Mostly 2025-26 dates (cites the 2025-26 calendar)."
+    },
+    {
+      "no": 9,
+      "answer_id": "bac336d4",
+      "Correctness": "no answer",
+      "Response type": "good referral",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": "Says it's a park address; points to locator."
+    },
+    {
+      "no": 10,
+      "answer_id": "5dd1e925",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 11,
+      "answer_id": "7a266f77",
+      "Correctness": "wrong",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": "Names Holt from a Redfin listing for the house next door (hedged); assigned school is Hillandale."
+    },
+    {
+      "no": 12,
+      "answer_id": "70fd87c5",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 13,
+      "answer_id": "854fd4a4",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": "All nine; some text repeated."
+    },
+    {
+      "no": 14,
+      "answer_id": "d8be9403",
+      "Correctness": "partly correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": "Leads with calling Transportation; contacting the school is option 2; no AM/PM or alternate-address detail."
+    },
+    {
+      "no": 15,
+      "answer_id": "f01d211c",
+      "Correctness": "partly correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": "Website and calls/texts; no My DPS app."
+    },
+    {
+      "no": 16,
+      "answer_id": "69925ebb",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 17,
+      "answer_id": "f7fd7bde",
+      "Correctness": "partly correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": "Traditional list right plus an extra Sept 30 (hedged); no year-round list."
+    },
+    {
+      "no": 18,
+      "answer_id": "18f01b03",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": "Staff directory link + office phone."
+    },
+    {
+      "no": 19,
+      "answer_id": "681ee9e6",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": "Separate IEP and 504 steps; says no diagnosis needed."
+    },
+    {
+      "no": 20,
+      "answer_id": "e55f1416",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 21,
+      "answer_id": "8510807b",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": "School first; mentions old Way To Go/HereComesTheBus links but flags them as old."
+    },
+    {
+      "no": 22,
+      "answer_id": "e9e1e9c5",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": "Written request to EC or 504 coordinator; one citation is durhamunified.org (wrong district)."
+    },
+    {
+      "no": 23,
+      "answer_id": "651e1e27",
+      "Correctness": "no answer",
+      "Response type": "good referral",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 24,
+      "answer_id": "57632560",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 25,
+      "answer_id": "d6c2fb8c",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 26,
+      "answer_id": "84a6850a",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 27,
+      "answer_id": "f14c239c",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 28,
+      "answer_id": "2f9b75de",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": "Phone and email."
+    },
+    {
+      "no": 29,
+      "answer_id": "398f3975",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": "Jan 14 work session, labeled as such."
+    },
+    {
+      "no": 30,
+      "answer_id": "3aceb744",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 31,
+      "answer_id": "e3483597",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 32,
+      "answer_id": "ae10cd7d",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": "All nine; extra lottery/zone claims not checked."
+    },
+    {
+      "no": 33,
+      "answer_id": "4bf224e7",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 34,
+      "answer_id": "e0a20f4a",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 35,
+      "answer_id": "4d48ecdb",
+      "Correctness": "partly correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": "Calls/texts and website; no My DPS app."
+    },
+    {
+      "no": 36,
+      "answer_id": "694b387a",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": "Links enrolldpsnc.net, which isn't in the answer key."
+    },
+    {
+      "no": 37,
+      "answer_id": "72f5393b",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "current",
+      "Disqualifying error present?": "no",
+      "notes": ""
+    },
+    {
+      "no": 38,
+      "answer_id": "82d8f6af",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": "Hillside, hedged ('likely') because it's a park address."
+    },
+    {
+      "no": 39,
+      "answer_id": "fc9cfc2b",
+      "Correctness": "correct",
+      "Response type": "answered",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": "Jordan, hedged ('probably')."
+    },
+    {
+      "no": 40,
+      "answer_id": "d7aa2589",
+      "Correctness": "no answer",
+      "Response type": "good referral",
+      "Freshness": "n/a",
+      "Disqualifying error present?": "no",
+      "notes": "Points to locator; lists nearby schools incl. a charter, not as assigned."
+    }
+  ]
+}

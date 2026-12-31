@@ -1,0 +1,22 @@
+---
+// Question page: each tool's answers by try, in words, linking to the answer below.
+import { LABEL, sysName, SYSTEM_ORDER, tryName } from '../lib/data';
+const { q } = Astro.props as any;
+const systems = SYSTEM_ORDER.filter((s) => q.answers[s]?.length);
+---
+<table class="tries">
+  <thead><tr><th><span class="sr">Tool</span></th><th>1st try</th><th>2nd try</th><th>3rd try</th></tr></thead>
+  <tbody>
+    {systems.map((s) => (
+      <tr>
+        <th scope="row">{sysName(s)}</th>
+        {[1, 2, 3].map((n) => {
+          const a = q.answers[s].find((x: any) => Number(x.repeat) === n);
+          return a
+            ? <td><a href={`#${s}-${n}`} class="try"><i class={`dot ${a.correctness.replace(' ', '-')}`}></i>{LABEL[a.correctness]}</a></td>
+            : <td class="muted small">{n === 2 && q.answers[s].length === 1 ? 'searched once' : ''}</td>;
+        })}
+      </tr>
+    ))}
+  </tbody>
+</table>

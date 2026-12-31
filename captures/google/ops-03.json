@@ -1,0 +1,119 @@
+{
+  "case_id": "ops-03",
+  "system": "Google Search",
+  "query": "How do I find my child's bus stop in Durham Public Schools?",
+  "captured_at": "2026-12-30T14:28:37-05:00",
+  "window_title": "How do I find my child's bus st…Public Schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "ops-03.png",
+  "page_text": "raw/ops-03.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "To find your child's bus stop in Durham Public Schools (DPS), [Highlight start] check the Edulog Parent Portal app or contact your child's school directly [Highlight end] . DPS does not publish a public, open-access bus stop lookup tool online for student privacy and safety. Option 1: Use the Edulog Parent Portal App If your child is already assigned to a route, the fastest self-service method is using the district's official tracking app: Download the app. Install the Edulog Parent Portal app from the Apple App Store or Google Play Store. Register your student. Follow the onboarding prompts on the DPS Edulog Parent Portal Guide to create an account and link your child using their student information and date of birth . View stop details. Once verified, the app displays your child's assigned bus number, planned pickup and drop-off locations, scheduled times, and live GPS tracking. Option 2: Contact Your School or DPS Transportation If your child hasn't been assigned a route yet, or if the app isn't showing their stop, reach out directly: Call or visit your child's school. Individual schools maintain the most up-to-date route lists. If you need to request transportation for the first time or update your address, ask for your school's Data Manager . Call DPS Transportation Services. You can reach the main transportation line at 919-560-BUSS (2877) , or call your area's specific division directly: Hamlin Rd Division: 919-560-2097 (or press 1 on the main line) Hillside Division: 919-560-9192 (or press 2 on the main line) Southern Division: 919-560-9194 (or press 3 on the main line) Helpful Tips for DPS Riders Special school models. Magnet and specialty schools—such as Durham School of the Arts (DSA)—often use centralized Express Stops located at other DPS campuses rather than neighborhood stops. Check your specific school's website for express stop maps if your child attends a magnet program. Arrive early. DPS recommends arriving at the bus stop at least 5 minutes before the scheduled pickup time.",
+      "source_links": [
+        "Durham Public Schools",
+        "Edulog Parent Portal App (Bus Tracking) | DURHAM",
+        "Transportation Services - Durham Public Schools",
+        "Transportation Information"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Edulog Parent Portal App (Bus Tracking) | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › edulog-parent-portal-app",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Transportation Services - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Transportation Information",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Edulog Parent Portal App (Bus Tracking) | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › edulog-parent-portal-app",
+        "snippet": "Edulog's Parent Portal is a self-service app that allows you to track your child's assigned transportation from his or her school. Know what routes and vehicles ... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Transportation Services | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › transportation",
+        "snippet": "Where is my student's bus stop ? Bus routes, schedules, and stops will be provided to families through each ind... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "Transit Guides | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › transit-guides",
+        "snippet": "Check out our one-page guides, below, for each middle and high school to learn about how often the city bus comes, which neighborhoods it serves, and tips for ... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Transportation Information | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › transportation-informati...",
+        "snippet": "Make sure you know what time the bus will pick up your child in the morning and drop them off in afternoon. Try to arrive at"
+      },
+      {
+        "rank": 5,
+        "title": "Durham Public School Travel Maps (2025)",
+        "site": "City of Durham, NC (.gov)",
+        "display_url": "https://www.durhamnc.gov › Durham-Public-School-Tra...",
+        "snippet": "More information about DPS transportation can be found at Transportation Service... Durham Public Schools (DPS) Travel Maps . Burton Elementary School ... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Back to School",
+        "site": "Way To Go Durham",
+        "display_url": "https://waytogodurham.com › Projects",
+        "snippet": "Aug 18, 2022 — If your child is 13 to 18 years of age, they can take the city bus to school"
+      },
+      {
+        "rank": 7,
+        "title": "Parent Resources & Bus Tracking",
+        "site": "Durham School Services",
+        "display_url": "https://www.durhamschoolservices.com › parents",
+        "snippet": "Getting started · Download the BusZone app from your device's app store . · Enter the school access code provided by your district or local transportati... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "How to Use Durham Bus Tracker",
+        "site": "Facebook",
+        "display_url": "https://www.facebook.com › fb-answers › how-to-use-d...",
+        "snippet": "For school buses, download the Durham Bus Tracker app or use the Where's My Bus tool with your phone number as the username. For publi... Read more"
+      },
+      {
+        "rank": 9,
+        "title": "FAQs | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › faqs",
+        "snippet": "We moved this past year. How do I change my address to make sure my child gets bus transportation to the"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "case_id": "enr-06",
+  "system": "Google Search",
+  "query": "When will I find out if my child got into a Durham Public Schools magnet school?",
+  "captured_at": "2026-12-30T11:02:09-05:00",
+  "window_title": "When will I find out if my child… magnet school? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "enr-06.png",
+  "page_text": "raw/enr-06.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "For the 2027–2028 school year, initial Durham Public Schools (DPS) magnet lottery results are scheduled to be posted on [Highlight start] Monday, March 1, 2027 [Highlight end] . You can view your child's status in your online SchoolMint dashboard via the Durham Public Schools Application Portal . Key 2027–2028 Lottery Dates Application window. Opens Wednesday, January 6, 2027, at 12:00 a.m. and closes Friday, January 29, 2027, at 5:00 p.m. Initial results posted. Monday, March 1, 2027. First acceptance deadline. Friday, March 12, 2027, at 5:00 p.m. Any seat not accepted by this deadline is automatically declined. Waitlist & Subsequent Notification Rounds If your child is placed on a waitlist during the initial March 1 release, DPS conducts additional seat assignment rounds throughout the spring and summer as spots open up. According to the Durham Public Schools Lottery Notification Process and Timeline , subsequent offers are scheduled to go out on: March: Tuesday, March 16, 2027 (must accept by April 2 at 5:00 p.m.) April: Tuesday, April 6, and Tuesday, April 20, 2027 May: Tuesday, May 4, and Tuesday, May 18, 2027 June: Tuesday, June 15, and Tuesday, June 29, 2027 July: Tuesday, July 13, 2027 (must accept by July 23 at 5:00 p.m.) (Note: Once you accept an offered lottery seat, your child's name is automatically removed from all other magnet waitlists.) For direct questions about your application or specific school priorities, you can contact the DPS Office of Student Assignment at (919) 560-2059 (English) or (919) 560-2510 (Spanish).",
+      "source_links": [
+        "Durham Public Schools",
+        "Durham Public Schools Lottery Notification Process and Timeline",
+        "Application Programs, Magnet Schools, and CTE Pathways",
+        "Lottery Notification Process and Timeline | DURHAM",
+        "Magnet Registration | Ignite! Online Academy"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools Lottery Notification Process and Timeline",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Application Programs, Magnet Schools, and CTE Pathways",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › application-programs-m...",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Lottery Notification Process and Timeline | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › lot...",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Magnet Registration | Ignite! Online Academy",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › igniteacademy › page › magne...",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Application Programs, Magnet Schools, and CTE Pathways",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › application-programs-m...",
+        "snippet": "DPS application programs are accessible through the DPS lottery process that opens in"
+      },
+      {
+        "rank": 2,
+        "title": "Magnet Schools | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › magnet-schools",
+        "snippet": "Beginning with the 2024-25 school year, accepting a magnet seat is a commitment to"
+      },
+      {
+        "rank": 3,
+        "title": "Enrollment | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › en...",
+        "snippet": ""
+      },
+      {
+        "rank": 4,
+        "title": "2026-27 Lottery Application Information | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2026-27-lottery-applica...",
+        "snippet": "If your student is a current DPS student, please enter his/her Infinite Campus Student I... to pre-populate the student and parent information fields. You ... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Lottery Notification Process and Timeline | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › lot...",
+        "snippet": ""
+      },
+      {
+        "rank": 6,
+        "title": "Magnet Registration | Ignite! Online Academy",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › igniteacademy › page › magne...",
+        "snippet": "The Magnet /CTE Pathway Lottery Application Window opens January 6, 2027 at 12:00 AM and closes February 1, 2027 at 5 p.m. Families can apply here: https:// ... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "Frequently Asked Questions - DPS Growing Together",
+        "site": "Durham Public Schools",
+        "display_url": "https://welcome.dpsnc.net › frequently-asked-questions",
+        "snippet": "Students entering 6th or 9th grade in 2025-26 will follow the new attendance boundaries. Current DPS students entering 7th and 8th grade be ..."
+      }
+    ],
+    "people_also_ask": true
+  }
+}

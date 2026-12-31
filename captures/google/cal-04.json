@@ -1,0 +1,111 @@
+{
+  "case_id": "cal-04",
+  "system": "Google Search",
+  "query": "When is spring break for Durham Public Schools in 2027?",
+  "captured_at": "2026-12-30T10:58:58-05:00",
+  "window_title": "When is spring break for Durha…hools in 2027? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "cal-04.png",
+  "page_text": "raw/cal-04.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "Spring break for Durham Public Schools in 2027 is [Highlight start] Monday, March 22 through Friday, March 26, 2027 [Highlight end] , with students returning on Monday, March 29. Traditional calendar: March 22–25 is listed as Annual Leave and March 26 as a Holiday. Year-round / specialty schedules: Check the Durham Public Schools 2026-2027 District Calendars for PDF and iCal schedules (note that March 22–26 overlaps with intersession/leave/holiday windows on some tracks). Let me know if you need dates for a specific schedule or school.",
+      "source_links": [
+        "Durham Public Schools",
+        "Durham Public Schools 2026-2027 District Calendars",
+        "2026-2027 District Calendars - Durham Public Schools"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "Durham Public Schools 2026-2027 District Calendars",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "2026-2027 District Calendars - Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "2026-2027 District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2026-2027-district-cale...",
+        "snippet": "The 2026–27 district calendars for Durham Public Schools are available below, including options for traditional, year-round, and specialt... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "2027-2028 District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2027-2028-district-cale...",
+        "snippet": "The 2027 –28 district calendars for Durham Public Schools are available below, including options for traditional, year-round, and specialt... Read more"
+      },
+      {
+        "rank": 3,
+        "title": "District Calendars | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › district-calendars",
+        "snippet": "This page serves as the central home for all Durham Public Schools calendars for current and upcoming academic school years. Use the links below to... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "Durham Public Schools Calendar 2026-2027",
+        "site": "northcarolinaschools.us",
+        "display_url": "https://northcarolinaschools.us › districts › calendar",
+        "snippet": "Spring Break for Durham Public Schools is scheduled from Monday, March 22, 2027, through Friday, March 26, 2027 . Is there school on Veterans Day? No, Wednesday, ... Read more"
+      },
+      {
+        "rank": 5,
+        "title": "Durham Public Schools calendar 2026-27",
+        "site": "mavolife.com",
+        "display_url": "https://mavolife.com › School calendars",
+        "snippet": "Early release day for students. Early release; Mar 22–26. Spring break: no schoo... March 22–25 for annual ... Read more"
+      },
+      {
+        "rank": 6,
+        "title": "Durham Public Schools Calendar 2026-27",
+        "site": "Facebook",
+        "display_url": "https://www.facebook.com › fb-answers › durham-publ...",
+        "snippet": "The Durham Public Schools calendar for 2026-27 has been released, with the first day of school starting on..."
+      },
+      {
+        "rank": 7,
+        "title": "PRECIS - Board Doc",
+        "site": "boarddocs.com",
+        "display_url": "https://go.boarddocs.com › Board.nsf › files › U...",
+        "snippet": "No earlier than the Monday closest to August 26. ○ End date no later than the Fr... Read more"
+      },
+      {
+        "rank": 8,
+        "title": "DPS Digital Calendars Now Available | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › article",
+        "snippet": "Aug 14, 2025 — Our digital iCal versions of the Durham Public Schools Traditional, Year-Round, and Comprehensive Innovative High School calendars make... Read more"
+      },
+      {
+        "rank": 9,
+        "title": "DPS 2026–27 Calendars: Traditional & Year-Round ...",
+        "site": "KidsBooked",
+        "display_url": "https://kidsbooked.com › Blog",
+        "snippet": "Spring break is Mon, Mar 22 – Fri, Mar 26. Students return Monday, March 29, 2027 . How many teacher workdays does DPS Traditional have in 2026–27? Between the ..... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

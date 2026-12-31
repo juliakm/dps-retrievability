@@ -1,0 +1,129 @@
+{
+  "case_id": "enr-02",
+  "system": "Google Search",
+  "query": "How do I apply for a magnet school in Durham Public Schools?",
+  "captured_at": "2026-12-30T11:02:04-05:00",
+  "window_title": "How do I apply for a magnet sch…ublic Schools? - Google Search",
+  "browser": "Google Chrome, Incognito, signed out (per owner)",
+  "screenshot": "enr-02.png",
+  "page_text": "raw/enr-02.txt",
+  "truncated": false,
+  "results": {
+    "page_language": "en",
+    "ai_overview": {
+      "text": "To apply for a magnet school in Durham Public Schools (DPS), [Highlight start] submit an online application through the DPS SchoolMint lottery portal during th... [Highlight end] . Key Dates & Eligibility Application window: Note that the DPS lottery page lists the window as Wednesday, January 6, 2027 through Friday, January 29, 2027 at 5:00 p.m. (no exceptions; Ignite! Online Academy's page lists February 1, 2027 at 5:00 p.m., so double-check the exact cutoff before submitting). Who can apply: A parent, legal guardian/custodian, or student aged 18+ who maintains continuous residency (domicile) in Durham County from submission onward. Admissions criteria: DPS magnet schools generally do not use academic screening for entry, though geographic zones and priority rules can apply . Step-by-Step Application Process Create an account: Sign up on the DPS SchoolMint portal (a valid email is recommended). Add student info: If your child is already in DPS, enter their Infinite Campus Student ID number. New-to-district families should also review DPS enrollment requirements (photo ID, Durham residency proof, birth/custody records, health/immunization forms). Rank up to 3 choices: Select up to three magnet schools or CTE pathways. Put any priority-eligible choices first so you don't forfeit priority. Complete & submit: Finish the signature page and submit before the deadline (edits are allowed until it closes). Good-to-Know Details & Help Year-long commitment: Accepting a magnet seat commits your student to that school for the full school year (changes generally require an approved transfer or moving out of the zone). Pre-K Montessori: If you want Pre-K at a Montessori magnet (such as Watts Elementary School , Little River School , or Morehead Montessori Magnet ), apply through the magnet lottery and consider the Universal Pre-K application too; income-based fees may apply. Transportation: Bus routes can be longer than neighborhood schools, and some programs have special pickup/drop-off setups. Support: Check the DPS Application Programs, Magnet Schools, and CTE Pathways page for themes and contacts, or call the Office of Student Assignment at (919) 560-2059 (English) or the Multilingual Resource Center at (919) 560-2510 (Spanish). Share a couple of details so I can point you to the most relevant options:",
+      "source_links": [
+        "Durham Public Schools",
+        "DPS SchoolMint portal",
+        "DPS enrollment requirements",
+        "DPS Application Programs, Magnet Schools, and CTE Pathways page",
+        "Application Programs, Magnet Schools, and CTE Pathways",
+        "Magnet Schools | DURHAM",
+        "2026-27 Lottery Application Information | DURHAM"
+      ],
+      "sources": [
+        {
+          "label": "Durham Public Schools",
+          "site": "Durham Public Schools",
+          "domain": "dpsnc.net",
+          "breadcrumb": null,
+          "how": "site name"
+        },
+        {
+          "label": "DPS SchoolMint portal",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "DPS enrollment requirements",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "DPS Application Programs, Magnet Schools, and CTE Pathways page",
+          "site": null,
+          "domain": null,
+          "breadcrumb": null,
+          "how": "unresolved"
+        },
+        {
+          "label": "Application Programs, Magnet Schools, and CTE Pathways",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › application-programs-m...",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "Magnet Schools | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › magnet-schools",
+          "how": "matched a web result on the page"
+        },
+        {
+          "label": "2026-27 Lottery Application Information | DURHAM",
+          "site": "Durham Public Schools",
+          "domain": "www.dpsnc.net",
+          "breadcrumb": "https://www.dpsnc.net › page › 2026-27-lottery-applica...",
+          "how": "matched a web result on the page"
+        }
+      ]
+    },
+    "web_results": [
+      {
+        "rank": 1,
+        "title": "Application Programs, Magnet Schools, and CTE Pathways",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › application-programs-m...",
+        "snippet": "DPS application programs are accessible through the DPS lottery process that opens in January of each year for the following school year. Application is... Read more"
+      },
+      {
+        "rank": 2,
+        "title": "Magnet Schools | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › magnet-schools",
+        "snippet": "Any student residing in Durham County, within the designated geographic zone for each school , may apply . Durham Public Schools"
+      },
+      {
+        "rank": 3,
+        "title": "Magnet Registration | Ignite! Online Academy",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › igniteacademy › page › magne...",
+        "snippet": "Families may apply during the main DPS magnet lottery window in January , or through the DPS late magnet application window if seats remain available af... Read more"
+      },
+      {
+        "rank": 4,
+        "title": "2026-27 Lottery Application Information | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › 2026-27-lottery-applica...",
+        "snippet": "The person submitting a magnet school /program/pathway application must be the parent, legal guardian/custodian of the student applying , or the student ..."
+      },
+      {
+        "rank": 5,
+        "title": "Enrollment | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://www.dpsnc.net › page › en...",
+        "snippet": ""
+      },
+      {
+        "rank": 6,
+        "title": "Magnet/CTE Pathways Lottery Application Now Open!",
+        "site": "Carrington Middle School",
+        "display_url": "https://carrington.dpsnc.net › carrington › article",
+        "snippet": "Jan 28, 2026 — Families interested in magnet schools or CTE pathways must apply online to be considered for placement for the upcoming school year. Application ... Read more"
+      },
+      {
+        "rank": 7,
+        "title": "Application Programs and CTE Pathways | DURHAM",
+        "site": "Durham Public Schools",
+        "display_url": "https://parkwood.dpsnc.net › dps › page › application-pr...",
+        "snippet": "DPS application programs are accessible through the DPS lottery process that opens in January of each year for the following school year. Application is... Read more"
+      }
+    ],
+    "people_also_ask": true
+  }
+}

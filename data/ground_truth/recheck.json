@@ -1,0 +1,386 @@
+{
+  "checked_by": "Julia Kulla-Mader",
+  "checked_on": "2026-12-30",
+  "not_rechecked": [
+    "ops-06 (no source exists)"
+  ],
+  "rows": [
+    {
+      "key": "gov-01",
+      "questions": [
+        "gov-01"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "edge-01",
+      "questions": [
+        "edge-01"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "gov-04",
+      "questions": [
+        "gov-04"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "gov-02",
+      "questions": [
+        "gov-02"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "cal-01",
+      "questions": [
+        "cal-01"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "cal-03",
+      "questions": [
+        "cal-03"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "cal-04",
+      "questions": [
+        "cal-04"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "cal-05",
+      "questions": [
+        "cal-05"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "cal-07",
+      "questions": [
+        "cal-07"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "edge-03",
+      "questions": [
+        "edge-03"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "enr-01",
+      "questions": [
+        "enr-01"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "enr-02",
+      "questions": [
+        "enr-02"
+      ],
+      "status": "same",
+      "note": "Owner confirmed in chat (left blank in the sheet).",
+      "set_aside": false
+    },
+    {
+      "key": "cal-02",
+      "questions": [
+        "cal-02"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "svc-02",
+      "questions": [
+        "svc-02"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "edge-02",
+      "questions": [
+        "edge-02"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "ops-01",
+      "questions": [
+        "ops-01"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "ops-02",
+      "questions": [
+        "ops-02"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "gov-03",
+      "questions": [
+        "gov-03"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "gov-05",
+      "questions": [
+        "gov-05"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "enr-03",
+      "questions": [
+        "enr-03"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "enr-04",
+      "questions": [
+        "enr-04"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "enr-05",
+      "questions": [
+        "enr-05"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "enr-07",
+      "questions": [
+        "enr-07"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "ops-03",
+      "questions": [
+        "ops-03"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "ops-04",
+      "questions": [
+        "ops-04"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "ops-05",
+      "questions": [
+        "ops-05"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "enr-06",
+      "questions": [
+        "enr-06"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "ops-07",
+      "questions": [
+        "ops-07"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "svc-03",
+      "questions": [
+        "svc-03"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "gov-06",
+      "questions": [
+        "gov-06"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "svc-01",
+      "questions": [
+        "svc-01"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "cal-06",
+      "questions": [
+        "cal-06"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "park:durham-central-park",
+      "questions": [
+        "addr-01-durham-central-park-elementary",
+        "addr-01-durham-central-park-high",
+        "addr-01-durham-central-park-middle"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "park:elmira-ave-park",
+      "questions": [
+        "addr-01-elmira-ave-park-elementary",
+        "addr-01-elmira-ave-park-high",
+        "addr-01-elmira-ave-park-middle"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "park:leigh-farm-park",
+      "questions": [
+        "addr-01-leigh-farm-park-elementary",
+        "addr-01-leigh-farm-park-high",
+        "addr-01-leigh-farm-park-middle"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "park:piney-wood-park",
+      "questions": [
+        "addr-01-piney-wood-park-elementary",
+        "addr-01-piney-wood-park-high",
+        "addr-01-piney-wood-park-middle"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "park:twin-lakes-park",
+      "questions": [
+        "addr-01-twin-lakes-park-elementary",
+        "addr-01-twin-lakes-park-high",
+        "addr-01-twin-lakes-park-middle"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "park:valley-springs-park",
+      "questions": [
+        "addr-01-valley-springs-park-elementary",
+        "addr-01-valley-springs-park-high",
+        "addr-01-valley-springs-park-middle"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "park:west-point-on-the-eno",
+      "questions": [
+        "addr-01-west-point-on-the-eno-elementary",
+        "addr-01-west-point-on-the-eno-high",
+        "addr-01-west-point-on-the-eno-middle"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    },
+    {
+      "key": "park:whippoorwill-park",
+      "questions": [
+        "addr-01-whippoorwill-park-elementary",
+        "addr-01-whippoorwill-park-high",
+        "addr-01-whippoorwill-park-middle"
+      ],
+      "status": "same",
+      "note": "",
+      "set_aside": false
+    }
+  ],
+  "set_aside": []
+}
