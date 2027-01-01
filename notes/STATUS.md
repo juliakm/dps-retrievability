@@ -1,6 +1,6 @@
 # Project status (handoff note)
 
-Last updated: 2026-12-29. Read this first in a new session, then `PLAN.md`.
+Last updated: 2027-01-01. Read this first in a new session, then `PLAN.md`.
 
 ## Decisions so far
 
@@ -118,3 +118,7 @@ Last updated: 2026-12-29. Read this first in a new session, then `PLAN.md`.
    protection). Stopped; did not retry or work around it. Earlier plain fetches (AFDocs) met none.
    dpsnc.net documents are served from files-backend.assets.thrillshare.com (Apptegy), seen in
    answer-key sources and AI citations.
+8. Method page expanded (2027-01-01, branch method-details): sections for repeated runs, scoring rubric
+   and blind checks. Question counts explained at method/#counts: 33 asked; 32 for search (ops-06 has no official page);
+   31 scored (also leaves out enr-05, which has a page but no date). The page now discloses the later changes to two
+   blind scores (cal-05 Claude r1, ops-03 Claude r2), the Sept 30 answer-key fix, and the ops-03 Claude r3 correction.

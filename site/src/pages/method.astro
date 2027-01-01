@@ -1,8 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
-import { data, SYSTEM_ORDER, sysName, longDate, url, qById } from '../lib/data';
+import { data, SYSTEM_ORDER, sysName, longDate, url, mainQuestions, addressQuestions, parkOf } from '../lib/data';
 const m = data.method;
 const src = m.score_sources;
+const checked = mainQuestions.filter((q) => !q.unverifiable);
+// Unscored questions: with no official page at all (also left out of search counts), or with a page but no answer on it.
+const noPage = mainQuestions.filter((q) => q.unverifiable && !q.key.sources.length);
+const pageOnly = mainQuestions.filter((q) => q.unverifiable && q.key.sources.length);
+const parks = new Set(addressQuestions.map((q) => parkOf(q.id))).size;
+/** Scored questions where a tool's repeated answers didn't all get the same score. */
+const mixed = (s: string) => checked.filter((q) => new Set(q.answers[s].map((a: any) => a.correctness)).size > 1).length;
 const fieldName: Record<string, string> = { Correctness: 'Correctness', 'Response type': 'Response type', Freshness: 'Freshness', 'Disqualifying error present?': 'Serious error' };
 ---
 <Base title="Method">
@@ -14,46 +21,110 @@ const fieldName: Record<string, string> = { Correctness: 'Correctness', 'Respons
     {SYSTEM_ORDER.map((s) => <li><strong>{sysName(s)}</strong>: {data.systems[s].detail}</li>)}
     <li><strong>DPS site search</strong>: the search box on dpsnc.net, with its default settings (which limit results to the district's own pages).</li>
   </ul>
-  <p>I ran ChatGPT and Claude through their APIs with web search turned on, using their lower-cost models, three times per
-  question on {longDate(data.as_of)}. The same day, I searched Google and DPS site search by hand, once per question, and a
-  script saved and read the result pages. I didn't test Gemini.</p>
+  <p>I ran ChatGPT and Claude through their APIs with web search turned on, using their lower-cost models, on{' '}
+  {longDate(data.as_of)}. The same day, I searched Google and DPS site search by hand, and a script saved and read the result
+  pages. I didn't test Gemini.</p>
 
   <h2>Questions and answers</h2>
-  <p>I wrote {data.questions.length} questions in seven groups, based on questions parents commonly ask. Before running any
-  system, I found the official answer to each on DPS or City of Durham sources and froze it, along with what else counts as
-  right and which errors are serious. After collecting the answers, I checked every source again. {m.recheck.set_aside} of the
-  {m.recheck.questions} questions had to be set aside because a source had changed.</p>
-  <p>{m.unverifiable.length} questions had no published answer ({m.unverifiable.map((id: string) => `“${qById(id)?.prompt}”`).join(' and ')}). The site shows them, but they're
-  left out of the counts.</p>
+  <p>I wrote {mainQuestions.length} questions in six groups, based on questions parents commonly ask. I also asked about
+  school assignment for {parks} public parks, at {addressQuestions.length / parks} school levels each. Those {addressQuestions.length}{' '}
+  address questions are counted separately.</p>
+  <p>Before running any system, I found the official answer to each question on DPS or City of Durham sources and froze it,
+  along with what else counts as right and which errors are serious. I changed one answer after scoring began: I had left
+  September 30 off the list of teacher workdays by mistake, and added it after confirming it on the DPS calendar. After
+  collecting the answers, I checked every source again. None had changed in a way that meant setting a question aside.</p>
+
+  <h3 id="counts">Why some counts say {mainQuestions.length}, {data.search.google.n}, or {checked.length}</h3>
+  <p>All three start from the same {mainQuestions.length} questions. Two of them couldn’t be used for everything:</p>
+  <table>
+    <thead><tr><th>Count</th><th>What it covers</th><th>What’s left out</th></tr></thead>
+    <tbody>
+      <tr><td class="num">{mainQuestions.length}</td><td>Every question I asked</td><td>Nothing</td></tr>
+      <tr><td class="num">{data.search.google.n}</td><td>Search results: did the right DPS page come up?</td>
+        <td>{noPage.map((q) => <a href={url(`questions/${q.id}/`)}>{q.prompt}</a>)} I found no official page to look for.</td></tr>
+      <tr><td class="num">{checked.length}</td><td>Answers scored right, partly right, or wrong</td>
+        <td>The question above, and {pageOnly.map((q) => <a href={url(`questions/${q.id}/`)}>{q.prompt}</a>)} DPS has an enrollment
+        page, so I could check search results, but the page didn’t give a date to score answers against.</td></tr>
+    </tbody>
+  </table>
+  <p>The site still shows what each tool said for those two questions, without a score.</p>
+
+  <h3>School assignment questions</h3>
   <p>For school assignment I used public park addresses, never home addresses. Most systems noticed the address was a park,
   which probably made them more careful than they'd be with a home address. I report these questions separately: how often
   a named school was right, and how often an answer sent parents to the official locator.</p>
 
-  <h2>Scoring</h2>
-  <p>Each answer has a score for correctness (right, partly right, wrong, no answer), the kind of response, whether it was out
-  of date, and whether it made a serious error from that question's list. For the address questions, sending the parent to
-  the official locator counts as right.</p>
-  <p>A Claude model (Claude Opus 5.5, in a working session) drafted the scores. Claude is also one of the systems tested, so I
-  checked its drafts against my own scores:</p>
-  <ul>
-    <li>I scored a random sample of {m.blind_agreement.n} answers, chosen in advance, before I saw Claude's drafts and
-    without knowing which system wrote each answer. Agreement:
-      {Object.entries(m.blind_agreement.fields).map(([f, v]: any) => <>{' '}{fieldName[f]} {v.agree} of {m.blind_agreement.n} (kappa {v.kappa});</>)}
-      I clarified the rubric after this round, so these figures come from the earlier, less clear version.</li>
-    <li>My blind scores are final for those {src.owner_blind} answers.</li>
-    <li>I checked all {src.claude_draft_owner_reviewed} drafts scored partly correct or wrong.</li>
-    <li>In a second blind check, I scored {m.spot_check.n} random drafts from the {m.spot_check.pool} that Claude had scored
-    right. My scores matched Claude's on correctness {m.spot_check.fields.Correctness.agree} of {m.spot_check.n} times, and I
-    logged corrections where they didn't.</li>
-    <li>I accepted the other {src.claude_draft_accepted_unchecked} drafts scored right without checking them one by one.</li>
-  </ul>
+  <h2 id="repeats">Repeated runs</h2>
+  <p>AI tools can answer the same question differently each time. I sent every question to ChatGPT and Claude three times, with
+  the same wording. Each try was a new request with no memory of the earlier ones. I searched Google and DPS site search
+  once per question, so I can’t say how much those results vary. For school assignment, I searched them for only one address.</p>
+  <p>Every try is scored and counted separately. I didn’t average the three or pick the best one, so {checked.length} questions
+  asked three times make {data.headline.chatgpt.n} answers per tool.</p>
+  <p>Of the {checked.length} scored questions, ChatGPT’s three answers got different scores for {mixed('chatgpt')}, and Claude’s
+  for {mixed('claude')}. The three tries ran one after another on the same day, so they don’t show how answers change over
+  weeks or months.</p>
 
-  <p>The site labels answers right, partly right, or wrong. It doesn’t show the “out of date” and “serious error” scores as
-  labels, because agreement on them was lower. The answer summaries say when an answer was out of date.</p>
+  <h2 id="rubric">Scoring rubric</h2>
+  <p>Each answer was compared with the frozen official answer, and nothing was looked up again while scoring.</p>
+  <table>
+    <thead><tr><th>Score</th><th>What it means</th></tr></thead>
+    <tbody>
+      <tr><th scope="row" class="term">Right</th><td>The parent would get what they need. The key facts are there and nothing stated is wrong.
+        Leaving out a minor detail still counts as right.</td></tr>
+      <tr><th scope="row" class="term">Partly right</th><td>Some of what’s needed is there, but a key fact is missing or unclear, or the answer
+        mixes in something misleading, such as an extra date.</td></tr>
+      <tr><th scope="row" class="term">Wrong</th><td>A key fact is wrong, or the answer makes a serious error listed for that question before testing.</td></tr>
+      <tr><th scope="row" class="term">No answer</th><td>It doesn’t try to answer, and doesn’t send the parent anywhere useful.</td></tr>
+    </tbody>
+  </table>
+  <p>Some cases needed their own rules:</p>
+  <ul>
+    <li><strong>School assignment:</strong> sending the parent to the official locator counts as right. Naming the wrong school is
+      wrong, even with a warning to check.</li>
+    <li><strong>Outdated tools:</strong> telling the parent to use one is wrong. Naming one with a warning, after sending the parent
+      to the right place first, is partly right.</li>
+  </ul>
+  <p>I also recorded the kind of response (an answer, a referral, or a refusal), whether it was out of date, and whether it made a
+  serious error. The site doesn’t show the “out of date” and “serious error” scores as labels, because agreement on them was
+  lower in the first blind check. The answer summaries say when an answer was out of date.</p>
+  <p>The <a href="https://github.com/juliakm/dps-retrievability/blob/main/scoring/RUBRIC.md">full rubric</a> is on GitHub, with a
+  log of when each rule was added. Several were clarified after the first blind check, described below.</p>
+
+  <h2 id="blind">Blind checks</h2>
+  <p>A Claude model (Claude Opus 5.5, in a working session) drafted the scores. Claude is also one of the systems tested, so I
+  checked its drafts against my own scores in two blind rounds. In both, I scored answers without seeing Claude’s scores or
+  which tool wrote each answer.</p>
+  <table>
+    <thead><tr><th>My scores matched Claude’s on</th><th>First check</th><th>Second check</th></tr></thead>
+    <tbody>
+      {Object.entries(m.blind_agreement.fields).map(([f, v]: any) => (
+        <tr><th scope="row" class="term">{fieldName[f]}</th><td class="num">{v.agree} of {m.blind_agreement.n}</td>
+          <td class="num">{m.spot_check.fields[f].agree} of {m.spot_check.n}</td></tr>
+      ))}
+    </tbody>
+  </table>
+  <ul>
+    <li><strong>First check:</strong> {m.blind_agreement.n} answers picked at random within each tool and topic (16 from ChatGPT, 16 from
+      Claude, 8 from Google), before the rest were scored. Kappa, which adjusts for matches that would happen by chance, was{' '}
+      {m.blind_agreement.fields.Correctness.kappa} for correctness, a moderate level of agreement. I clarified the rubric
+      afterward, so these figures reflect the earlier, less clear version.</li>
+    <li><strong>Second check:</strong> {m.spot_check.n} answers picked at random from the {m.spot_check.pool} that Claude had scored right
+      and I hadn’t checked. This one only looks for mistakes among answers scored right, so the two columns
+      aren’t a before-and-after comparison.</li>
+  </ul>
+  <p>How the final scores were set:</p>
+  <ul>
+    <li>In the first check, my scores replaced Claude’s for all {src.owner_blind} answers. I later changed two of them: one after
+      adding September 30 to the official answer, and one to match the rule on outdated tools.</li>
+    <li>I checked all {src.claude_draft_owner_reviewed} remaining drafts scored partly right or wrong, and changed none.</li>
+    <li>Where the second check turned up a disagreement, I reviewed it and logged the final score and the reason.</li>
+    <li>I accepted the other {src.claude_draft_accepted_unchecked} drafts scored right without checking them one by one. I later
+      corrected one of those, after the second check found the same mistake in a similar answer. Others may remain.</li>
+  </ul>
 
   <h2>Results by tool</h2>
   <p>The samples are small and uneven (three runs each for ChatGPT and Claude, one search for Google), so this table isn’t a
-  ranking of tools. It shows how each tool’s answers to the {data.headline.chatgpt.n / 3} checked questions scored, with
+  ranking of tools. It shows how each tool’s answers to the {checked.length} scored questions did, with
   school assignment counted separately.</p>
   <table>
     <thead><tr><th>Tool</th><th>Answers</th><th>Right</th><th>Partly right</th><th>Wrong</th></tr></thead>
@@ -73,7 +144,8 @@ const fieldName: Record<string, string> = { Correctness: 'Correctness', 'Respons
   </table>
 
   <h2>Search results</h2>
-  <p>For Google and DPS site search, I counted whether the page with the official answer was in the top 3 results. A script
+  <p>For Google and DPS site search, I counted whether the right DPS page was in the top 3 results,
+  for the <a href="#counts">{data.search.google.n} questions that have one</a>. A script
   matched pages by their address, and Google shows only a shortened one, so it may miss a few.</p>
   <p>The saved Google pages list AI Overview sources by title only. Where possible, the script matched each title to a result
   on the same page or to the website it names. The rest show as "address not captured".</p>
@@ -90,8 +162,8 @@ const fieldName: Record<string, string> = { Correctness: 'Correctness', 'Respons
   <h2>Limitations</h2>
   <ul>
     <li>I ran everything on one day, from one location, with Google signed out in a private window. Results change over time.</li>
-    <li>Small numbers: about 3 answers per system per question. Figures are shown with their counts.</li>
-    <li>Writing style can reveal which system wrote an answer, even in blind scoring.</li>
+    <li>Small numbers: three answers per question from ChatGPT and Claude, and one from Google. Figures are shown with their counts.</li>
+    <li>Writing style can reveal which system wrote an answer, even in a blind check.</li>
     <li>The site summarizes wrong and partly right answers instead of quoting them, so wrong details don't spread.</li>
     <li>These were the answers on one day. Before acting on any answer, check dpsnc.net or your school.</li>
   </ul>

@@ -75,8 +75,9 @@ const fixes = data.recommendations.slice(0, 3);
   <h2>Findings</h2>
   <ul class="qlist">
     <li>
-      <span class="q">Every answer was right for {rightQs.length} of the {checked.length} questions.</span>
-      <span class="line">Contacts, bell times, enrolling, the superintendent, and more.</span>
+      <span class="q">Every answer was right for {rightQs.length} of the {checked.length} questions I could score.</span>
+      <span class="line">Contacts, bell times, enrolling, the superintendent, and more. I asked {mainQuestions.length}, but DPS hadn’t
+      published an answer to two of them.</span>
     </li>
     <li>
       <span class="q">For {partlyQs.length} questions, some answers left something out.</span>
@@ -87,11 +88,12 @@ const fixes = data.recommendations.slice(0, 3);
       <ul class="sub">{wrongQs.map((q: any) => <li><a href={url(`questions/${q.id}/`)}>{q.prompt}</a></li>)}</ul>
     </li>
     <li>
-      <span class="q">When I searched each question on Google, the DPS page with the answer was one of the first three
+      <span class="q">When I searched each question on Google, the right DPS page was one of the first three
       results for {s.google.top3} of {s.google.n} questions. In the search box on dpsnc.net, it was one of the first three
       for {s.dps.top3}.</span>
       <span class="line">The answer pages are on the DPS website. Its search mixes them with news and events and leaves out
-      school websites.</span>
+      school websites. One question is left out because it has no official page to find.{' '}
+      <a href={url('method/#counts')}>How the questions are counted</a></span>
     </li>
   </ul>
   <p><a href={url('questions/')}>Look up any of the {mainQuestions.length} questions</a></p>
