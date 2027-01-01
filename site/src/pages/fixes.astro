@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Dots from '../components/Dots.astro';
-import { data, url, qById, recordQuestions, rankText, answersOf, tally, countLine } from '../lib/data';
+import { data, url, mainQuestions, qById, recordQuestions, rankText, answersOf, tally, countLine } from '../lib/data';
 const recs = data.recommendations;
 const inRecs = new Set(recs.map((f: any) => f.record));
 const OWNER: Record<string, string> = {
@@ -19,6 +19,8 @@ const rec = (id: string) => data.records.find((r: any) => r.id === id);
   one new page. dpsnc.net appears to run on Apptegy’s school website platform (its files are served from Apptegy’s
   servers), so each change notes what <a href="https://support.apptegy.com/">Apptegy’s help center</a> says about it. I
   haven’t used the Apptegy platform myself, so I can’t say how much work each one is.</p>
+  <p class="small muted">Search counts cover {data.search.google.n} of the {mainQuestions.length} questions, because one has no official page to
+  find. <a href={url('method/#counts')}>How the questions are counted</a></p>
 
   <details class="card quiet">
     <summary><strong>New to the DPS website? How it’s organized</strong></summary>
